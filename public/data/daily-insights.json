@@ -1,81 +1,55 @@
 {
-  "generated_at": "2026-11-26T08:14:13.913Z",
+  "generated_at": "2026-11-30T08:12:33.839Z",
   "daily_summary": {
-    "headline": "Exciting Space Events Await!",
+    "headline": "Routine Launches and Quiet Skies",
     "top_events": [
       {
         "rank": 1,
-        "title": "Falcon 9 Block 5 | USSF-380",
-        "description": "A classified mission for the United States Space Force, possibly deploying classified LEO satellites.",
-        "importance": 8,
-        "date": "2026-11-29T04:39:00Z",
+        "title": "Falcon 9 Block 5 | NROL-132",
+        "description": "A Falcon 9 Block 5 rocket will launch the NROL-132 mission for the National Reconnaissance Office, providing imaging and reconnaissance capabilities.",
+        "importance": 5,
+        "date": "2026-12-02T20:30:00Z",
         "type": "launch",
-        "action": "Watch live on SpaceX's official webcast."
+        "action": "Watch the live stream for a glimpse of the launch."
       },
       {
         "rank": 2,
-        "title": "Aurora Viewing Opportunity",
-        "description": "A minor geomagnetic storm (Kp 5) is expected, offering aurora visibility up to 60° latitude.",
+        "title": "Kinetica 1 | Unknown Payload",
+        "description": "The Kinetica 1 rocket will launch an unknown payload from the Haiyang Oriental Spaceport.",
         "importance": 5,
-        "date": "2026-11-26T21:00:00Z",
-        "type": "aurora",
-        "action": "Prepare for aurora viewing around 21:00 UTC."
+        "date": "2026-12-01T01:45:00Z",
+        "type": "launch",
+        "action": "Tune in to the live stream to catch the launch."
       },
       {
         "rank": 3,
-        "title": "Long March 6A | Unknown Payload",
-        "description": "Launch of an unknown payload, possibly reconnaissance satellites, by China Aerospace Science and Technology Corporation.",
+        "title": "Kuaizhou 11 | Unknown Payload",
+        "description": "The Kuaizhou 11 rocket will launch an unknown payload from the Jiuquan Satellite Launch Center.",
         "importance": 5,
-        "date": "2026-11-27T13:00:00Z",
+        "date": "2026-12-02T11:55:00Z",
         "type": "launch",
-        "action": "Watch live if interested in Chinese space activities."
+        "action": "Watch the live stream for the launch event."
       }
     ],
     "statistics": {
       "total_launches_this_week": 5,
       "crewed_missions": 0,
       "historic_events": 0,
-      "aurora_opportunities": 1
+      "aurora_opportunities": 0
     }
   },
-  "alerts": [
-    {
-      "type": "launch",
-      "priority": "medium",
-      "title": "Falcon 9 Block 5 | USSF-380 Launch",
-      "message": "A classified mission for the United States Space Force, possibly deploying classified LEO satellites.",
-      "action_required": "Watch live on SpaceX's official webcast.",
-      "expires_at": "2026-11-29T08:39:00Z",
-      "tags": [
-        "SpaceX",
-        "USSF",
-        "classified",
-        "LEO"
-      ],
-      "id": "alert_1795680844817_ht61kftmn"
-    }
-  ],
+  "alerts": [],
   "aurora_insights": {
-    "opportunities": [
-      {
-        "time": "2026-11-26T21:00:00Z",
-        "kp": 5,
-        "status": "estimated",
-        "scale": "G1"
-      }
-    ],
-    "best_window": {
-      "start": "2026-11-26T21:00:00Z",
-      "end": "2026-11-27T03:00:00Z"
-    },
-    "total_viewing_hours": 6
+    "opportunities": [],
+    "best_window": null,
+    "total_viewing_hours": 0
   },
   "special_events": [],
   "agent_metadata": {
     "model": "gpt-4o",
     "total_launches_analyzed": 5,
-    "total_aurora_entries_analyzed": 22,
+    "total_aurora_entries_analyzed": 17,
     "processing_time_seconds": 0,
-    "iterations": 5
+    "iterations": 3
   }
 }
