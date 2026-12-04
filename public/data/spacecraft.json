@@ -7,17 +7,8 @@
     "missionType": "Interstellar Probe",
     "ra": 258.92920833333335,
     "dec": 12.041166666666667,
-    "date": "2026-12-04T08:05:02.628Z",
-    "dsnSignal": {
-      "id": "-31",
-      "name": "VGR1",
-      "upSignal": false,
-      "downSignal": true,
-      "dataRate": 40,
-      "power": -160,
-      "frequency": 0
-    },
-    "status": "DOWNLINK ACTIVE"
+    "date": "2026-12-04T21:03:21.963Z",
+    "status": "AWAITING SIGNAL"
   },
   {
     "name": "Voyager 2",
@@ -27,17 +18,8 @@
     "missionType": "Interstellar Probe",
     "ra": 302.61620833333336,
     "dec": -59.500861111111114,
-    "date": "2026-12-04T08:05:03.227Z",
-    "dsnSignal": {
-      "id": "-32",
-      "name": "VGR2",
-      "upSignal": false,
-      "downSignal": true,
-      "dataRate": 0,
-      "power": -170,
-      "frequency": 0
-    },
-    "status": "DOWNLINK ACTIVE"
+    "date": "2026-12-04T21:03:22.603Z",
+    "status": "AWAITING SIGNAL"
   },
   {
     "name": "New Horizons",
@@ -47,17 +29,8 @@
     "missionType": "Pluto/Kuiper Belt",
     "ra": 289.2572916666667,
     "dec": -20.26711111111111,
-    "date": "2026-12-04T08:05:03.830Z",
-    "dsnSignal": {
-      "id": "-98",
-      "name": "NHPC",
-      "upSignal": false,
-      "downSignal": true,
-      "dataRate": 793.6,
-      "power": -150,
-      "frequency": 0
-    },
-    "status": "DOWNLINK ACTIVE"
+    "date": "2026-12-04T21:03:23.250Z",
+    "status": "AWAITING SIGNAL"
   },
   {
     "name": "James Webb",
@@ -67,8 +40,17 @@
     "missionType": "Space Telescope",
     "ra": 80.22779166666666,
     "dec": 11.391277777777777,
-    "date": "2026-12-04T08:05:04.431Z",
-    "status": "AWAITING SIGNAL"
+    "date": "2026-12-04T21:03:23.903Z",
+    "dsnSignal": {
+      "id": "-170",
+      "name": "JWST",
+      "upSignal": false,
+      "downSignal": true,
+      "dataRate": 28000000,
+      "power": -90,
+      "frequency": 0
+    },
+    "status": "DOWNLINK ACTIVE"
   },
   {
     "name": "Parker Solar Probe",
@@ -78,7 +60,7 @@
     "missionType": "Heliophysics",
     "ra": 250.7577083333333,
     "dec": -22.269333333333332,
-    "date": "2026-12-04T08:05:05.047Z",
+    "date": "2026-12-04T21:03:24.547Z",
     "status": "AWAITING SIGNAL"
   }
 ]
