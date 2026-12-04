@@ -2,56 +2,83 @@
   {
     "name": "Voyager 1",
     "id": "-31",
-    "distanceKm": 25928849772.447548,
-    "velocityKmS": 19.3858933,
+    "distanceKm": 25930506169.585693,
+    "velocityKmS": 18.9585701,
     "missionType": "Interstellar Probe",
-    "ra": 258.92316666666665,
-    "dec": 12.042,
-    "date": "2026-12-03T07:58:47.057Z",
-    "status": "AWAITING SIGNAL"
+    "ra": 258.92920833333335,
+    "dec": 12.041166666666667,
+    "date": "2026-12-04T08:05:02.628Z",
+    "dsnSignal": {
+      "id": "-31",
+      "name": "VGR1",
+      "upSignal": false,
+      "downSignal": true,
+      "dataRate": 40,
+      "power": -160,
+      "frequency": 0
+    },
+    "status": "DOWNLINK ACTIVE"
   },
   {
     "name": "Voyager 2",
     "id": "-32",
-    "distanceKm": 21724023480.32532,
-    "velocityKmS": 30.0981122,
+    "distanceKm": 21726610205.924484,
+    "velocityKmS": 29.7819328,
     "missionType": "Interstellar Probe",
-    "ra": 302.6069166666667,
-    "dec": -59.504416666666664,
-    "date": "2026-12-03T07:58:47.703Z",
-    "status": "AWAITING SIGNAL"
+    "ra": 302.61620833333336,
+    "dec": -59.500861111111114,
+    "date": "2026-12-04T08:05:03.227Z",
+    "dsnSignal": {
+      "id": "-32",
+      "name": "VGR2",
+      "upSignal": false,
+      "downSignal": true,
+      "dataRate": 0,
+      "power": -170,
+      "frequency": 0
+    },
+    "status": "DOWNLINK ACTIVE"
   },
   {
     "name": "New Horizons",
     "id": "-98",
-    "distanceKm": 10020081447.015741,
-    "velocityKmS": 31.7291397,
+    "distanceKm": 10022804863.11017,
+    "velocityKmS": 31.3147142,
     "missionType": "Pluto/Kuiper Belt",
-    "ra": 289.24395833333335,
-    "dec": -20.268444444444444,
-    "date": "2026-12-03T07:58:48.347Z",
-    "status": "AWAITING SIGNAL"
+    "ra": 289.2572916666667,
+    "dec": -20.26711111111111,
+    "date": "2026-12-04T08:05:03.830Z",
+    "dsnSignal": {
+      "id": "-98",
+      "name": "NHPC",
+      "upSignal": false,
+      "downSignal": true,
+      "dataRate": 793.6,
+      "power": -150,
+      "frequency": 0
+    },
+    "status": "DOWNLINK ACTIVE"
   },
   {
     "name": "James Webb",
     "id": "-170",
-    "distanceKm": 1699751.2270622042,
-    "velocityKmS": -0.0046411,
+    "distanceKm": 1699334.1138555096,
+    "velocityKmS": -0.0049159,
     "missionType": "Space Telescope",
-    "ra": 80.108125,
-    "dec": 11.495888888888889,
-    "date": "2026-12-03T07:58:48.991Z",
+    "ra": 80.22779166666666,
+    "dec": 11.391277777777777,
+    "date": "2026-12-04T08:05:04.431Z",
     "status": "AWAITING SIGNAL"
   },
   {
     "name": "Parker Solar Probe",
     "id": "-96",
-    "distanceKm": 159046733.3500414,
-    "velocityKmS": 116.682625,
+    "distanceKm": 167031097.74590072,
+    "velocityKmS": 75.2829707,
     "missionType": "Heliophysics",
-    "ra": 247.32516666666672,
-    "dec": -21.688555555555556,
-    "date": "2026-12-03T07:58:49.640Z",
+    "ra": 250.7577083333333,
+    "dec": -22.269333333333332,
+    "date": "2026-12-04T08:05:05.047Z",
     "status": "AWAITING SIGNAL"
   }
 ]
