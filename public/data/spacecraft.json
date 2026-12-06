@@ -7,17 +7,8 @@
     "missionType": "Interstellar Probe",
     "ra": 258.94129166666664,
     "dec": 12.039694444444445,
-    "date": "2026-12-06T07:56:59.216Z",
-    "dsnSignal": {
-      "id": "-31",
-      "name": "VGR1",
-      "upSignal": false,
-      "downSignal": true,
-      "dataRate": 40,
-      "power": -160,
-      "frequency": 0
-    },
-    "status": "DOWNLINK ACTIVE"
+    "date": "2026-12-06T20:46:39.777Z",
+    "status": "AWAITING SIGNAL"
   },
   {
     "name": "Voyager 2",
@@ -27,7 +18,7 @@
     "missionType": "Interstellar Probe",
     "ra": 302.63533333333334,
     "dec": -59.49391666666667,
-    "date": "2026-12-06T07:56:59.827Z",
+    "date": "2026-12-06T20:46:40.402Z",
     "status": "AWAITING SIGNAL"
   },
   {
@@ -38,7 +29,7 @@
     "missionType": "Pluto/Kuiper Belt",
     "ra": 289.2844166666667,
     "dec": -20.264305555555556,
-    "date": "2026-12-06T07:57:00.450Z",
+    "date": "2026-12-06T20:46:41.029Z",
     "status": "AWAITING SIGNAL"
   },
   {
@@ -49,8 +40,17 @@
     "missionType": "Space Telescope",
     "ra": 80.42095833333333,
     "dec": 11.213194444444444,
-    "date": "2026-12-06T07:57:01.064Z",
-    "status": "AWAITING SIGNAL"
+    "date": "2026-12-06T20:46:41.657Z",
+    "dsnSignal": {
+      "id": "-170",
+      "name": "JWST",
+      "upSignal": false,
+      "downSignal": true,
+      "dataRate": 40000,
+      "power": -120,
+      "frequency": 0
+    },
+    "status": "DOWNLINK ACTIVE"
   },
   {
     "name": "Parker Solar Probe",
@@ -60,7 +60,7 @@
     "missionType": "Heliophysics",
     "ra": 256.75629166666664,
     "dec": -23.1065,
-    "date": "2026-12-06T07:57:01.678Z",
+    "date": "2026-12-06T20:46:42.282Z",
     "status": "AWAITING SIGNAL"
   }
 ]
