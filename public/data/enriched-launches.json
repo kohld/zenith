@@ -1,386 +1,136 @@
 {
-  "generated_at": "2026-11-30T08:12:33.840Z",
+  "generated_at": "2026-12-08T01:57:18.419Z",
   "launches": [
     {
-      "id": "8b46d360-6b3b-423f-9036-d5568e485624",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/8b46d360-6b3b-423f-9036-d5568e485624/",
-      "slug": "kinetica-1-unknown-payload",
+      "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/269aaac7-1875-4fd8-88df-dadfdea16c50/",
+      "slug": "long-march-4b-unknown-payload",
       "flightclub_url": null,
       "r_spacex_api_id": null,
-      "name": "Kinetica 1 | Unknown Payload",
+      "name": "Long March 4B | Unknown Payload",
       "status": {
         "id": 1,
         "name": "Go for Launch",
         "abbrev": "Go",
         "description": "Current T-0 confirmed by official or reliable sources."
       },
-      "last_updated": "2026-11-23T15:39:32Z",
+      "last_updated": "2026-12-04T13:18:30Z",
       "updates": [
         {
-          "id": 16843,
+          "id": 16935,
           "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "NET December 1 UTC per new NOTAMs.",
-          "info_url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2844189#msg2844189",
+          "comment": "Added launch per NOTAMs; Payload and launch vehicle identities highly uncertain.",
+          "info_url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2846362#msg2846362",
           "created_by": "Cosmic_Penguin",
-          "created_on": "2026-11-23T15:39:00Z"
-        },
-        {
-          "id": 16809,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "Added launch per NOTAMs; Payload and launch vehicle identities uncertain.",
-          "info_url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2843275#msg2843275",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-11-20T00:28:00Z"
+          "created_on": "2026-12-04T13:18:00Z"
         }
       ],
-      "net": "2026-12-01T01:45:00Z",
+      "net": "2026-12-09T23:25:00Z",
       "net_precision": {
         "id": 2,
         "name": "Hour",
         "abbrev": "HR",
         "description": "The T-0 is accurate to the hour."
       },
-      "window_end": "2026-12-01T02:03:00Z",
-      "window_start": "2026-12-01T01:38:00Z",
+      "window_end": "2026-12-09T23:41:00Z",
+      "window_start": "2026-12-09T23:19:00Z",
       "probability": null,
       "weather_concerns": null,
       "holdreason": "",
       "failreason": "",
       "hashtag": null,
       "launch_service_provider": {
-        "id": 1040,
-        "url": "https://ll.thespacedevs.com/2.2.0/agencies/1040/",
-        "name": "CAS Space",
-        "featured": false,
-        "type": "Commercial",
+        "id": 88,
+        "url": "https://ll.thespacedevs.com/2.2.0/agencies/88/",
+        "name": "China Aerospace Science and Technology Corporation",
+        "featured": true,
+        "type": "Government",
         "country_code": "CHN",
-        "abbrev": "CAS",
-        "description": "CAS Space is a spin-off company from the Chinese Academy of Sciences (CAS) that is operating and plans to operate various launch vehicles of the Zhongke series.",
-        "administrator": null,
-        "founding_year": "2018",
-        "launchers": "Zhongke",
+        "abbrev": "CASC",
+        "description": "The China Aerospace Science and Technology Corporation (CASC) is the main contractor for the Chinese space program. It is state-owned and has a number of subordinate entities which design, develop and manufacture a range of spacecraft, launch vehicles, strategic and tactical missile systems, and ground equipment. It was officially established in July 1999 as part of a Chinese government reform drive, having previously been one part of the former China Aerospace Corporation. Various incarnations of the program date back to 1956.",
+        "administrator": "Chairman & President: Lei Fanpei",
+        "founding_year": "1999",
+        "launchers": "Long March",
         "spacecraft": "",
         "launch_library_url": null,
-        "total_launch_count": 18,
-        "consecutive_successful_launches": 12,
-        "successful_launches": 17,
-        "failed_launches": 1,
-        "pending_launches": 1,
-        "consecutive_successful_landings": 0,
-        "successful_landings": 0,
-        "failed_landings": 0,
-        "attempted_landings": 0,
-        "info_url": "https://cas-space.com/",
-        "wiki_url": "https://en.wikipedia.org/wiki/CAS_Space",
-        "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cas2520space_logo_20220727081352.png",
-        "image_url": null,
-        "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cas2520space_nation_20230604193435.png"
+        "total_launch_count": 630,
+        "consecutive_successful_launches": 21,
+        "successful_launches": 614,
+        "failed_launches": 16,
+        "pending_launches": 9,
+        "consecutive_successful_landings": 1,
+        "successful_landings": 1,
+        "failed_landings": 1,
+        "attempted_landings": 2,
+        "info_url": "https://english.spacechina.com/",
+        "wiki_url": "https://en.wikipedia.org/wiki/China_Aerospace_Science_and_Technology_Corporation",
+        "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_logo_20220826093937.png",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_image_20191228094408.jpeg",
+        "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_nation_20230604193716.png"
       },
       "rocket": {
-        "id": 9304,
+        "id": 9315,
         "configuration": {
-          "id": 483,
-          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/483/",
-          "name": "Kinetica 1",
+          "id": 10,
+          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/10/",
+          "name": "Long March 4B",
           "active": true,
           "reusable": false,
-          "description": "Kinetica 1 (also known as Lijian-1, Chinese: 力箭一号) is a Chinese solid-propellant light launch vehicle. It is capable of placing about 2 tons into low earth orbit and 1.5 tons into sun-synchronous orbit. It is developed by CAS Space, a subsidiary of the Chinese Academy of Sciences. Kinetica 1 is a light launcher whose first stage seems to be derived from the DF-31 long-range intercontinental ballistic missile. It is 30 m high and has a diameter of 2.65 m, with a liftoff mass of 135 t. It's the largest Chinese solid propellant launcher to date, with four stages with a thrust of 200, 100, 50 and 10 tons respectively. The fairing has a diameter of 3.35 meters.",
-          "family": "",
-          "full_name": "Kinetica 1",
+          "description": "The Long March 4B (Chinese: 长征四号乙火箭), also known as the Chang Zheng 4B, CZ-4B and LM-4B is a Chinese orbital carrier rocket. Launched from Launch Complex 1 at the Taiyuan Satellite Launch Center, it is a 3-stage rocket, used mostly to place satellites into low Earth and sun synchronous orbits.",
+          "family": "Long March",
+          "full_name": "Long March 4B",
           "manufacturer": {
-            "id": 1040,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/1040/",
-            "name": "CAS Space",
-            "featured": false,
-            "type": "Commercial",
+            "id": 88,
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/88/",
+            "name": "China Aerospace Science and Technology Corporation",
+            "featured": true,
+            "type": "Government",
             "country_code": "CHN",
-            "abbrev": "CAS",
-            "description": "CAS Space is a spin-off company from the Chinese Academy of Sciences (CAS) that is operating and plans to operate various launch vehicles of the Zhongke series.",
-            "administrator": null,
-            "founding_year": "2018",
-            "launchers": "Zhongke",
+            "abbrev": "CASC",
+            "description": "The China Aerospace Science and Technology Corporation (CASC) is the main contractor for the Chinese space program. It is state-owned and has a number of subordinate entities which design, develop and manufacture a range of spacecraft, launch vehicles, strategic and tactical missile systems, and ground equipment. It was officially established in July 1999 as part of a Chinese government reform drive, having previously been one part of the former China Aerospace Corporation. Various incarnations of the program date back to 1956.",
+            "administrator": "Chairman & President: Lei Fanpei",
+            "founding_year": "1999",
+            "launchers": "Long March",
             "spacecraft": "",
             "launch_library_url": null,
-            "total_launch_count": 18,
-            "consecutive_successful_launches": 12,
-            "successful_launches": 17,
-            "failed_launches": 1,
-            "pending_launches": 1,
-            "consecutive_successful_landings": 0,
-            "successful_landings": 0,
-            "failed_landings": 0,
-            "attempted_landings": 0,
-            "info_url": "https://cas-space.com/",
-            "wiki_url": "https://en.wikipedia.org/wiki/CAS_Space",
-            "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cas2520space_logo_20220727081352.png",
-            "image_url": null,
-            "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cas2520space_nation_20230604193435.png"
+            "total_launch_count": 630,
+            "consecutive_successful_launches": 21,
+            "successful_launches": 614,
+            "failed_launches": 16,
+            "pending_launches": 9,
+            "consecutive_successful_landings": 1,
+            "successful_landings": 1,
+            "failed_landings": 1,
+            "attempted_landings": 2,
+            "info_url": "https://english.spacechina.com/",
+            "wiki_url": "https://en.wikipedia.org/wiki/China_Aerospace_Science_and_Technology_Corporation",
+            "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_logo_20220826093937.png",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_image_20191228094408.jpeg",
+            "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_nation_20230604193716.png"
           },
           "program": [],
-          "variant": "",
-          "alias": "",
-          "min_stage": 4,
-          "max_stage": 4,
-          "length": 30,
-          "diameter": 2.65,
-          "maiden_flight": "2022-07-27",
-          "launch_cost": null,
-          "launch_mass": 135,
-          "leo_capacity": 2000,
-          "gto_capacity": null,
-          "to_thrust": 1961,
-          "apogee": null,
-          "vehicle_range": null,
-          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/zhongke-1a_image_20220912002218.png",
-          "info_url": "https://en.cas-space.com/index/index/technology",
-          "wiki_url": null,
-          "total_launch_count": 16,
-          "consecutive_successful_launches": 10,
-          "successful_launches": 15,
-          "failed_launches": 1,
-          "pending_launches": 1,
-          "attempted_landings": 0,
-          "successful_landings": 0,
-          "failed_landings": 0,
-          "consecutive_successful_landings": 0
-        },
-        "launcher_stage": [],
-        "spacecraft_stage": null
-      },
-      "mission": {
-        "id": 7903,
-        "name": "Unknown Payload",
-        "description": "Details TBD.",
-        "launch_designator": null,
-        "type": "Unknown",
-        "orbit": {
-          "id": 25,
-          "name": "Unknown",
-          "abbrev": "N/A"
-        },
-        "agencies": [],
-        "info_urls": [],
-        "vid_urls": []
-      },
-      "pad": {
-        "id": 259,
-        "url": "https://ll.thespacedevs.com/2.2.0/pad/259/",
-        "agency_id": 88,
-        "name": "South China Sea (launch location 4)",
-        "description": "",
-        "info_url": null,
-        "wiki_url": null,
-        "map_url": "https://www.google.com/maps?q=21.133333%2C112.683333",
-        "latitude": "21.133333",
-        "longitude": "112.683333",
-        "location": {
-          "id": 185,
-          "url": "https://ll.thespacedevs.com/2.2.0/location/185/",
-          "name": "Haiyang Oriental Spaceport",
-          "country_code": "CHN",
-          "description": "Chinese orbital launch vehicle launches supporting sea port located at Haiyang, Shandong Province, with dedicated piers and rocket/payload processing facilities for Chinese launch vehicles’ sea launches, and (as part of its expansion project) land based launch pads on artificial islands for various test vehicles and launch vehicles of private and government launch services providers.\r\n\r\nIn operation as a remote base of Taiyuan Satellite Launch Center since 2019.",
-          "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_haiyang_oriental_spaceport_20251128181322.jpg",
-          "timezone_name": "Asia/Shanghai",
-          "total_launch_count": 29,
-          "total_landing_count": 0
-        },
-        "country_code": "CHN",
-        "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_south_china_sea_2528launch_location_42529_20261123153802.jpg",
-        "total_launch_count": 0,
-        "orbital_launch_attempt_count": 0
-      },
-      "infoURLs": [],
-      "vidURLs": [],
-      "webcast_live": false,
-      "timeline": [],
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/zhongke-1a_image_20220912002218.png",
-      "infographic": null,
-      "program": [],
-      "orbital_launch_attempt_count": 7455,
-      "location_launch_attempt_count": 30,
-      "pad_launch_attempt_count": 1,
-      "agency_launch_attempt_count": 19,
-      "orbital_launch_attempt_count_year": 282,
-      "location_launch_attempt_count_year": 9,
-      "pad_launch_attempt_count_year": 1,
-      "agency_launch_attempt_count_year": 8,
-      "pad_turnaround": "P0D",
-      "mission_patches": [],
-      "type": "detailed",
-      "ai_enrichment": {
-        "launch_id": "8b46d360-6b3b-423f-9036-d5568e485624",
-        "importance_score": 5,
-        "reasoning": "Standard operational mission.",
-        "key_facts": [
-          "Rocket: Kinetica 1",
-          "Launch Site: Haiyang Oriental Spaceport",
-          "Target Orbit: Unknown",
-          "Mission Type: Unknown"
-        ],
-        "viewing_info": {
-          "visible_from_europe": false,
-          "best_viewing_distance_km": 50,
-          "live_stream_recommended": true,
-          "visibility_window": "10 minutes before to 5 minutes after liftoff"
-        },
-        "tags": [],
-        "user_recommendation": "Worth watching if you're interested in space launches."
-      }
-    },
-    {
-      "id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/e2523821-9760-4cb4-ad1f-7ce2e30419bd/",
-      "slug": "kuaizhou-11-unknown-payload",
-      "flightclub_url": null,
-      "r_spacex_api_id": null,
-      "name": "Kuaizhou 11 | Unknown Payload",
-      "status": {
-        "id": 1,
-        "name": "Go for Launch",
-        "abbrev": "Go",
-        "description": "Current T-0 confirmed by official or reliable sources."
-      },
-      "last_updated": "2026-11-27T05:58:50Z",
-      "updates": [
-        {
-          "id": 16891,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "NET December 2 per new NOTAMs.",
-          "info_url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2845187#msg2845187",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-11-27T05:58:00Z"
-        },
-        {
-          "id": 16858,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "Rescheduled for NET December 1 per new NOTAMs, TBC.",
-          "info_url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2844385#msg2844385",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-11-24T10:47:00Z"
-        },
-        {
-          "id": 16751,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "Delayed to November TBD with cancellation of NOTAMs.",
-          "info_url": "https://forum.nasaspaceflight.com/index.php?topic=60516.msg2840513#msg2840513",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-11-12T15:54:00Z"
-        },
-        {
-          "id": 16726,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "Added launch per NOTAMs; Payload and launch vehicle identities extremely uncertain; possible launch with AZSPACE DEAR series experiments-hoisting spacecraft.",
-          "info_url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2839716#msg2839716",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-11-09T16:25:00Z"
-        }
-      ],
-      "net": "2026-12-02T11:55:00Z",
-      "net_precision": {
-        "id": 2,
-        "name": "Hour",
-        "abbrev": "HR",
-        "description": "The T-0 is accurate to the hour."
-      },
-      "window_end": "2026-12-02T12:33:00Z",
-      "window_start": "2026-12-02T11:48:00Z",
-      "probability": null,
-      "weather_concerns": null,
-      "holdreason": "",
-      "failreason": "",
-      "hashtag": null,
-      "launch_service_provider": {
-        "id": 194,
-        "url": "https://ll.thespacedevs.com/2.2.0/agencies/194/",
-        "name": "ExPace",
-        "featured": false,
-        "type": "Commercial",
-        "country_code": "CHN",
-        "abbrev": "EP",
-        "description": "ExPace is a Chinese space rocket company based in Wuhan, Hubei, China. It is a wholly owned subsidiary of missileer China Aerospace Science and Industry Corporation (CASIC), a Chinese state-owned company, and serves as its commercial rocket division. ExPace is focused on small satellite launchers to low Earth orbit.",
-        "administrator": "CEO: Zhang Di",
-        "founding_year": "2016",
-        "launchers": "",
-        "spacecraft": "",
-        "launch_library_url": null,
-        "total_launch_count": 35,
-        "consecutive_successful_launches": 6,
-        "successful_launches": 31,
-        "failed_launches": 4,
-        "pending_launches": 1,
-        "consecutive_successful_landings": 0,
-        "successful_landings": 0,
-        "failed_landings": 0,
-        "attempted_landings": 0,
-        "info_url": null,
-        "wiki_url": "https://en.wikipedia.org/wiki/ExPace",
-        "logo_url": null,
-        "image_url": null,
-        "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/expace_nation_20230608044150.png"
-      },
-      "rocket": {
-        "id": 9297,
-        "configuration": {
-          "id": 194,
-          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/194/",
-          "name": "Kuaizhou 11",
-          "active": true,
-          "reusable": false,
-          "description": "The Kuaizhou-11 (KZ-11), is a planned Chinese commercial launch vehicle.\r\n\r\nReportedly, the payload is about 1000 kg for low earth orbit and 700 kg for a sun-synchronous orbit.\r\n\r\nThe three stage rocket is possibly based on the DF-31 missile. It consists of three solid-fueled stages. The principal diameter is 2.2 m and the launch weight is 78 tons. the first stage features four grid rudders. The vehicle is launched from a launch truck.",
-          "family": "Kuaizhou",
-          "full_name": "Kuaizhou 11",
-          "manufacturer": {
-            "id": 194,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/194/",
-            "name": "ExPace",
-            "featured": false,
-            "type": "Commercial",
-            "country_code": "CHN",
-            "abbrev": "EP",
-            "description": "ExPace is a Chinese space rocket company based in Wuhan, Hubei, China. It is a wholly owned subsidiary of missileer China Aerospace Science and Industry Corporation (CASIC), a Chinese state-owned company, and serves as its commercial rocket division. ExPace is focused on small satellite launchers to low Earth orbit.",
-            "administrator": "CEO: Zhang Di",
-            "founding_year": "2016",
-            "launchers": "",
-            "spacecraft": "",
-            "launch_library_url": null,
-            "total_launch_count": 35,
-            "consecutive_successful_launches": 6,
-            "successful_launches": 31,
-            "failed_launches": 4,
-            "pending_launches": 1,
-            "consecutive_successful_landings": 0,
-            "successful_landings": 0,
-            "failed_landings": 0,
-            "attempted_landings": 0,
-            "info_url": null,
-            "wiki_url": "https://en.wikipedia.org/wiki/ExPace",
-            "logo_url": null,
-            "image_url": null,
-            "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/expace_nation_20230608044150.png"
-          },
-          "program": [],
-          "variant": "11",
+          "variant": "B",
           "alias": "",
           "min_stage": 3,
           "max_stage": 3,
-          "length": null,
-          "diameter": 2.2,
-          "maiden_flight": "2020-07-10",
+          "length": 44.1,
+          "diameter": 3.35,
+          "maiden_flight": "1999-05-10",
           "launch_cost": null,
-          "launch_mass": 78,
-          "leo_capacity": 1000,
-          "gto_capacity": null,
-          "to_thrust": null,
+          "launch_mass": 249,
+          "leo_capacity": 4200,
+          "gto_capacity": 1500,
+          "to_thrust": 2961,
           "apogee": null,
           "vehicle_range": null,
-          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_20240520155835.jpg",
+          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg",
           "info_url": null,
-          "wiki_url": null,
-          "total_launch_count": 7,
-          "consecutive_successful_launches": 6,
-          "successful_launches": 6,
+          "wiki_url": "https://en.wikipedia.org/wiki/Long_March_4B",
+          "total_launch_count": 59,
+          "consecutive_successful_launches": 39,
+          "successful_launches": 58,
           "failed_launches": 1,
-          "pending_launches": 1,
+          "pending_launches": 2,
           "attempted_landings": 0,
           "successful_landings": 0,
           "failed_landings": 0,
@@ -390,7 +140,7 @@
         "spacecraft_stage": null
       },
       "mission": {
-        "id": 7896,
+        "id": 7914,
         "name": "Unknown Payload",
         "description": "Details TBD.",
         "launch_designator": null,
@@ -405,16 +155,16 @@
         "vid_urls": []
       },
       "pad": {
-        "id": 21,
-        "url": "https://ll.thespacedevs.com/2.2.0/pad/21/",
+        "id": 22,
+        "url": "https://ll.thespacedevs.com/2.2.0/pad/22/",
         "agency_id": null,
-        "name": "Launch Area 95A",
+        "name": "Launch Area 94 (SLS-2 / 603)",
         "description": "",
         "info_url": null,
-        "wiki_url": "https://en.wikipedia.org/wiki/Jiuquan_Satellite_Launch_Center",
-        "map_url": "https://www.google.com/maps?q=40.969117,100.343333",
-        "latitude": "40.969117",
-        "longitude": "100.343333",
+        "wiki_url": "https://en.wikipedia.org/wiki/Jiuquan_Launch_Area_4",
+        "map_url": "https://www.google.com/maps?q=40.960482,100.298059",
+        "latitude": "40.960482",
+        "longitude": "100.298059",
         "location": {
           "id": 17,
           "url": "https://ll.thespacedevs.com/2.2.0/location/17/",
@@ -423,38 +173,38 @@
           "description": "Jiuquan Satellite Launch Center is a Chinese spaceport located between the Ejin, Alxa, Inner Mongolia and Hangtian Town, Jinta County, Jiuquan, Gansu Province. It is part of the Dongfeng Aerospace City (Base 10).",
           "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_17_20200803142429.jpg",
           "timezone_name": "Asia/Shanghai",
-          "total_launch_count": 304,
+          "total_launch_count": 305,
           "total_landing_count": 3
         },
         "country_code": "CHN",
-        "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_21_20200803143253.jpg",
-        "total_launch_count": 69,
-        "orbital_launch_attempt_count": 69
+        "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_22_20200803143437.jpg",
+        "total_launch_count": 140,
+        "orbital_launch_attempt_count": 140
       },
       "infoURLs": [],
       "vidURLs": [],
       "webcast_live": false,
       "timeline": [],
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_20240520155835.jpg",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg",
       "infographic": null,
       "program": [],
-      "orbital_launch_attempt_count": 7456,
-      "location_launch_attempt_count": 305,
-      "pad_launch_attempt_count": 70,
-      "agency_launch_attempt_count": 36,
-      "orbital_launch_attempt_count_year": 283,
-      "location_launch_attempt_count_year": 32,
-      "pad_launch_attempt_count_year": 6,
-      "agency_launch_attempt_count_year": 4,
-      "pad_turnaround": "P25DT12H18M",
+      "orbital_launch_attempt_count": 7461,
+      "location_launch_attempt_count": 306,
+      "pad_launch_attempt_count": 141,
+      "agency_launch_attempt_count": 631,
+      "orbital_launch_attempt_count_year": 288,
+      "location_launch_attempt_count_year": 33,
+      "pad_launch_attempt_count_year": 9,
+      "agency_launch_attempt_count_year": 61,
+      "pad_turnaround": "P28DT11H44M",
       "mission_patches": [],
       "type": "detailed",
       "ai_enrichment": {
-        "launch_id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
+        "launch_id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
         "importance_score": 5,
         "reasoning": "Standard operational mission.",
         "key_facts": [
-          "Rocket: Kuaizhou 11",
+          "Rocket: Long March 4B",
           "Launch Site: Jiuquan Satellite Launch Center, People's Republic of China",
           "Target Orbit: Unknown",
           "Mission Type: Unknown"
@@ -470,38 +220,46 @@
       }
     },
     {
-      "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/",
-      "slug": "falcon-9-block-5-nrol-132",
-      "flightclub_url": "https://flightclub.io/result?llId=5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
+      "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/",
+      "slug": "falcon-9-block-5-nrol-53",
+      "flightclub_url": null,
       "r_spacex_api_id": null,
-      "name": "Falcon 9 Block 5 | NROL-132",
+      "name": "Falcon 9 Block 5 | NROL-53",
       "status": {
-        "id": 8,
-        "name": "To Be Confirmed",
-        "abbrev": "TBC",
-        "description": "Awaiting official confirmation - current date is known with some certainty."
+        "id": 1,
+        "name": "Go for Launch",
+        "abbrev": "Go",
+        "description": "Current T-0 confirmed by official or reliable sources."
       },
-      "last_updated": "2026-11-29T11:29:44Z",
+      "last_updated": "2026-12-04T05:36:02Z",
       "updates": [
         {
-          "id": 16844,
+          "id": 16928,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "GO for launch.",
+          "info_url": "https://www.spacex.com/launches/nrol53",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-03T17:18:00Z"
+        },
+        {
+          "id": 16923,
           "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
           "comment": "Added launch.",
-          "info_url": "https://forum.nasaspaceflight.com/index.php?topic=66574.msg2844228#msg2844228",
+          "info_url": "https://forum.nasaspaceflight.com/index.php?topic=66645.msg2846262#msg2846262",
           "created_by": "Cosmic_Penguin",
-          "created_on": "2026-11-23T16:16:00Z"
+          "created_on": "2026-12-02T19:56:00Z"
         }
       ],
-      "net": "2026-12-02T20:30:00Z",
+      "net": "2026-12-10T14:01:00Z",
       "net_precision": {
         "id": 1,
         "name": "Minute",
         "abbrev": "MIN",
         "description": "The T-0 is accurate to the minute."
       },
-      "window_end": "2026-12-03T00:30:00Z",
-      "window_start": "2026-12-02T20:30:00Z",
+      "window_end": "2026-12-10T15:21:00Z",
+      "window_start": "2026-12-10T14:01:00Z",
       "probability": null,
       "weather_concerns": null,
       "holdreason": "",
@@ -521,15 +279,15 @@
         "launchers": "Falcon | Starship",
         "spacecraft": "Dragon",
         "launch_library_url": null,
-        "total_launch_count": 750,
-        "consecutive_successful_launches": 235,
-        "successful_launches": 735,
+        "total_launch_count": 754,
+        "consecutive_successful_launches": 239,
+        "successful_launches": 739,
         "failed_launches": 15,
         "pending_launches": 134,
-        "consecutive_successful_landings": 4,
-        "successful_landings": 694,
+        "consecutive_successful_landings": 8,
+        "successful_landings": 698,
         "failed_landings": 30,
-        "attempted_landings": 723,
+        "attempted_landings": 727,
         "info_url": "https://www.spacex.com/",
         "wiki_url": "https://en.wikipedia.org/wiki/SpaceX",
         "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_logo_20220826094919.png",
@@ -537,7 +295,7 @@
         "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_social_l_image_20260407054626.jpg"
       },
       "rocket": {
-        "id": 9309,
+        "id": 9311,
         "configuration": {
           "id": 164,
           "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/164/",
@@ -561,15 +319,15 @@
             "launchers": "Falcon | Starship",
             "spacecraft": "Dragon",
             "launch_library_url": null,
-            "total_launch_count": 750,
-            "consecutive_successful_launches": 235,
-            "successful_launches": 735,
+            "total_launch_count": 754,
+            "consecutive_successful_launches": 239,
+            "successful_launches": 739,
             "failed_launches": 15,
             "pending_launches": 134,
-            "consecutive_successful_landings": 4,
-            "successful_landings": 694,
+            "consecutive_successful_landings": 8,
+            "successful_landings": 698,
             "failed_landings": 30,
-            "attempted_landings": 723,
+            "attempted_landings": 727,
             "info_url": "https://www.spacex.com/",
             "wiki_url": "https://en.wikipedia.org/wiki/SpaceX",
             "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_logo_20220826094919.png",
@@ -673,74 +431,87 @@
           "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
           "info_url": "https://www.spacex.com/vehicles/falcon-9/",
           "wiki_url": "https://en.wikipedia.org/wiki/Falcon_9",
-          "total_launch_count": 650,
-          "consecutive_successful_launches": 352,
-          "successful_launches": 649,
+          "total_launch_count": 654,
+          "consecutive_successful_launches": 356,
+          "successful_launches": 653,
           "failed_launches": 1,
-          "pending_launches": 119,
-          "attempted_landings": 640,
-          "successful_landings": 635,
+          "pending_launches": 117,
+          "attempted_landings": 644,
+          "successful_landings": 639,
           "failed_landings": 5,
-          "consecutive_successful_landings": 335
+          "consecutive_successful_landings": 339
         },
         "launcher_stage": [
           {
-            "id": 1049,
+            "id": 1052,
             "type": "Core",
-            "reused": null,
-            "launcher_flight_number": null,
+            "reused": true,
+            "launcher_flight_number": 15,
             "launcher": {
-              "id": 106,
-              "url": "https://ll.thespacedevs.com/2.2.0/launcher/106/",
-              "details": "Booster serial number unknown.",
-              "flight_proven": false,
-              "serial_number": "Unknown F9",
-              "status": "N/A",
-              "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/106_image_20230708172214.png",
-              "successful_landings": null,
-              "attempted_landings": null,
-              "flights": null,
-              "last_launch_date": null,
-              "first_launch_date": null
+              "id": 199,
+              "url": "https://ll.thespacedevs.com/2.2.0/launcher/199/",
+              "details": "Falcon 9 booster.",
+              "flight_proven": true,
+              "serial_number": "B1097",
+              "status": "active",
+              "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/b1097_landing_a_image_20251219190818.jpg",
+              "successful_landings": 14,
+              "attempted_landings": 14,
+              "flights": 14,
+              "last_launch_date": "2026-11-22T12:23:56Z",
+              "first_launch_date": "2025-09-03T03:51:26Z"
             },
             "landing": {
-              "id": 1984,
+              "id": 1990,
               "attempt": true,
               "success": null,
-              "description": "The Falcon 9 first stage will land on ASDS OCISLY after its flight.",
-              "downrange_distance": 574,
+              "description": "The Falcon 9 first stage B1097 will land on Landing Zone 4 after its 15th flight.",
+              "downrange_distance": 0.4,
               "location": {
-                "id": 1,
-                "name": "Of Course I Still Love You",
-                "abbrev": "OCISLY",
-                "description": "The second ASDS barge, Of Course I Still Love You (OCISLY) services launches in the Pacific Ocean and was the site of the first landing of a SpaceX Falcon 9 first stage during CRS-8, the launch of a Dragon spacecraft to the International Space Station.",
-                "location": null,
-                "successful_landings": 237
+                "id": 7,
+                "name": "Landing Zone 4",
+                "abbrev": "LZ-4",
+                "description": "LZ at Vandenberg",
+                "location": {
+                  "id": 11,
+                  "url": "https://ll.thespacedevs.com/2.2.0/location/11/",
+                  "name": "Vandenberg SFB, CA, USA",
+                  "country_code": "USA",
+                  "description": "Vandenberg Space Force Base is a United States Space Force Base in Santa Barbara County, California. Established in 1941, Vandenberg Space Force Base is a space launch base, launching spacecraft from the Western Range, and also performs missile testing. The United States Space Force's Space Launch Delta 30 serves as the host delta for the base, equivalent to an Air Force air base wing. In addition to its military space launch mission, Vandenberg Space Force Base also hosts space launches for civil and commercial space entities, such as NASA and SpaceX.",
+                  "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_11_20200803142416.jpg",
+                  "timezone_name": "America/Los_Angeles",
+                  "total_launch_count": 930,
+                  "total_landing_count": 39
+                },
+                "successful_landings": 38
               },
               "type": {
-                "id": 1,
-                "name": "Autonomous Spaceport Drone Ship",
-                "abbrev": "ASDS",
-                "description": "An autonomous spaceport drone ship (ASDS) is an ocean-going vessel derived from a deck barge, outfitted with station-keeping engines and a large landing platform. Construction of such ships was commissioned by aerospace company SpaceX to allow for recovery of rocket first-stages at sea for high-velocity missions which do not carry enough fuel to return to the launch site after lofting spacecraft onto an orbital trajectory."
+                "id": 2,
+                "name": "Return to Launch Site",
+                "abbrev": "RTLS",
+                "description": "A return to launch site usually means that after stage separation the booster flips and does a burn back towards the launch site, landing near where it initially launched from."
               }
             },
-            "previous_flight_date": null,
-            "turn_around_time_days": null,
-            "previous_flight": null
+            "previous_flight_date": "2026-11-22T12:23:56Z",
+            "turn_around_time_days": 18,
+            "previous_flight": {
+              "id": "951a341f-236b-42fe-a667-4ab2fcf36eac",
+              "name": "Falcon 9 Block 5 | NROL-136"
+            }
           }
         ],
         "spacecraft_stage": null
       },
       "mission": {
-        "id": 7908,
-        "name": "NROL-132",
-        "description": "Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
+        "id": 7910,
+        "name": "NROL-53",
+        "description": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.",
         "launch_designator": null,
         "type": "Government/Top Secret",
         "orbit": {
-          "id": 8,
-          "name": "Low Earth Orbit",
-          "abbrev": "LEO"
+          "id": 25,
+          "name": "Unknown",
+          "abbrev": "N/A"
         },
         "agencies": [
           {
@@ -795,417 +566,13 @@
           "description": "Vandenberg Space Force Base is a United States Space Force Base in Santa Barbara County, California. Established in 1941, Vandenberg Space Force Base is a space launch base, launching spacecraft from the Western Range, and also performs missile testing. The United States Space Force's Space Launch Delta 30 serves as the host delta for the base, equivalent to an Air Force air base wing. In addition to its military space launch mission, Vandenberg Space Force Base also hosts space launches for civil and commercial space entities, such as NASA and SpaceX.",
           "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_11_20200803142416.jpg",
           "timezone_name": "America/Los_Angeles",
-          "total_launch_count": 927,
-          "total_landing_count": 38
+          "total_launch_count": 930,
+          "total_landing_count": 39
         },
         "country_code": "USA",
         "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_16_20200803143532.jpg",
-        "total_launch_count": 311,
-        "orbital_launch_attempt_count": 311
-      },
-      "infoURLs": [],
-      "vidURLs": [],
-      "webcast_live": false,
-      "timeline": [],
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg",
-      "infographic": null,
-      "program": [],
-      "orbital_launch_attempt_count": 7457,
-      "location_launch_attempt_count": 929,
-      "pad_launch_attempt_count": 313,
-      "agency_launch_attempt_count": 752,
-      "orbital_launch_attempt_count_year": 284,
-      "location_launch_attempt_count_year": 77,
-      "pad_launch_attempt_count_year": 75,
-      "agency_launch_attempt_count_year": 133,
-      "pad_turnaround": "P2DT18H4M",
-      "mission_patches": [
-        {
-          "id": 1057,
-          "name": "NROL-146",
-          "priority": 10,
-          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/nrol-146_mission_patch_20241020111152.png",
-          "agency": {
-            "id": 181,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/181/",
-            "name": "National Reconnaissance Office",
-            "type": "Government"
-          }
-        }
-      ],
-      "type": "detailed",
-      "ai_enrichment": {
-        "launch_id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-        "importance_score": 5,
-        "reasoning": "Standard operational mission.",
-        "key_facts": [
-          "Rocket: Falcon 9 Block 5",
-          "Launch Site: Vandenberg SFB, CA, USA",
-          "Target Orbit: Low Earth Orbit",
-          "Reusable rocket design",
-          "Mission Type: Government/Top Secret"
-        ],
-        "viewing_info": {
-          "visible_from_europe": true,
-          "best_viewing_distance_km": 50,
-          "live_stream_recommended": true,
-          "visibility_window": "10 minutes before to 5 minutes after liftoff"
-        },
-        "tags": [
-          "SpaceX",
-          "Reusable"
-        ],
-        "user_recommendation": "Worth watching if you're interested in space launches."
-      }
-    },
-    {
-      "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/",
-      "slug": "falcon-9-block-5-chorus",
-      "flightclub_url": null,
-      "r_spacex_api_id": null,
-      "name": "Falcon 9 Block 5 | CHORUS",
-      "status": {
-        "id": 1,
-        "name": "Go for Launch",
-        "abbrev": "Go",
-        "description": "Current T-0 confirmed by official or reliable sources."
-      },
-      "last_updated": "2026-11-25T18:22:04Z",
-      "updates": [
-        {
-          "id": 16878,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/lucas2520stauder_profile_20230526163835.jpg",
-          "comment": "Targeting 4th of December.",
-          "info_url": "https://www.spacex.com/launches/mdachorus",
-          "created_by": "hitura-nobad",
-          "created_on": "2026-11-25T17:17:00Z"
-        },
-        {
-          "id": 16669,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "NET December.",
-          "info_url": "https://www.launchphotography.com/Launch_Viewing_Guide.html",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-11-05T18:00:00Z"
-        },
-        {
-          "id": 12892,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "NET late 2026.",
-          "info_url": "https://services.cds.ca/docs_csn/06360153-00000001-000051924-MDASpace_MDA-PDF.pdf",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2025-11-14T23:31:00Z"
-        },
-        {
-          "id": 9522,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "NET mid-2026.",
-          "info_url": "https://filecache.investorroom.com/mr5ircnw_mda/536/MDA_Space_Ltd_Investor_Presentation-Nov-15-2024-FINAL.pdf",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2024-12-15T08:37:00Z"
-        },
-        {
-          "id": 5748,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "Added launch.",
-          "info_url": "https://www.newswire.ca/news-releases/mda-selects-spacex-to-launch-chorus-constellation-808478207.html",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2023-11-22T05:16:54Z"
-        }
-      ],
-      "net": "2026-12-04T12:55:00Z",
-      "net_precision": {
-        "id": 1,
-        "name": "Minute",
-        "abbrev": "MIN",
-        "description": "The T-0 is accurate to the minute."
-      },
-      "window_end": "2026-12-04T13:24:00Z",
-      "window_start": "2026-12-04T12:55:00Z",
-      "probability": null,
-      "weather_concerns": null,
-      "holdreason": "",
-      "failreason": "",
-      "hashtag": null,
-      "launch_service_provider": {
-        "id": 121,
-        "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
-        "name": "SpaceX",
-        "featured": true,
-        "type": "Commercial",
-        "country_code": "USA",
-        "abbrev": "SpX",
-        "description": "Space Exploration Technologies Corp., known as SpaceX, is an American aerospace manufacturer and space transport services company headquartered in Hawthorne, California. It was founded in 2002 by entrepreneur Elon Musk with the goal of reducing space transportation costs and enabling the colonization of Mars. SpaceX operates from many pads, on the East Coast of the US they operate from SLC-40 at Cape Canaveral Space Force Station and historic LC-39A at Kennedy Space Center. They also operate from SLC-4E at Vandenberg Space Force Base, California, usually for polar launches. Another launch site is being developed at Boca Chica, Texas.",
-        "administrator": "CEO: Elon Musk",
-        "founding_year": "2002",
-        "launchers": "Falcon | Starship",
-        "spacecraft": "Dragon",
-        "launch_library_url": null,
-        "total_launch_count": 750,
-        "consecutive_successful_launches": 235,
-        "successful_launches": 735,
-        "failed_launches": 15,
-        "pending_launches": 134,
-        "consecutive_successful_landings": 4,
-        "successful_landings": 694,
-        "failed_landings": 30,
-        "attempted_landings": 723,
-        "info_url": "https://www.spacex.com/",
-        "wiki_url": "https://en.wikipedia.org/wiki/SpaceX",
-        "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_logo_20220826094919.png",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-        "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_social_l_image_20260407054626.jpg"
-      },
-      "rocket": {
-        "id": 8100,
-        "configuration": {
-          "id": 164,
-          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/164/",
-          "name": "Falcon 9",
-          "active": true,
-          "reusable": true,
-          "description": "Falcon 9 is a two-stage rocket designed and manufactured by SpaceX for the reliable and safe transport of satellites and the Dragon spacecraft into orbit. The Block 5 variant is the fifth major interval aimed at improving upon the ability for rapid reusability.",
-          "family": "Falcon",
-          "full_name": "Falcon 9 Block 5",
-          "manufacturer": {
-            "id": 121,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
-            "name": "SpaceX",
-            "featured": true,
-            "type": "Commercial",
-            "country_code": "USA",
-            "abbrev": "SpX",
-            "description": "Space Exploration Technologies Corp., known as SpaceX, is an American aerospace manufacturer and space transport services company headquartered in Hawthorne, California. It was founded in 2002 by entrepreneur Elon Musk with the goal of reducing space transportation costs and enabling the colonization of Mars. SpaceX operates from many pads, on the East Coast of the US they operate from SLC-40 at Cape Canaveral Space Force Station and historic LC-39A at Kennedy Space Center. They also operate from SLC-4E at Vandenberg Space Force Base, California, usually for polar launches. Another launch site is being developed at Boca Chica, Texas.",
-            "administrator": "CEO: Elon Musk",
-            "founding_year": "2002",
-            "launchers": "Falcon | Starship",
-            "spacecraft": "Dragon",
-            "launch_library_url": null,
-            "total_launch_count": 750,
-            "consecutive_successful_launches": 235,
-            "successful_launches": 735,
-            "failed_launches": 15,
-            "pending_launches": 134,
-            "consecutive_successful_landings": 4,
-            "successful_landings": 694,
-            "failed_landings": 30,
-            "attempted_landings": 723,
-            "info_url": "https://www.spacex.com/",
-            "wiki_url": "https://en.wikipedia.org/wiki/SpaceX",
-            "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_logo_20220826094919.png",
-            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-            "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_social_l_image_20260407054626.jpg"
-          },
-          "program": [
-            {
-              "id": 5,
-              "url": "https://ll.thespacedevs.com/2.2.0/program/5/",
-              "name": "Commercial Crew Program",
-              "description": "The Commercial Crew Program (CCP) is a human spaceflight program operated by NASA, in association with American aerospace manufacturers Boeing and SpaceX. The program conducts rotations between the expeditions of the International Space Station program, transporting crews to and from the International Space Station (ISS) aboard Boeing Starliner and SpaceX Crew Dragon capsules, in the first crewed orbital spaceflights operated by private companies.",
-              "agencies": [
-                {
-                  "id": 80,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/80/",
-                  "name": "Boeing",
-                  "type": "Commercial"
-                },
-                {
-                  "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/",
-                  "name": "National Aeronautics and Space Administration",
-                  "type": "Government"
-                },
-                {
-                  "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
-                  "name": "SpaceX",
-                  "type": "Commercial"
-                }
-              ],
-              "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/commercial2520_program_20200820201209.png",
-              "start_date": "2011-04-18T00:00:00Z",
-              "end_date": null,
-              "info_url": "https://www.nasa.gov/exploration/commercial/crew/index.html",
-              "wiki_url": "https://en.wikipedia.org/wiki/Commercial_Crew_Program",
-              "mission_patches": [],
-              "type": {
-                "id": 2,
-                "name": "Human Spaceflight"
-              }
-            },
-            {
-              "id": 11,
-              "url": "https://ll.thespacedevs.com/2.2.0/program/11/",
-              "name": "Commercial Resupply Services",
-              "description": "Commercial Resupply Services (CRS) are a series of flights awarded by NASA for the delivery of cargo and supplies to the International Space Station.The first CRS contracts were signed in 2008 and awarded $1.6 billion to SpaceX for twelve cargo Dragon and $1.9 billion to Orbital Sciences for eight Cygnus flights, covering deliveries to 2016. The Falcon 9 and Antares rockets were also developed under the CRS program to deliver cargo spacecraft to the ISS.",
-              "agencies": [
-                {
-                  "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/",
-                  "name": "National Aeronautics and Space Administration",
-                  "type": "Government"
-                },
-                {
-                  "id": 257,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/257/",
-                  "name": "Northrop Grumman Space Systems",
-                  "type": "Commercial"
-                },
-                {
-                  "id": 1020,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/1020/",
-                  "name": "Sierra Nevada Corporation",
-                  "type": "Commercial"
-                },
-                {
-                  "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
-                  "name": "SpaceX",
-                  "type": "Commercial"
-                }
-              ],
-              "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/commercial2520_program_20201129212219.png",
-              "start_date": "2008-12-23T00:00:00Z",
-              "end_date": null,
-              "info_url": null,
-              "wiki_url": "https://en.wikipedia.org/wiki/Commercial_Resupply_Services#Commercial_Resupply_Services",
-              "mission_patches": [],
-              "type": {
-                "id": 2,
-                "name": "Human Spaceflight"
-              }
-            }
-          ],
-          "variant": "Block 5",
-          "alias": "",
-          "min_stage": 2,
-          "max_stage": 2,
-          "length": 70,
-          "diameter": 3.65,
-          "maiden_flight": "2018-05-11",
-          "launch_cost": "52000000",
-          "launch_mass": 549,
-          "leo_capacity": 22800,
-          "gto_capacity": 8300,
-          "to_thrust": 7607,
-          "apogee": 200,
-          "vehicle_range": null,
-          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-          "info_url": "https://www.spacex.com/vehicles/falcon-9/",
-          "wiki_url": "https://en.wikipedia.org/wiki/Falcon_9",
-          "total_launch_count": 650,
-          "consecutive_successful_launches": 352,
-          "successful_launches": 649,
-          "failed_launches": 1,
-          "pending_launches": 119,
-          "attempted_landings": 640,
-          "successful_landings": 635,
-          "failed_landings": 5,
-          "consecutive_successful_landings": 335
-        },
-        "launcher_stage": [
-          {
-            "id": 1051,
-            "type": "Core",
-            "reused": true,
-            "launcher_flight_number": 15,
-            "launcher": {
-              "id": 190,
-              "url": "https://ll.thespacedevs.com/2.2.0/launcher/190/",
-              "details": "Falcon 9 booster.",
-              "flight_proven": true,
-              "serial_number": "B1090",
-              "status": "active",
-              "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/b1090_at_lz-1__image_20250316065021.jpg",
-              "successful_landings": 14,
-              "attempted_landings": 14,
-              "flights": 14,
-              "last_launch_date": "2026-08-16T01:12:14Z",
-              "first_launch_date": "2024-12-17T22:26:00Z"
-            },
-            "landing": {
-              "id": 1987,
-              "attempt": true,
-              "success": null,
-              "description": "The Falcon 9 first stage B1090 will land back at the launch site after its 15th flight.",
-              "downrange_distance": 0.3,
-              "location": {
-                "id": 62,
-                "name": "Landing Zone 40",
-                "abbrev": "LZ-40",
-                "description": "Landing Pad at SLC-40 for Falcon 9 boosters. Built as an replacement for LZ-1 & LZ-2.",
-                "location": {
-                  "id": 12,
-                  "url": "https://ll.thespacedevs.com/2.2.0/location/12/",
-                  "name": "Cape Canaveral SFS, FL, USA",
-                  "country_code": "USA",
-                  "description": "Cape Canaveral Space Force Station (CCSFS) is an installation of the United States Space Force's Space Launch Delta 45, located on Cape Canaveral in Brevard County, Florida.",
-                  "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_12_20200803142519.jpg",
-                  "timezone_name": "America/New_York",
-                  "total_launch_count": 1134,
-                  "total_landing_count": 84
-                },
-                "successful_landings": 8
-              },
-              "type": {
-                "id": 2,
-                "name": "Return to Launch Site",
-                "abbrev": "RTLS",
-                "description": "A return to launch site usually means that after stage separation the booster flips and does a burn back towards the launch site, landing near where it initially launched from."
-              }
-            },
-            "previous_flight_date": "2026-08-16T01:12:14Z",
-            "turn_around_time_days": 110,
-            "previous_flight": {
-              "id": "be8b4b0d-1989-48a5-a96d-e8e4d59ed8b3",
-              "name": "Falcon 9 Block 5 | Globalstar 2-R Mission 1 (x 8)"
-            }
-          }
-        ],
-        "spacecraft_stage": null
-      },
-      "mission": {
-        "id": 6657,
-        "name": "CHORUS",
-        "description": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation services. Operating in a unique mid-inclination orbit, CHORUS will be able to image day or night, regardless of weather conditions, with daily access of up to 95% of the coverage area. From an industry-leading 700km-wide imaging swath down to sub-metre high resolution, CHORUS will provide the most extensive and unrivalled Earth observation radar imaging capacity available on the market in a single mission.\r\n\r\nAlso on board this mission are 2 satellites from ICEYE and PECCY.",
-        "launch_designator": null,
-        "type": "Earth Science",
-        "orbit": {
-          "id": 8,
-          "name": "Low Earth Orbit",
-          "abbrev": "LEO"
-        },
-        "agencies": [],
-        "info_urls": [],
-        "vid_urls": []
-      },
-      "pad": {
-        "id": 80,
-        "url": "https://ll.thespacedevs.com/2.2.0/pad/80/",
-        "agency_id": 121,
-        "name": "Space Launch Complex 40",
-        "description": "",
-        "info_url": null,
-        "wiki_url": "https://en.wikipedia.org/wiki/Cape_Canaveral_Air_Force_Station_Space_Launch_Complex_40",
-        "map_url": "https://www.google.com/maps?q=28.56194122,-80.57735736",
-        "latitude": "28.56194122",
-        "longitude": "-80.57735736",
-        "location": {
-          "id": 12,
-          "url": "https://ll.thespacedevs.com/2.2.0/location/12/",
-          "name": "Cape Canaveral SFS, FL, USA",
-          "country_code": "USA",
-          "description": "Cape Canaveral Space Force Station (CCSFS) is an installation of the United States Space Force's Space Launch Delta 45, located on Cape Canaveral in Brevard County, Florida.",
-          "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_12_20200803142519.jpg",
-          "timezone_name": "America/New_York",
-          "total_launch_count": 1134,
-          "total_landing_count": 84
-        },
-        "country_code": "USA",
-        "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_80_20200803143323.jpg",
-        "total_launch_count": 405,
-        "orbital_launch_attempt_count": 405
+        "total_launch_count": 314,
+        "orbital_launch_attempt_count": 314
       },
       "infoURLs": [
         {
@@ -1214,7 +581,7 @@
           "title": "SpaceX",
           "description": "SpaceX designs, manufactures and launches advanced rockets and spacecraft. The company was founded in 2002 to revolutionize space technology, with the ultimate goal of enabling people to live on other planets.",
           "feature_image": null,
-          "url": "https://www.spacex.com/launches/mdachorus",
+          "url": "https://www.spacex.com/launches/nrol53",
           "type": {
             "id": 1,
             "name": "Official Page"
@@ -1231,10 +598,10 @@
           "priority": 10,
           "source": "x.com",
           "publisher": "X",
-          "title": "MDA Space – MDA CHORUS Mission",
+          "title": "NROL-53 Mission",
           "description": "Livestream on X",
-          "feature_image": "https://pbs.twimg.com/media/HX_Glv3WgAA21pT.jpg",
-          "url": "https://x.com/i/broadcasts/2VNlrbYvYNmMgM",
+          "feature_image": "https://pbs.twimg.com/media/HYoVUoJa4AAdpDA.jpg",
+          "url": "https://x.com/i/broadcasts/2kEKJMMMkmNnPq",
           "type": {
             "id": 1,
             "name": "Official Webcast"
@@ -1244,7 +611,7 @@
             "name": "English",
             "code": "en"
           },
-          "start_time": "2026-12-04T12:35:00Z",
+          "start_time": "2026-12-10T13:49:00Z",
           "end_time": null
         }
       ],
@@ -1260,17 +627,17 @@
         },
         {
           "type": {
-            "id": 2,
-            "abbrev": "Prop Load",
-            "description": "Start of propelland loading"
+            "id": 3,
+            "abbrev": "Stage 1 LOX Load",
+            "description": "Start of liquid oxygen loading in the first stage"
           },
           "relative_time": "-PT35M"
         },
         {
           "type": {
-            "id": 3,
-            "abbrev": "Stage 1 LOX Load",
-            "description": "Start of liquid oxygen loading in the first stage"
+            "id": 2,
+            "abbrev": "Prop Load",
+            "description": "Start of propelland loading"
           },
           "relative_time": "-PT35M"
         },
@@ -1336,7 +703,7 @@
             "abbrev": "Max-Q",
             "description": "Maximum dynamic pressure"
           },
-          "relative_time": "PT1M8S"
+          "relative_time": "PT1M4S"
         },
         {
           "type": {
@@ -1344,7 +711,7 @@
             "abbrev": "MECO",
             "description": "Cut-off of the main engine"
           },
-          "relative_time": "PT2M15S"
+          "relative_time": "PT2M11S"
         },
         {
           "type": {
@@ -1352,15 +719,7 @@
             "abbrev": "Stage 2 Separation",
             "description": "Separation of the second stage from the first"
           },
-          "relative_time": "PT2M19S"
-        },
-        {
-          "type": {
-            "id": 107,
-            "abbrev": "Stage 1 Flip",
-            "description": "Flip maneuver of the first stage"
-          },
-          "relative_time": "PT2M23S"
+          "relative_time": "PT2M15S"
         },
         {
           "type": {
@@ -1368,7 +727,7 @@
             "abbrev": "SES-1",
             "description": "First start of the second engine"
           },
-          "relative_time": "PT2M26S"
+          "relative_time": "PT2M22S"
         },
         {
           "type": {
@@ -1376,7 +735,7 @@
             "abbrev": "Booster Boostback Burn Startup",
             "description": "Start of the booster boostback burn"
           },
-          "relative_time": "PT2M32S"
+          "relative_time": "PT2M28S"
         },
         {
           "type": {
@@ -1384,7 +743,7 @@
             "abbrev": "Fairing Separation",
             "description": "Separation of the payload fairing"
           },
-          "relative_time": "PT3M2S"
+          "relative_time": "PT2M57S"
         },
         {
           "type": {
@@ -1392,7 +751,7 @@
             "abbrev": "Booster Boostback Burn Shutdown",
             "description": "End of the booster boostback burn"
           },
-          "relative_time": "PT3M28S"
+          "relative_time": "PT3M25S"
         },
         {
           "type": {
@@ -1400,7 +759,7 @@
             "abbrev": "Entry Burn Startup",
             "description": "Start of the atmospheric entry burn"
           },
-          "relative_time": "PT6M1S"
+          "relative_time": "PT6M9S"
         },
         {
           "type": {
@@ -1408,7 +767,7 @@
             "abbrev": "Entry Burn Shutdown",
             "description": "End of the atmospheric entry burn"
           },
-          "relative_time": "PT6M9S"
+          "relative_time": "PT6M26S"
         },
         {
           "type": {
@@ -1416,7 +775,7 @@
             "abbrev": "Stage 1 Landing Burn",
             "description": "Start of the first stage landing burn"
           },
-          "relative_time": "PT7M10S"
+          "relative_time": "PT7M27S"
         },
         {
           "type": {
@@ -1424,113 +783,46 @@
             "abbrev": "Stage 1 Landing",
             "description": "Landing of the first stage"
           },
-          "relative_time": "PT7M27S"
-        },
-        {
-          "type": {
-            "id": 20,
-            "abbrev": "SECO-1",
-            "description": "First cut-off of the second engine"
-          },
-          "relative_time": "PT7M57S"
-        },
-        {
-          "type": {
-            "id": 21,
-            "abbrev": "SES-2",
-            "description": "Second start of the second engine"
-          },
-          "relative_time": "PT46M32S"
-        },
-        {
-          "type": {
-            "id": 22,
-            "abbrev": "SECO-2",
-            "description": "Second cut-off of the second engine"
-          },
-          "relative_time": "PT46M37S"
-        },
-        {
-          "type": {
-            "id": 35,
-            "abbrev": "Payload Separation",
-            "description": "Final deployment of the payload from the rocket"
-          },
-          "relative_time": "PT51M4S"
-        },
-        {
-          "type": {
-            "id": 35,
-            "abbrev": "Payload Separation",
-            "description": "Final deployment of the payload from the rocket"
-          },
-          "relative_time": "PT56M24S"
-        },
-        {
-          "type": {
-            "id": 80,
-            "abbrev": "SES-3",
-            "description": "Third start of the second engine"
-          },
-          "relative_time": "PT1H54M36S"
-        },
-        {
-          "type": {
-            "id": 81,
-            "abbrev": "SECO-3",
-            "description": "Third cut-off of the second engine"
-          },
-          "relative_time": "PT1H55M13S"
-        },
-        {
-          "type": {
-            "id": 35,
-            "abbrev": "Payload Separation",
-            "description": "Final deployment of the payload from the rocket"
-          },
-          "relative_time": "PT2H38S"
-        },
-        {
-          "type": {
-            "id": 35,
-            "abbrev": "Payload Separation",
-            "description": "Final deployment of the payload from the rocket"
-          },
-          "relative_time": "PT2H58S"
-        },
-        {
-          "type": {
-            "id": 35,
-            "abbrev": "Payload Separation",
-            "description": "Final deployment of the payload from the rocket"
-          },
-          "relative_time": "PT2H1M18S"
+          "relative_time": "PT7M52S"
         }
       ],
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
       "infographic": null,
       "program": [],
-      "orbital_launch_attempt_count": 7458,
-      "location_launch_attempt_count": 1135,
-      "pad_launch_attempt_count": 406,
-      "agency_launch_attempt_count": 753,
-      "orbital_launch_attempt_count_year": 285,
-      "location_launch_attempt_count_year": 59,
-      "pad_launch_attempt_count_year": 52,
-      "agency_launch_attempt_count_year": 134,
-      "pad_turnaround": "P4DT21H7M37S",
-      "mission_patches": [],
+      "orbital_launch_attempt_count": 7462,
+      "location_launch_attempt_count": 931,
+      "pad_launch_attempt_count": 315,
+      "agency_launch_attempt_count": 755,
+      "orbital_launch_attempt_count_year": 289,
+      "location_launch_attempt_count_year": 79,
+      "pad_launch_attempt_count_year": 77,
+      "agency_launch_attempt_count_year": 136,
+      "pad_turnaround": "P2DT22H11M",
+      "mission_patches": [
+        {
+          "id": 1360,
+          "name": "NROL-53",
+          "priority": 10,
+          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/nrol-53_mission_patch_20261204053553.png",
+          "agency": {
+            "id": 121,
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
+            "name": "SpaceX",
+            "type": "Commercial"
+          }
+        }
+      ],
       "type": "detailed",
       "ai_enrichment": {
-        "launch_id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
+        "launch_id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
         "importance_score": 5,
         "reasoning": "Standard operational mission.",
         "key_facts": [
           "Rocket: Falcon 9 Block 5",
-          "Launch Site: Cape Canaveral SFS, FL, USA",
-          "Target Orbit: Low Earth Orbit",
+          "Launch Site: Vandenberg SFB, CA, USA",
+          "Target Orbit: Unknown",
           "Reusable rocket design",
-          "Mission Type: Earth Science"
+          "Mission Type: Government/Top Secret"
         ],
         "viewing_info": {
           "visible_from_europe": true,
@@ -1546,46 +838,38 @@
       }
     },
     {
-      "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/5ce59e3a-c343-430f-ae4e-e608ba536754/",
-      "slug": "long-march-12-satnet-leo-group-tbd",
+      "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/4fa7ff46-0475-41a1-ab4b-3eeea7386f54/",
+      "slug": "long-march-4b-unknown-payload-2",
       "flightclub_url": null,
       "r_spacex_api_id": null,
-      "name": "Long March 12 | SatNet LEO Group TBD?",
+      "name": "Long March 4B | Unknown Payload",
       "status": {
-        "id": 8,
-        "name": "To Be Confirmed",
-        "abbrev": "TBC",
-        "description": "Awaiting official confirmation - current date is known with some certainty."
+        "id": 1,
+        "name": "Go for Launch",
+        "abbrev": "Go",
+        "description": "Current T-0 confirmed by official or reliable sources."
       },
-      "last_updated": "2026-11-20T00:22:19Z",
+      "last_updated": "2026-12-07T07:52:44Z",
       "updates": [
         {
-          "id": 16808,
+          "id": 16947,
           "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "Delayed to NET December 10 per new NOTAMs, TBC.",
-          "info_url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2843270#msg2843270",
+          "comment": "Added launch per NOTAMs; Payload and launch vehicle identities highly uncertain.",
+          "info_url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2847205#msg2847205",
           "created_by": "Cosmic_Penguin",
-          "created_on": "2026-11-20T00:22:00Z"
-        },
-        {
-          "id": 16628,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "Added launch per NOTAMs; Payload identity uncertain.",
-          "info_url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2837228#msg2837228",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-10-30T13:59:00Z"
+          "created_on": "2026-12-07T07:52:00Z"
         }
       ],
-      "net": "2026-12-10T07:00:00Z",
+      "net": "2026-12-11T03:10:00Z",
       "net_precision": {
         "id": 2,
         "name": "Hour",
         "abbrev": "HR",
         "description": "The T-0 is accurate to the hour."
       },
-      "window_end": "2026-12-10T10:00:00Z",
-      "window_start": "2026-12-10T07:00:00Z",
+      "window_end": "2026-12-11T03:31:00Z",
+      "window_start": "2026-12-11T03:03:00Z",
       "probability": null,
       "weather_concerns": null,
       "holdreason": "",
@@ -1609,7 +893,617 @@
         "consecutive_successful_launches": 21,
         "successful_launches": 614,
         "failed_launches": 16,
-        "pending_launches": 6,
+        "pending_launches": 9,
+        "consecutive_successful_landings": 1,
+        "successful_landings": 1,
+        "failed_landings": 1,
+        "attempted_landings": 2,
+        "info_url": "https://english.spacechina.com/",
+        "wiki_url": "https://en.wikipedia.org/wiki/China_Aerospace_Science_and_Technology_Corporation",
+        "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_logo_20220826093937.png",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_image_20191228094408.jpeg",
+        "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_nation_20230604193716.png"
+      },
+      "rocket": {
+        "id": 9317,
+        "configuration": {
+          "id": 10,
+          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/10/",
+          "name": "Long March 4B",
+          "active": true,
+          "reusable": false,
+          "description": "The Long March 4B (Chinese: 长征四号乙火箭), also known as the Chang Zheng 4B, CZ-4B and LM-4B is a Chinese orbital carrier rocket. Launched from Launch Complex 1 at the Taiyuan Satellite Launch Center, it is a 3-stage rocket, used mostly to place satellites into low Earth and sun synchronous orbits.",
+          "family": "Long March",
+          "full_name": "Long March 4B",
+          "manufacturer": {
+            "id": 88,
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/88/",
+            "name": "China Aerospace Science and Technology Corporation",
+            "featured": true,
+            "type": "Government",
+            "country_code": "CHN",
+            "abbrev": "CASC",
+            "description": "The China Aerospace Science and Technology Corporation (CASC) is the main contractor for the Chinese space program. It is state-owned and has a number of subordinate entities which design, develop and manufacture a range of spacecraft, launch vehicles, strategic and tactical missile systems, and ground equipment. It was officially established in July 1999 as part of a Chinese government reform drive, having previously been one part of the former China Aerospace Corporation. Various incarnations of the program date back to 1956.",
+            "administrator": "Chairman & President: Lei Fanpei",
+            "founding_year": "1999",
+            "launchers": "Long March",
+            "spacecraft": "",
+            "launch_library_url": null,
+            "total_launch_count": 630,
+            "consecutive_successful_launches": 21,
+            "successful_launches": 614,
+            "failed_launches": 16,
+            "pending_launches": 9,
+            "consecutive_successful_landings": 1,
+            "successful_landings": 1,
+            "failed_landings": 1,
+            "attempted_landings": 2,
+            "info_url": "https://english.spacechina.com/",
+            "wiki_url": "https://en.wikipedia.org/wiki/China_Aerospace_Science_and_Technology_Corporation",
+            "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_logo_20220826093937.png",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_image_20191228094408.jpeg",
+            "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_nation_20230604193716.png"
+          },
+          "program": [],
+          "variant": "B",
+          "alias": "",
+          "min_stage": 3,
+          "max_stage": 3,
+          "length": 44.1,
+          "diameter": 3.35,
+          "maiden_flight": "1999-05-10",
+          "launch_cost": null,
+          "launch_mass": 249,
+          "leo_capacity": 4200,
+          "gto_capacity": 1500,
+          "to_thrust": 2961,
+          "apogee": null,
+          "vehicle_range": null,
+          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg",
+          "info_url": null,
+          "wiki_url": "https://en.wikipedia.org/wiki/Long_March_4B",
+          "total_launch_count": 59,
+          "consecutive_successful_launches": 39,
+          "successful_launches": 58,
+          "failed_launches": 1,
+          "pending_launches": 2,
+          "attempted_landings": 0,
+          "successful_landings": 0,
+          "failed_landings": 0,
+          "consecutive_successful_landings": 0
+        },
+        "launcher_stage": [],
+        "spacecraft_stage": null
+      },
+      "mission": {
+        "id": 7916,
+        "name": "Unknown Payload",
+        "description": "Details TBD.",
+        "launch_designator": null,
+        "type": "Unknown",
+        "orbit": {
+          "id": 25,
+          "name": "Unknown",
+          "abbrev": "N/A"
+        },
+        "agencies": [],
+        "info_urls": [],
+        "vid_urls": []
+      },
+      "pad": {
+        "id": 25,
+        "url": "https://ll.thespacedevs.com/2.2.0/pad/25/",
+        "agency_id": null,
+        "name": "Launch Complex 9",
+        "description": "",
+        "info_url": null,
+        "wiki_url": null,
+        "map_url": "https://www.google.com/maps?q=38.863128,111.589567",
+        "latitude": "38.863128",
+        "longitude": "111.589567",
+        "location": {
+          "id": 19,
+          "url": "https://ll.thespacedevs.com/2.2.0/location/19/",
+          "name": "Taiyuan Satellite Launch Center, People's Republic of China",
+          "country_code": "CHN",
+          "description": "The Taiyuan Satellite Launch Center is a People's Republic of China space and defense launch facility. It is situated in Kelan County, Xinzhou, Shanxi Province and is the second of four launch sites having been founded in March 1966 and coming into full operation in 1968.",
+          "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_19_20200803142421.jpg",
+          "timezone_name": "Asia/Shanghai",
+          "total_launch_count": 166,
+          "total_landing_count": 0
+        },
+        "country_code": "CHN",
+        "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_25_20200803143501.jpg",
+        "total_launch_count": 81,
+        "orbital_launch_attempt_count": 81
+      },
+      "infoURLs": [],
+      "vidURLs": [],
+      "webcast_live": false,
+      "timeline": [],
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg",
+      "infographic": null,
+      "program": [],
+      "orbital_launch_attempt_count": 7463,
+      "location_launch_attempt_count": 167,
+      "pad_launch_attempt_count": 82,
+      "agency_launch_attempt_count": 632,
+      "orbital_launch_attempt_count_year": 290,
+      "location_launch_attempt_count_year": 18,
+      "pad_launch_attempt_count_year": 5,
+      "agency_launch_attempt_count_year": 62,
+      "pad_turnaround": "P22DT4H19M",
+      "mission_patches": [],
+      "type": "detailed",
+      "ai_enrichment": {
+        "launch_id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
+        "importance_score": 5,
+        "reasoning": "Standard operational mission.",
+        "key_facts": [
+          "Rocket: Long March 4B",
+          "Launch Site: Taiyuan Satellite Launch Center, People's Republic of China",
+          "Target Orbit: Unknown",
+          "Mission Type: Unknown"
+        ],
+        "viewing_info": {
+          "visible_from_europe": false,
+          "best_viewing_distance_km": 50,
+          "live_stream_recommended": true,
+          "visibility_window": "10 minutes before to 5 minutes after liftoff"
+        },
+        "tags": [],
+        "user_recommendation": "Worth watching if you're interested in space launches."
+      }
+    },
+    {
+      "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/204d06d4-dc38-4551-9f8b-129db30504c5/",
+      "slug": "falcon-9-block-5-ussf-xxx-th-4",
+      "flightclub_url": null,
+      "r_spacex_api_id": null,
+      "name": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
+      "status": {
+        "id": 8,
+        "name": "To Be Confirmed",
+        "abbrev": "TBC",
+        "description": "Awaiting official confirmation - current date is known with some certainty."
+      },
+      "last_updated": "2026-12-02T20:04:54Z",
+      "updates": [
+        {
+          "id": 16924,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Added launch.",
+          "info_url": "https://forum.nasaspaceflight.com/index.php?topic=66647.msg2846287#msg2846287",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-02T20:04:00Z"
+        }
+      ],
+      "net": "2026-12-13T00:20:00Z",
+      "net_precision": {
+        "id": 1,
+        "name": "Minute",
+        "abbrev": "MIN",
+        "description": "The T-0 is accurate to the minute."
+      },
+      "window_end": "2026-12-13T04:20:00Z",
+      "window_start": "2026-12-13T00:20:00Z",
+      "probability": null,
+      "weather_concerns": null,
+      "holdreason": "",
+      "failreason": "",
+      "hashtag": null,
+      "launch_service_provider": {
+        "id": 121,
+        "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
+        "name": "SpaceX",
+        "featured": true,
+        "type": "Commercial",
+        "country_code": "USA",
+        "abbrev": "SpX",
+        "description": "Space Exploration Technologies Corp., known as SpaceX, is an American aerospace manufacturer and space transport services company headquartered in Hawthorne, California. It was founded in 2002 by entrepreneur Elon Musk with the goal of reducing space transportation costs and enabling the colonization of Mars. SpaceX operates from many pads, on the East Coast of the US they operate from SLC-40 at Cape Canaveral Space Force Station and historic LC-39A at Kennedy Space Center. They also operate from SLC-4E at Vandenberg Space Force Base, California, usually for polar launches. Another launch site is being developed at Boca Chica, Texas.",
+        "administrator": "CEO: Elon Musk",
+        "founding_year": "2002",
+        "launchers": "Falcon | Starship",
+        "spacecraft": "Dragon",
+        "launch_library_url": null,
+        "total_launch_count": 754,
+        "consecutive_successful_launches": 239,
+        "successful_launches": 739,
+        "failed_launches": 15,
+        "pending_launches": 134,
+        "consecutive_successful_landings": 8,
+        "successful_landings": 698,
+        "failed_landings": 30,
+        "attempted_landings": 727,
+        "info_url": "https://www.spacex.com/",
+        "wiki_url": "https://en.wikipedia.org/wiki/SpaceX",
+        "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_logo_20220826094919.png",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+        "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_social_l_image_20260407054626.jpg"
+      },
+      "rocket": {
+        "id": 9312,
+        "configuration": {
+          "id": 164,
+          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/164/",
+          "name": "Falcon 9",
+          "active": true,
+          "reusable": true,
+          "description": "Falcon 9 is a two-stage rocket designed and manufactured by SpaceX for the reliable and safe transport of satellites and the Dragon spacecraft into orbit. The Block 5 variant is the fifth major interval aimed at improving upon the ability for rapid reusability.",
+          "family": "Falcon",
+          "full_name": "Falcon 9 Block 5",
+          "manufacturer": {
+            "id": 121,
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
+            "name": "SpaceX",
+            "featured": true,
+            "type": "Commercial",
+            "country_code": "USA",
+            "abbrev": "SpX",
+            "description": "Space Exploration Technologies Corp., known as SpaceX, is an American aerospace manufacturer and space transport services company headquartered in Hawthorne, California. It was founded in 2002 by entrepreneur Elon Musk with the goal of reducing space transportation costs and enabling the colonization of Mars. SpaceX operates from many pads, on the East Coast of the US they operate from SLC-40 at Cape Canaveral Space Force Station and historic LC-39A at Kennedy Space Center. They also operate from SLC-4E at Vandenberg Space Force Base, California, usually for polar launches. Another launch site is being developed at Boca Chica, Texas.",
+            "administrator": "CEO: Elon Musk",
+            "founding_year": "2002",
+            "launchers": "Falcon | Starship",
+            "spacecraft": "Dragon",
+            "launch_library_url": null,
+            "total_launch_count": 754,
+            "consecutive_successful_launches": 239,
+            "successful_launches": 739,
+            "failed_launches": 15,
+            "pending_launches": 134,
+            "consecutive_successful_landings": 8,
+            "successful_landings": 698,
+            "failed_landings": 30,
+            "attempted_landings": 727,
+            "info_url": "https://www.spacex.com/",
+            "wiki_url": "https://en.wikipedia.org/wiki/SpaceX",
+            "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_logo_20220826094919.png",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+            "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_social_l_image_20260407054626.jpg"
+          },
+          "program": [
+            {
+              "id": 5,
+              "url": "https://ll.thespacedevs.com/2.2.0/program/5/",
+              "name": "Commercial Crew Program",
+              "description": "The Commercial Crew Program (CCP) is a human spaceflight program operated by NASA, in association with American aerospace manufacturers Boeing and SpaceX. The program conducts rotations between the expeditions of the International Space Station program, transporting crews to and from the International Space Station (ISS) aboard Boeing Starliner and SpaceX Crew Dragon capsules, in the first crewed orbital spaceflights operated by private companies.",
+              "agencies": [
+                {
+                  "id": 80,
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/80/",
+                  "name": "Boeing",
+                  "type": "Commercial"
+                },
+                {
+                  "id": 44,
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/",
+                  "name": "National Aeronautics and Space Administration",
+                  "type": "Government"
+                },
+                {
+                  "id": 121,
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
+                  "name": "SpaceX",
+                  "type": "Commercial"
+                }
+              ],
+              "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/commercial2520_program_20200820201209.png",
+              "start_date": "2011-04-18T00:00:00Z",
+              "end_date": null,
+              "info_url": "https://www.nasa.gov/exploration/commercial/crew/index.html",
+              "wiki_url": "https://en.wikipedia.org/wiki/Commercial_Crew_Program",
+              "mission_patches": [],
+              "type": {
+                "id": 2,
+                "name": "Human Spaceflight"
+              }
+            },
+            {
+              "id": 11,
+              "url": "https://ll.thespacedevs.com/2.2.0/program/11/",
+              "name": "Commercial Resupply Services",
+              "description": "Commercial Resupply Services (CRS) are a series of flights awarded by NASA for the delivery of cargo and supplies to the International Space Station.The first CRS contracts were signed in 2008 and awarded $1.6 billion to SpaceX for twelve cargo Dragon and $1.9 billion to Orbital Sciences for eight Cygnus flights, covering deliveries to 2016. The Falcon 9 and Antares rockets were also developed under the CRS program to deliver cargo spacecraft to the ISS.",
+              "agencies": [
+                {
+                  "id": 44,
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/",
+                  "name": "National Aeronautics and Space Administration",
+                  "type": "Government"
+                },
+                {
+                  "id": 257,
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/257/",
+                  "name": "Northrop Grumman Space Systems",
+                  "type": "Commercial"
+                },
+                {
+                  "id": 1020,
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/1020/",
+                  "name": "Sierra Nevada Corporation",
+                  "type": "Commercial"
+                },
+                {
+                  "id": 121,
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
+                  "name": "SpaceX",
+                  "type": "Commercial"
+                }
+              ],
+              "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/commercial2520_program_20201129212219.png",
+              "start_date": "2008-12-23T00:00:00Z",
+              "end_date": null,
+              "info_url": null,
+              "wiki_url": "https://en.wikipedia.org/wiki/Commercial_Resupply_Services#Commercial_Resupply_Services",
+              "mission_patches": [],
+              "type": {
+                "id": 2,
+                "name": "Human Spaceflight"
+              }
+            }
+          ],
+          "variant": "Block 5",
+          "alias": "",
+          "min_stage": 2,
+          "max_stage": 2,
+          "length": 70,
+          "diameter": 3.65,
+          "maiden_flight": "2018-05-11",
+          "launch_cost": "52000000",
+          "launch_mass": 549,
+          "leo_capacity": 22800,
+          "gto_capacity": 8300,
+          "to_thrust": 7607,
+          "apogee": 200,
+          "vehicle_range": null,
+          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+          "info_url": "https://www.spacex.com/vehicles/falcon-9/",
+          "wiki_url": "https://en.wikipedia.org/wiki/Falcon_9",
+          "total_launch_count": 654,
+          "consecutive_successful_launches": 356,
+          "successful_launches": 653,
+          "failed_launches": 1,
+          "pending_launches": 117,
+          "attempted_landings": 644,
+          "successful_landings": 639,
+          "failed_landings": 5,
+          "consecutive_successful_landings": 339
+        },
+        "launcher_stage": [
+          {
+            "id": 1053,
+            "type": "Core",
+            "reused": null,
+            "launcher_flight_number": null,
+            "launcher": {
+              "id": 106,
+              "url": "https://ll.thespacedevs.com/2.2.0/launcher/106/",
+              "details": "Booster serial number unknown.",
+              "flight_proven": false,
+              "serial_number": "Unknown F9",
+              "status": "N/A",
+              "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/106_image_20230708172214.png",
+              "successful_landings": null,
+              "attempted_landings": null,
+              "flights": null,
+              "last_launch_date": null,
+              "first_launch_date": null
+            },
+            "landing": {
+              "id": 1991,
+              "attempt": true,
+              "success": null,
+              "description": "The Falcon 9 first stage will land on ASDS OCISLY after its flight.",
+              "downrange_distance": 574,
+              "location": {
+                "id": 1,
+                "name": "Of Course I Still Love You",
+                "abbrev": "OCISLY",
+                "description": "The second ASDS barge, Of Course I Still Love You (OCISLY) services launches in the Pacific Ocean and was the site of the first landing of a SpaceX Falcon 9 first stage during CRS-8, the launch of a Dragon spacecraft to the International Space Station.",
+                "location": null,
+                "successful_landings": 239
+              },
+              "type": {
+                "id": 1,
+                "name": "Autonomous Spaceport Drone Ship",
+                "abbrev": "ASDS",
+                "description": "An autonomous spaceport drone ship (ASDS) is an ocean-going vessel derived from a deck barge, outfitted with station-keeping engines and a large landing platform. Construction of such ships was commissioned by aerospace company SpaceX to allow for recovery of rocket first-stages at sea for high-velocity missions which do not carry enough fuel to return to the launch site after lofting spacecraft onto an orbital trajectory."
+              }
+            },
+            "previous_flight_date": null,
+            "turn_around_time_days": null,
+            "previous_flight": null
+          }
+        ],
+        "spacecraft_stage": null
+      },
+      "mission": {
+        "id": 7911,
+        "name": "USSF-xxx (\"TH-4\")",
+        "description": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient tracking architecture.",
+        "launch_designator": null,
+        "type": "Government/Top Secret",
+        "orbit": {
+          "id": 13,
+          "name": "Polar Orbit",
+          "abbrev": "PO"
+        },
+        "agencies": [
+          {
+            "id": 1041,
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/1041/",
+            "name": "United States Space Force",
+            "featured": false,
+            "type": "Government",
+            "country_code": "USA",
+            "abbrev": "USSF",
+            "description": "The United States Space Force (USSF) is the space service branch of the U.S. Armed Forces, one of the eight U.S. uniformed services.",
+            "administrator": "Chief of Space Operations: Gen. Douglas Schiess",
+            "founding_year": "2019",
+            "launchers": "",
+            "spacecraft": "",
+            "launch_library_url": null,
+            "total_launch_count": 0,
+            "consecutive_successful_launches": 0,
+            "successful_launches": 0,
+            "failed_launches": 0,
+            "pending_launches": 0,
+            "consecutive_successful_landings": 0,
+            "successful_landings": 0,
+            "failed_landings": 0,
+            "attempted_landings": 0,
+            "info_url": "https://www.spaceforce.mil/",
+            "wiki_url": "https://en.wikipedia.org/wiki/United_States_Space_Force",
+            "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/united2520states2520space2520force_logo_20221102113048.png",
+            "image_url": null,
+            "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/united_states_s_image_20250916065613.jpg"
+          }
+        ],
+        "info_urls": [],
+        "vid_urls": []
+      },
+      "pad": {
+        "id": 16,
+        "url": "https://ll.thespacedevs.com/2.2.0/pad/16/",
+        "agency_id": null,
+        "name": "Space Launch Complex 4E",
+        "description": "Space Launch Complex 4 East (SLC-4E) is a launch site at Vandenberg Space Force Base, California, U.S.\r\n\r\nThe pad was previously used by Atlas and Titan rockets between 1963 and 2005. The pad was built for use by Atlas-Agena rockets, but was later rebuilt to handle Titan rockets.",
+        "info_url": null,
+        "wiki_url": "https://en.wikipedia.org/wiki/Vandenberg_Space_Launch_Complex_4#SLC-4E",
+        "map_url": "https://www.google.com/maps?q=34.632,-120.611",
+        "latitude": "34.632",
+        "longitude": "-120.611",
+        "location": {
+          "id": 11,
+          "url": "https://ll.thespacedevs.com/2.2.0/location/11/",
+          "name": "Vandenberg SFB, CA, USA",
+          "country_code": "USA",
+          "description": "Vandenberg Space Force Base is a United States Space Force Base in Santa Barbara County, California. Established in 1941, Vandenberg Space Force Base is a space launch base, launching spacecraft from the Western Range, and also performs missile testing. The United States Space Force's Space Launch Delta 30 serves as the host delta for the base, equivalent to an Air Force air base wing. In addition to its military space launch mission, Vandenberg Space Force Base also hosts space launches for civil and commercial space entities, such as NASA and SpaceX.",
+          "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_11_20200803142416.jpg",
+          "timezone_name": "America/Los_Angeles",
+          "total_launch_count": 930,
+          "total_landing_count": 39
+        },
+        "country_code": "USA",
+        "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_16_20200803143532.jpg",
+        "total_launch_count": 314,
+        "orbital_launch_attempt_count": 314
+      },
+      "infoURLs": [],
+      "vidURLs": [],
+      "webcast_live": false,
+      "timeline": [],
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
+      "infographic": null,
+      "program": [],
+      "orbital_launch_attempt_count": 7464,
+      "location_launch_attempt_count": 932,
+      "pad_launch_attempt_count": 316,
+      "agency_launch_attempt_count": 756,
+      "orbital_launch_attempt_count_year": 291,
+      "location_launch_attempt_count_year": 80,
+      "pad_launch_attempt_count_year": 78,
+      "agency_launch_attempt_count_year": 137,
+      "pad_turnaround": "P2DT10H19M",
+      "mission_patches": [],
+      "type": "detailed",
+      "ai_enrichment": {
+        "launch_id": "204d06d4-dc38-4551-9f8b-129db30504c5",
+        "importance_score": 5,
+        "reasoning": "Standard operational mission.",
+        "key_facts": [
+          "Rocket: Falcon 9 Block 5",
+          "Launch Site: Vandenberg SFB, CA, USA",
+          "Target Orbit: Polar Orbit",
+          "Reusable rocket design",
+          "Mission Type: Government/Top Secret"
+        ],
+        "viewing_info": {
+          "visible_from_europe": true,
+          "best_viewing_distance_km": 50,
+          "live_stream_recommended": true,
+          "visibility_window": "10 minutes before to 5 minutes after liftoff"
+        },
+        "tags": [
+          "SpaceX",
+          "Reusable"
+        ],
+        "user_recommendation": "Worth watching if you're interested in space launches."
+      }
+    },
+    {
+      "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/5ce59e3a-c343-430f-ae4e-e608ba536754/",
+      "slug": "long-march-12-satnet-leo-group-tbd",
+      "flightclub_url": null,
+      "r_spacex_api_id": null,
+      "name": "Long March 12 | SatNet LEO Group TBD?",
+      "status": {
+        "id": 1,
+        "name": "Go for Launch",
+        "abbrev": "Go",
+        "description": "Current T-0 confirmed by official or reliable sources."
+      },
+      "last_updated": "2026-12-07T13:29:34Z",
+      "updates": [
+        {
+          "id": 16948,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Rescheduled for December 14 per new NOTAMs.",
+          "info_url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2847274#msg2847274",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-07T13:29:00Z"
+        },
+        {
+          "id": 16808,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Delayed to NET December 10 per new NOTAMs, TBC.",
+          "info_url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2843270#msg2843270",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-11-20T00:22:00Z"
+        },
+        {
+          "id": 16628,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Added launch per NOTAMs; Payload identity uncertain.",
+          "info_url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2837228#msg2837228",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-10-30T13:59:00Z"
+        }
+      ],
+      "net": "2026-12-14T07:25:00Z",
+      "net_precision": {
+        "id": 2,
+        "name": "Hour",
+        "abbrev": "HR",
+        "description": "The T-0 is accurate to the hour."
+      },
+      "window_end": "2026-12-14T07:48:00Z",
+      "window_start": "2026-12-14T07:18:00Z",
+      "probability": null,
+      "weather_concerns": null,
+      "holdreason": "",
+      "failreason": "",
+      "hashtag": null,
+      "launch_service_provider": {
+        "id": 88,
+        "url": "https://ll.thespacedevs.com/2.2.0/agencies/88/",
+        "name": "China Aerospace Science and Technology Corporation",
+        "featured": true,
+        "type": "Government",
+        "country_code": "CHN",
+        "abbrev": "CASC",
+        "description": "The China Aerospace Science and Technology Corporation (CASC) is the main contractor for the Chinese space program. It is state-owned and has a number of subordinate entities which design, develop and manufacture a range of spacecraft, launch vehicles, strategic and tactical missile systems, and ground equipment. It was officially established in July 1999 as part of a Chinese government reform drive, having previously been one part of the former China Aerospace Corporation. Various incarnations of the program date back to 1956.",
+        "administrator": "Chairman & President: Lei Fanpei",
+        "founding_year": "1999",
+        "launchers": "Long March",
+        "spacecraft": "",
+        "launch_library_url": null,
+        "total_launch_count": 630,
+        "consecutive_successful_launches": 21,
+        "successful_launches": 614,
+        "failed_launches": 16,
+        "pending_launches": 9,
         "consecutive_successful_landings": 1,
         "successful_landings": 1,
         "failed_landings": 1,
@@ -1649,7 +1543,7 @@
             "consecutive_successful_launches": 21,
             "successful_launches": 614,
             "failed_launches": 16,
-            "pending_launches": 6,
+            "pending_launches": 9,
             "consecutive_successful_landings": 1,
             "successful_landings": 1,
             "failed_landings": 1,
@@ -1682,7 +1576,7 @@
           "consecutive_successful_launches": 10,
           "successful_launches": 10,
           "failed_launches": 0,
-          "pending_launches": 0,
+          "pending_launches": 1,
           "attempted_landings": 0,
           "successful_landings": 0,
           "failed_landings": 0,
@@ -1740,15 +1634,15 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_20241128132937.jpg",
       "infographic": null,
       "program": [],
-      "orbital_launch_attempt_count": 7459,
+      "orbital_launch_attempt_count": 7465,
       "location_launch_attempt_count": 79,
       "pad_launch_attempt_count": 12,
-      "agency_launch_attempt_count": 631,
-      "orbital_launch_attempt_count_year": 286,
+      "agency_launch_attempt_count": 633,
+      "orbital_launch_attempt_count_year": 292,
       "location_launch_attempt_count_year": 24,
       "pad_launch_attempt_count_year": 8,
-      "agency_launch_attempt_count_year": 61,
-      "pad_turnaround": "P31DT10H36M",
+      "agency_launch_attempt_count_year": 63,
+      "pad_turnaround": "P35DT11H1M",
       "mission_patches": [],
       "type": "detailed",
       "ai_enrichment": {
