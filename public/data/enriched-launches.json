@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:57:18.419Z",
+  "generated_at": "2026-12-09T11:13:23.928Z",
   "launches": [
     {
       "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
@@ -223,7 +223,7 @@
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
       "url": "https://ll.thespacedevs.com/2.2.0/launch/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/",
       "slug": "falcon-9-block-5-nrol-53",
-      "flightclub_url": null,
+      "flightclub_url": "https://flightclub.io/result?llId=8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
       "r_spacex_api_id": null,
       "name": "Falcon 9 Block 5 | NROL-53",
       "status": {
@@ -232,8 +232,16 @@
         "abbrev": "Go",
         "description": "Current T-0 confirmed by official or reliable sources."
       },
-      "last_updated": "2026-12-04T05:36:02Z",
+      "last_updated": "2026-12-08T23:57:29Z",
       "updates": [
+        {
+          "id": 16969,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Tweaked T-0.",
+          "info_url": "https://www.spacex.com/launches/nrol53",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-08T23:56:00Z"
+        },
         {
           "id": 16928,
           "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
@@ -251,15 +259,15 @@
           "created_on": "2026-12-02T19:56:00Z"
         }
       ],
-      "net": "2026-12-10T14:01:00Z",
+      "net": "2026-12-10T14:00:00Z",
       "net_precision": {
         "id": 1,
         "name": "Minute",
         "abbrev": "MIN",
         "description": "The T-0 is accurate to the minute."
       },
-      "window_end": "2026-12-10T15:21:00Z",
-      "window_start": "2026-12-10T14:01:00Z",
+      "window_end": "2026-12-10T15:20:00Z",
+      "window_start": "2026-12-10T14:00:00Z",
       "probability": null,
       "weather_concerns": null,
       "holdreason": "",
@@ -283,7 +291,7 @@
         "consecutive_successful_launches": 239,
         "successful_launches": 739,
         "failed_launches": 15,
-        "pending_launches": 134,
+        "pending_launches": 136,
         "consecutive_successful_landings": 8,
         "successful_landings": 698,
         "failed_landings": 30,
@@ -323,7 +331,7 @@
             "consecutive_successful_launches": 239,
             "successful_launches": 739,
             "failed_launches": 15,
-            "pending_launches": 134,
+            "pending_launches": 136,
             "consecutive_successful_landings": 8,
             "successful_landings": 698,
             "failed_landings": 30,
@@ -435,7 +443,7 @@
           "consecutive_successful_launches": 356,
           "successful_launches": 653,
           "failed_launches": 1,
-          "pending_launches": 117,
+          "pending_launches": 119,
           "attempted_landings": 644,
           "successful_landings": 639,
           "failed_landings": 5,
@@ -483,7 +491,7 @@
                   "total_launch_count": 930,
                   "total_landing_count": 39
                 },
-                "successful_landings": 38
+                "successful_landings": 39
               },
               "type": {
                 "id": 2,
@@ -797,7 +805,7 @@
       "location_launch_attempt_count_year": 79,
       "pad_launch_attempt_count_year": 77,
       "agency_launch_attempt_count_year": 136,
-      "pad_turnaround": "P2DT22H11M",
+      "pad_turnaround": "P2DT22H10M",
       "mission_patches": [
         {
           "id": 1360,
@@ -1035,41 +1043,285 @@
       "pad_turnaround": "P22DT4H19M",
       "mission_patches": [],
       "type": "detailed",
-      "ai_enrichment": {
-        "launch_id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
-        "importance_score": 5,
-        "reasoning": "Standard operational mission.",
-        "key_facts": [
-          "Rocket: Long March 4B",
-          "Launch Site: Taiyuan Satellite Launch Center, People's Republic of China",
-          "Target Orbit: Unknown",
-          "Mission Type: Unknown"
-        ],
-        "viewing_info": {
-          "visible_from_europe": false,
-          "best_viewing_distance_km": 50,
-          "live_stream_recommended": true,
-          "visibility_window": "10 minutes before to 5 minutes after liftoff"
-        },
-        "tags": [],
-        "user_recommendation": "Worth watching if you're interested in space launches."
-      }
+      "ai_enrichment": null
     },
     {
-      "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/204d06d4-dc38-4551-9f8b-129db30504c5/",
-      "slug": "falcon-9-block-5-ussf-xxx-th-4",
+      "id": "548df42c-ae26-4cc9-921a-f0042941911a",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/548df42c-ae26-4cc9-921a-f0042941911a/",
+      "slug": "electron-blacksky-gen-3-6",
       "flightclub_url": null,
       "r_spacex_api_id": null,
-      "name": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
+      "name": "Electron | BlackSky Gen-3 6",
       "status": {
         "id": 8,
         "name": "To Be Confirmed",
         "abbrev": "TBC",
         "description": "Awaiting official confirmation - current date is known with some certainty."
       },
-      "last_updated": "2026-12-02T20:04:54Z",
+      "last_updated": "2026-12-07T20:55:54Z",
       "updates": [
+        {
+          "id": 16966,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "NET December 11 per marine navigation warning; Payload identity not confirmed.",
+          "info_url": "https://forum.nasaspaceflight.com/index.php?topic=66605.msg2847421#msg2847421",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-07T20:55:00Z"
+        },
+        {
+          "id": 16672,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "NET late 2026.",
+          "info_url": "https://s21.q4cdn.com/515173672/files/doc_earnings/2026/q3/presentation/Presentation-3Q26.pdf",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-11-05T21:45:00Z"
+        },
+        {
+          "id": 15761,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "NET Q3.",
+          "info_url": "https://blacksky.com/press-releases/blacksky-reports-second-quarter-2026-results/",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-08-06T15:07:00Z"
+        },
+        {
+          "id": 14105,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Added launch.",
+          "info_url": "https://investors.rocketlabcorp.com/static-files/be9441ad-c07f-49c2-ad50-531fd77180ee",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-02-26T21:46:00Z"
+        }
+      ],
+      "net": "2026-12-11T06:00:00Z",
+      "net_precision": {
+        "id": 2,
+        "name": "Hour",
+        "abbrev": "HR",
+        "description": "The T-0 is accurate to the hour."
+      },
+      "window_end": "2026-12-11T14:30:00Z",
+      "window_start": "2026-12-11T06:00:00Z",
+      "probability": null,
+      "weather_concerns": null,
+      "holdreason": "",
+      "failreason": "",
+      "hashtag": null,
+      "launch_service_provider": {
+        "id": 147,
+        "url": "https://ll.thespacedevs.com/2.2.0/agencies/147/",
+        "name": "Rocket Lab",
+        "featured": true,
+        "type": "Commercial",
+        "country_code": "USA",
+        "abbrev": "RL",
+        "description": "Rocket Lab is an American aerospace manufacturer with a wholly owned New Zealand subsidiary. The company develops lightweight, cost-effective commercial rocket launch services. The Electron Program was founded on the premise that small payloads such as CubeSats require dedicated small launch vehicles and flexibility not currently offered by traditional rocket systems. Its rocket, the Electron, is a light-weight rocket and is now operating commercially. The company is also producing a variety of spacecrafts and spacecrafts components.",
+        "administrator": "CEO: Peter Beck",
+        "founding_year": "2006",
+        "launchers": "Electron",
+        "spacecraft": "",
+        "launch_library_url": null,
+        "total_launch_count": 101,
+        "consecutive_successful_launches": 60,
+        "successful_launches": 97,
+        "failed_launches": 4,
+        "pending_launches": 57,
+        "consecutive_successful_landings": 4,
+        "successful_landings": 7,
+        "failed_landings": 2,
+        "attempted_landings": 9,
+        "info_url": "https://rocketlabcorp.com",
+        "wiki_url": "https://en.wikipedia.org/wiki/Rocket_Lab",
+        "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rocket2520lab2520ltd_logo_20220218075411.png",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rocket2520lab2520ltd_image_20190207032456.jpeg",
+        "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rocket2520lab2520ltd_nation_20230531050352.jpg"
+      },
+      "rocket": {
+        "id": 8923,
+        "configuration": {
+          "id": 26,
+          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/26/",
+          "name": "Electron",
+          "active": true,
+          "reusable": false,
+          "description": "Electron is a two-stage orbital expendable launch vehicle (with an optional third stage) developed by the American aerospace company Rocket Lab. Electron is a small-lift launch vehicle designed to launch small satellites and cubesats to sun-synchronous orbit and low earth orbit. The Electron is the first orbital class rocket to use electric-pump-fed engines, powered by the 9 Rutherford engines on the first stage. It is also used as a suborbital testbed (called HASTE) for hypersonics research.",
+          "family": "",
+          "full_name": "Electron",
+          "manufacturer": {
+            "id": 147,
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/147/",
+            "name": "Rocket Lab",
+            "featured": true,
+            "type": "Commercial",
+            "country_code": "USA",
+            "abbrev": "RL",
+            "description": "Rocket Lab is an American aerospace manufacturer with a wholly owned New Zealand subsidiary. The company develops lightweight, cost-effective commercial rocket launch services. The Electron Program was founded on the premise that small payloads such as CubeSats require dedicated small launch vehicles and flexibility not currently offered by traditional rocket systems. Its rocket, the Electron, is a light-weight rocket and is now operating commercially. The company is also producing a variety of spacecrafts and spacecrafts components.",
+            "administrator": "CEO: Peter Beck",
+            "founding_year": "2006",
+            "launchers": "Electron",
+            "spacecraft": "",
+            "launch_library_url": null,
+            "total_launch_count": 101,
+            "consecutive_successful_launches": 60,
+            "successful_launches": 97,
+            "failed_launches": 4,
+            "pending_launches": 57,
+            "consecutive_successful_landings": 4,
+            "successful_landings": 7,
+            "failed_landings": 2,
+            "attempted_landings": 9,
+            "info_url": "https://rocketlabcorp.com",
+            "wiki_url": "https://en.wikipedia.org/wiki/Rocket_Lab",
+            "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rocket2520lab2520ltd_logo_20220218075411.png",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rocket2520lab2520ltd_image_20190207032456.jpeg",
+            "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rocket2520lab2520ltd_nation_20230531050352.jpg"
+          },
+          "program": [],
+          "variant": "",
+          "alias": "",
+          "min_stage": 2,
+          "max_stage": 3,
+          "length": 18,
+          "diameter": 1.2,
+          "maiden_flight": "2017-05-25",
+          "launch_cost": "6000000",
+          "launch_mass": 13,
+          "leo_capacity": 300,
+          "gto_capacity": null,
+          "to_thrust": 162,
+          "apogee": null,
+          "vehicle_range": null,
+          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
+          "info_url": "https://www.rocketlabusa.com/electron/",
+          "wiki_url": "https://en.wikipedia.org/wiki/Rocket_Lab_Electron",
+          "total_launch_count": 101,
+          "consecutive_successful_launches": 60,
+          "successful_launches": 97,
+          "failed_launches": 4,
+          "pending_launches": 54,
+          "attempted_landings": 9,
+          "successful_landings": 7,
+          "failed_landings": 2,
+          "consecutive_successful_landings": 4
+        },
+        "launcher_stage": [],
+        "spacecraft_stage": null
+      },
+      "mission": {
+        "id": 7515,
+        "name": "BlackSky Gen-3 6",
+        "description": "Note: Payload and customer identities are uncertain.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+        "launch_designator": null,
+        "type": "Earth Science",
+        "orbit": {
+          "id": 8,
+          "name": "Low Earth Orbit",
+          "abbrev": "LEO"
+        },
+        "agencies": [
+          {
+            "id": 1064,
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/1064/",
+            "name": "BlackSky",
+            "featured": false,
+            "type": "Private",
+            "country_code": "USA",
+            "abbrev": "BS",
+            "description": "BlackSky is an American private aerospace company specializing in geospatial intelligence services. It operates the BlackSky constellation of Earth-imaging small satellites.",
+            "administrator": "CEO: Brian O’Toole",
+            "founding_year": "2013",
+            "launchers": "",
+            "spacecraft": "",
+            "launch_library_url": null,
+            "total_launch_count": 0,
+            "consecutive_successful_launches": 0,
+            "successful_launches": 0,
+            "failed_launches": 0,
+            "pending_launches": 0,
+            "consecutive_successful_landings": 0,
+            "successful_landings": 0,
+            "failed_landings": 0,
+            "attempted_landings": 0,
+            "info_url": "https://www.blacksky.com/",
+            "wiki_url": "https://en.wikipedia.org/wiki/Spaceflight_Industries#BlackSky",
+            "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/blacksky_logo_20230810081114.png",
+            "image_url": null,
+            "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/blacksky_nation_20230810082744.jpg"
+          }
+        ],
+        "info_urls": [],
+        "vid_urls": []
+      },
+      "pad": {
+        "id": 210,
+        "url": "https://ll.thespacedevs.com/2.2.0/pad/210/",
+        "agency_id": null,
+        "name": "Unknown Pad",
+        "description": null,
+        "info_url": null,
+        "wiki_url": null,
+        "map_url": null,
+        "latitude": "-39.260881",
+        "longitude": "177.865826",
+        "location": {
+          "id": 10,
+          "url": "https://ll.thespacedevs.com/2.2.0/location/10/",
+          "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+          "country_code": "NZL",
+          "description": "Rocket Lab Launch Complex 1 is a commercial spaceport located close to Ahuriri Point at the southern tip of Māhia Peninsula, on the east coast of New Zealand's North Island. It is owned and operated by private spaceflight company Rocket Lab and supports launches of the company's Electron rocket for small satellites. With the launch of Electron on 25 May 2017, it became the first private spaceport to host an orbital launch attempt, and the first site in New Zealand to host an orbital launch attempt. With the Electron launch of 21 January 2018, it became the first private spaceport to host a successful orbital launch.",
+          "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_10_20200803142509.jpg",
+          "timezone_name": "Pacific/Auckland",
+          "total_launch_count": 88,
+          "total_landing_count": 17
+        },
+        "country_code": "NZL",
+        "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_210_20230819165718.jpg",
+        "total_launch_count": 0,
+        "orbital_launch_attempt_count": 0
+      },
+      "infoURLs": [],
+      "vidURLs": [],
+      "webcast_live": false,
+      "timeline": [],
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
+      "infographic": null,
+      "program": [],
+      "orbital_launch_attempt_count": 7464,
+      "location_launch_attempt_count": 89,
+      "pad_launch_attempt_count": 1,
+      "agency_launch_attempt_count": 102,
+      "orbital_launch_attempt_count_year": 291,
+      "location_launch_attempt_count_year": 20,
+      "pad_launch_attempt_count_year": 1,
+      "agency_launch_attempt_count_year": 23,
+      "pad_turnaround": "P0D",
+      "mission_patches": [],
+      "type": "detailed",
+      "ai_enrichment": null
+    },
+    {
+      "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/204d06d4-dc38-4551-9f8b-129db30504c5/",
+      "slug": "falcon-9-block-5-ussf-321",
+      "flightclub_url": null,
+      "r_spacex_api_id": null,
+      "name": "Falcon 9 Block 5 | USSF-321",
+      "status": {
+        "id": 1,
+        "name": "Go for Launch",
+        "abbrev": "Go",
+        "description": "Current T-0 confirmed by official or reliable sources."
+      },
+      "last_updated": "2026-12-08T20:17:20Z",
+      "updates": [
+        {
+          "id": 16965,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "GO for launch.",
+          "info_url": "https://www.spacex.com/launches/ussf321",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-07T20:34:00Z"
+        },
         {
           "id": 16924,
           "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
@@ -1111,7 +1363,7 @@
         "consecutive_successful_launches": 239,
         "successful_launches": 739,
         "failed_launches": 15,
-        "pending_launches": 134,
+        "pending_launches": 136,
         "consecutive_successful_landings": 8,
         "successful_landings": 698,
         "failed_landings": 30,
@@ -1151,7 +1403,7 @@
             "consecutive_successful_launches": 239,
             "successful_launches": 739,
             "failed_launches": 15,
-            "pending_launches": 134,
+            "pending_launches": 136,
             "consecutive_successful_landings": 8,
             "successful_landings": 698,
             "failed_landings": 30,
@@ -1263,7 +1515,7 @@
           "consecutive_successful_launches": 356,
           "successful_launches": 653,
           "failed_launches": 1,
-          "pending_launches": 117,
+          "pending_launches": 119,
           "attempted_landings": 644,
           "successful_landings": 639,
           "failed_landings": 5,
@@ -1273,27 +1525,27 @@
           {
             "id": 1053,
             "type": "Core",
-            "reused": null,
-            "launcher_flight_number": null,
+            "reused": true,
+            "launcher_flight_number": 8,
             "launcher": {
-              "id": 106,
-              "url": "https://ll.thespacedevs.com/2.2.0/launcher/106/",
-              "details": "Booster serial number unknown.",
-              "flight_proven": false,
-              "serial_number": "Unknown F9",
-              "status": "N/A",
-              "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/106_image_20230708172214.png",
-              "successful_landings": null,
-              "attempted_landings": null,
-              "flights": null,
-              "last_launch_date": null,
-              "first_launch_date": null
+              "id": 248,
+              "url": "https://ll.thespacedevs.com/2.2.0/launcher/248/",
+              "details": "Falcon 9 booster.",
+              "flight_proven": true,
+              "serial_number": "B1103",
+              "status": "active",
+              "image_url": null,
+              "successful_landings": 7,
+              "attempted_landings": 7,
+              "flights": 7,
+              "last_launch_date": "2026-11-12T04:36:30Z",
+              "first_launch_date": "2026-04-07T02:50:39Z"
             },
             "landing": {
               "id": 1991,
               "attempt": true,
               "success": null,
-              "description": "The Falcon 9 first stage will land on ASDS OCISLY after its flight.",
+              "description": "The Falcon 9 first stage B1103 will land on ASDS OCISLY after its 8th flight.",
               "downrange_distance": 574,
               "location": {
                 "id": 1,
@@ -1310,17 +1562,20 @@
                 "description": "An autonomous spaceport drone ship (ASDS) is an ocean-going vessel derived from a deck barge, outfitted with station-keeping engines and a large landing platform. Construction of such ships was commissioned by aerospace company SpaceX to allow for recovery of rocket first-stages at sea for high-velocity missions which do not carry enough fuel to return to the launch site after lofting spacecraft onto an orbital trajectory."
               }
             },
-            "previous_flight_date": null,
-            "turn_around_time_days": null,
-            "previous_flight": null
+            "previous_flight_date": "2026-11-12T04:36:30Z",
+            "turn_around_time_days": 30,
+            "previous_flight": {
+              "id": "6aa7b90b-e5ed-45d8-a52e-04fbf399d178",
+              "name": "Falcon 9 Block 5 | USSF-627"
+            }
           }
         ],
         "spacecraft_stage": null
       },
       "mission": {
         "id": 7911,
-        "name": "USSF-xxx (\"TH-4\")",
-        "description": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient tracking architecture.",
+        "name": "USSF-321",
+        "description": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient tracking architecture.",
         "launch_designator": null,
         "type": "Government/Top Secret",
         "orbit": {
@@ -1389,281 +1644,217 @@
         "total_launch_count": 314,
         "orbital_launch_attempt_count": 314
       },
-      "infoURLs": [],
-      "vidURLs": [],
+      "infoURLs": [
+        {
+          "priority": 10,
+          "source": "spacex.com",
+          "title": "SpaceX",
+          "description": "SpaceX designs, manufactures and launches advanced rockets and spacecraft. The company was founded in 2002 to revolutionize space technology, with the ultimate goal of enabling people to live on other planets.",
+          "feature_image": null,
+          "url": "https://www.spacex.com/launches/ussf321",
+          "type": {
+            "id": 1,
+            "name": "Official Page"
+          },
+          "language": {
+            "id": 1,
+            "name": "English",
+            "code": "en"
+          }
+        }
+      ],
+      "vidURLs": [
+        {
+          "priority": 10,
+          "source": "x.com",
+          "publisher": "X",
+          "title": "USSF-321 Mission",
+          "description": "Livestream on X",
+          "feature_image": "https://pbs.twimg.com/media/HY9bZ28WAAE623m.jpg",
+          "url": "https://x.com/i/broadcasts/2OdEeKlkKOygBk",
+          "type": {
+            "id": 1,
+            "name": "Official Webcast"
+          },
+          "language": {
+            "id": 1,
+            "name": "English",
+            "code": "en"
+          },
+          "start_time": "2026-12-13T00:08:00Z",
+          "end_time": null
+        }
+      ],
       "webcast_live": false,
-      "timeline": [],
+      "timeline": [
+        {
+          "type": {
+            "id": 1,
+            "abbrev": "GO for Prop Load",
+            "description": "Launch director verifies go for propellant load"
+          },
+          "relative_time": "-PT38M"
+        },
+        {
+          "type": {
+            "id": 2,
+            "abbrev": "Prop Load",
+            "description": "Start of propelland loading"
+          },
+          "relative_time": "-PT35M"
+        },
+        {
+          "type": {
+            "id": 3,
+            "abbrev": "Stage 1 LOX Load",
+            "description": "Start of liquid oxygen loading in the first stage"
+          },
+          "relative_time": "-PT35M"
+        },
+        {
+          "type": {
+            "id": 4,
+            "abbrev": "Stage 2 LOX Load",
+            "description": "Start of liquid oxygen loading in the second stage"
+          },
+          "relative_time": "-PT16M"
+        },
+        {
+          "type": {
+            "id": 5,
+            "abbrev": "Engine Chill",
+            "description": "Start of engine chilling"
+          },
+          "relative_time": "-PT7M"
+        },
+        {
+          "type": {
+            "id": 7,
+            "abbrev": "Tank Press",
+            "description": "Fuel tanks are pressurized to flight levels"
+          },
+          "relative_time": "-PT1M"
+        },
+        {
+          "type": {
+            "id": 6,
+            "abbrev": "Startup",
+            "description": "The onboard computer takes control over the countdown and runs last checks"
+          },
+          "relative_time": "-PT1M"
+        },
+        {
+          "type": {
+            "id": 8,
+            "abbrev": "GO for Launch",
+            "description": "Launch director verifies go for launch"
+          },
+          "relative_time": "-PT45S"
+        },
+        {
+          "type": {
+            "id": 9,
+            "abbrev": "Ignition",
+            "description": "Start of the engine ignition sequence"
+          },
+          "relative_time": "-PT3S"
+        },
+        {
+          "type": {
+            "id": 10,
+            "abbrev": "Liftoff",
+            "description": "First upwards movement of the rocket"
+          },
+          "relative_time": "P0D"
+        },
+        {
+          "type": {
+            "id": 11,
+            "abbrev": "Max-Q",
+            "description": "Maximum dynamic pressure"
+          },
+          "relative_time": "PT1M7S"
+        },
+        {
+          "type": {
+            "id": 12,
+            "abbrev": "MECO",
+            "description": "Cut-off of the main engine"
+          },
+          "relative_time": "PT2M26S"
+        },
+        {
+          "type": {
+            "id": 13,
+            "abbrev": "Stage 2 Separation",
+            "description": "Separation of the second stage from the first"
+          },
+          "relative_time": "PT2M29S"
+        },
+        {
+          "type": {
+            "id": 14,
+            "abbrev": "SES-1",
+            "description": "First start of the second engine"
+          },
+          "relative_time": "PT2M36S"
+        },
+        {
+          "type": {
+            "id": 15,
+            "abbrev": "Fairing Separation",
+            "description": "Separation of the payload fairing"
+          },
+          "relative_time": "PT2M56S"
+        },
+        {
+          "type": {
+            "id": 16,
+            "abbrev": "Entry Burn Startup",
+            "description": "Start of the atmospheric entry burn"
+          },
+          "relative_time": "PT6M3S"
+        },
+        {
+          "type": {
+            "id": 17,
+            "abbrev": "Entry Burn Shutdown",
+            "description": "End of the atmospheric entry burn"
+          },
+          "relative_time": "PT6M26S"
+        },
+        {
+          "type": {
+            "id": 18,
+            "abbrev": "Stage 1 Landing Burn",
+            "description": "Start of the first stage landing burn"
+          },
+          "relative_time": "PT8M1S"
+        },
+        {
+          "type": {
+            "id": 19,
+            "abbrev": "Stage 1 Landing",
+            "description": "Landing of the first stage"
+          },
+          "relative_time": "PT8M23S"
+        }
+      ],
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
       "infographic": null,
       "program": [],
-      "orbital_launch_attempt_count": 7464,
+      "orbital_launch_attempt_count": 7465,
       "location_launch_attempt_count": 932,
       "pad_launch_attempt_count": 316,
       "agency_launch_attempt_count": 756,
-      "orbital_launch_attempt_count_year": 291,
+      "orbital_launch_attempt_count_year": 292,
       "location_launch_attempt_count_year": 80,
       "pad_launch_attempt_count_year": 78,
       "agency_launch_attempt_count_year": 137,
       "pad_turnaround": "P2DT10H19M",
       "mission_patches": [],
       "type": "detailed",
-      "ai_enrichment": {
-        "launch_id": "204d06d4-dc38-4551-9f8b-129db30504c5",
-        "importance_score": 5,
-        "reasoning": "Standard operational mission.",
-        "key_facts": [
-          "Rocket: Falcon 9 Block 5",
-          "Launch Site: Vandenberg SFB, CA, USA",
-          "Target Orbit: Polar Orbit",
-          "Reusable rocket design",
-          "Mission Type: Government/Top Secret"
-        ],
-        "viewing_info": {
-          "visible_from_europe": true,
-          "best_viewing_distance_km": 50,
-          "live_stream_recommended": true,
-          "visibility_window": "10 minutes before to 5 minutes after liftoff"
-        },
-        "tags": [
-          "SpaceX",
-          "Reusable"
-        ],
-        "user_recommendation": "Worth watching if you're interested in space launches."
-      }
-    },
-    {
-      "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/5ce59e3a-c343-430f-ae4e-e608ba536754/",
-      "slug": "long-march-12-satnet-leo-group-tbd",
-      "flightclub_url": null,
-      "r_spacex_api_id": null,
-      "name": "Long March 12 | SatNet LEO Group TBD?",
-      "status": {
-        "id": 1,
-        "name": "Go for Launch",
-        "abbrev": "Go",
-        "description": "Current T-0 confirmed by official or reliable sources."
-      },
-      "last_updated": "2026-12-07T13:29:34Z",
-      "updates": [
-        {
-          "id": 16948,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "Rescheduled for December 14 per new NOTAMs.",
-          "info_url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2847274#msg2847274",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-12-07T13:29:00Z"
-        },
-        {
-          "id": 16808,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "Delayed to NET December 10 per new NOTAMs, TBC.",
-          "info_url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2843270#msg2843270",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-11-20T00:22:00Z"
-        },
-        {
-          "id": 16628,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "Added launch per NOTAMs; Payload identity uncertain.",
-          "info_url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2837228#msg2837228",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-10-30T13:59:00Z"
-        }
-      ],
-      "net": "2026-12-14T07:25:00Z",
-      "net_precision": {
-        "id": 2,
-        "name": "Hour",
-        "abbrev": "HR",
-        "description": "The T-0 is accurate to the hour."
-      },
-      "window_end": "2026-12-14T07:48:00Z",
-      "window_start": "2026-12-14T07:18:00Z",
-      "probability": null,
-      "weather_concerns": null,
-      "holdreason": "",
-      "failreason": "",
-      "hashtag": null,
-      "launch_service_provider": {
-        "id": 88,
-        "url": "https://ll.thespacedevs.com/2.2.0/agencies/88/",
-        "name": "China Aerospace Science and Technology Corporation",
-        "featured": true,
-        "type": "Government",
-        "country_code": "CHN",
-        "abbrev": "CASC",
-        "description": "The China Aerospace Science and Technology Corporation (CASC) is the main contractor for the Chinese space program. It is state-owned and has a number of subordinate entities which design, develop and manufacture a range of spacecraft, launch vehicles, strategic and tactical missile systems, and ground equipment. It was officially established in July 1999 as part of a Chinese government reform drive, having previously been one part of the former China Aerospace Corporation. Various incarnations of the program date back to 1956.",
-        "administrator": "Chairman & President: Lei Fanpei",
-        "founding_year": "1999",
-        "launchers": "Long March",
-        "spacecraft": "",
-        "launch_library_url": null,
-        "total_launch_count": 630,
-        "consecutive_successful_launches": 21,
-        "successful_launches": 614,
-        "failed_launches": 16,
-        "pending_launches": 9,
-        "consecutive_successful_landings": 1,
-        "successful_landings": 1,
-        "failed_landings": 1,
-        "attempted_landings": 2,
-        "info_url": "https://english.spacechina.com/",
-        "wiki_url": "https://en.wikipedia.org/wiki/China_Aerospace_Science_and_Technology_Corporation",
-        "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_logo_20220826093937.png",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_image_20191228094408.jpeg",
-        "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_nation_20230604193716.png"
-      },
-      "rocket": {
-        "id": 9293,
-        "configuration": {
-          "id": 517,
-          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/517/",
-          "name": "Long March 12",
-          "active": true,
-          "reusable": false,
-          "description": "The Long March 12 carrier rocket is a Chinese medium-lift launch vehicle currently under development by the Shanghai Academy of Spaceflight Technology, using kerosene and liquid oxygen as propellant. It will be capable of placing at least 10 tonnes of payload in low Earth orbit and at least 6 tonnes in a 700 km Sun-synchronous orbit.",
-          "family": "Long March",
-          "full_name": "Long March 12",
-          "manufacturer": {
-            "id": 88,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/88/",
-            "name": "China Aerospace Science and Technology Corporation",
-            "featured": true,
-            "type": "Government",
-            "country_code": "CHN",
-            "abbrev": "CASC",
-            "description": "The China Aerospace Science and Technology Corporation (CASC) is the main contractor for the Chinese space program. It is state-owned and has a number of subordinate entities which design, develop and manufacture a range of spacecraft, launch vehicles, strategic and tactical missile systems, and ground equipment. It was officially established in July 1999 as part of a Chinese government reform drive, having previously been one part of the former China Aerospace Corporation. Various incarnations of the program date back to 1956.",
-            "administrator": "Chairman & President: Lei Fanpei",
-            "founding_year": "1999",
-            "launchers": "Long March",
-            "spacecraft": "",
-            "launch_library_url": null,
-            "total_launch_count": 630,
-            "consecutive_successful_launches": 21,
-            "successful_launches": 614,
-            "failed_launches": 16,
-            "pending_launches": 9,
-            "consecutive_successful_landings": 1,
-            "successful_landings": 1,
-            "failed_landings": 1,
-            "attempted_landings": 2,
-            "info_url": "https://english.spacechina.com/",
-            "wiki_url": "https://en.wikipedia.org/wiki/China_Aerospace_Science_and_Technology_Corporation",
-            "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_logo_20220826093937.png",
-            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_image_20191228094408.jpeg",
-            "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_nation_20230604193716.png"
-          },
-          "program": [],
-          "variant": "",
-          "alias": "",
-          "min_stage": null,
-          "max_stage": null,
-          "length": 62,
-          "diameter": 3.8,
-          "maiden_flight": "2024-11-30",
-          "launch_cost": null,
-          "launch_mass": 428,
-          "leo_capacity": 12000,
-          "gto_capacity": null,
-          "to_thrust": 5000,
-          "apogee": null,
-          "vehicle_range": null,
-          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_20241128132937.jpg",
-          "info_url": null,
-          "wiki_url": "https://en.wikipedia.org/wiki/Long_March_12",
-          "total_launch_count": 10,
-          "consecutive_successful_launches": 10,
-          "successful_launches": 10,
-          "failed_launches": 0,
-          "pending_launches": 1,
-          "attempted_landings": 0,
-          "successful_landings": 0,
-          "failed_landings": 0,
-          "consecutive_successful_landings": 0
-        },
-        "launcher_stage": [],
-        "spacecraft_stage": null
-      },
-      "mission": {
-        "id": 7892,
-        "name": "SatNet LEO Group TBD?",
-        "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
-        "launch_designator": null,
-        "type": "Communications",
-        "orbit": {
-          "id": 8,
-          "name": "Low Earth Orbit",
-          "abbrev": "LEO"
-        },
-        "agencies": [],
-        "info_urls": [],
-        "vid_urls": []
-      },
-      "pad": {
-        "id": 219,
-        "url": "https://ll.thespacedevs.com/2.2.0/pad/219/",
-        "agency_id": null,
-        "name": "Commercial LC-2",
-        "description": "",
-        "info_url": null,
-        "wiki_url": "https://en.wikipedia.org/wiki/Wenchang_Commercial_Space_Launch_Site",
-        "map_url": "https://www.google.com/maps?q=19.59755,110.936481",
-        "latitude": "19.59755",
-        "longitude": "110.936481",
-        "location": {
-          "id": 8,
-          "url": "https://ll.thespacedevs.com/2.2.0/location/8/",
-          "name": "Wenchang Space Launch Site, People's Republic of China",
-          "country_code": "CHN",
-          "description": "The Wenchang Space Launch Site is a rocket launch site located in Wenchang on the island of Hainan, in China.\r\n\r\nFormally a suborbital test center, it currently serves as China's southernmost spaceport. The site was selected for its low latitude, 19° north of the equator, allowing for larger payloads to be launched. It is capable of launching the Long March 5, the heaviest Chinese rocket. Unlike launch facilities on the mainland, Wenchang uses its seaport for deliveries.",
-          "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_8_20200803142445.jpg",
-          "timezone_name": "Asia/Shanghai",
-          "total_launch_count": 78,
-          "total_landing_count": 0
-        },
-        "country_code": "CHN",
-        "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_commercial_lc-2_20231225074048.jpg",
-        "total_launch_count": 11,
-        "orbital_launch_attempt_count": 11
-      },
-      "infoURLs": [],
-      "vidURLs": [],
-      "webcast_live": false,
-      "timeline": [],
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_20241128132937.jpg",
-      "infographic": null,
-      "program": [],
-      "orbital_launch_attempt_count": 7465,
-      "location_launch_attempt_count": 79,
-      "pad_launch_attempt_count": 12,
-      "agency_launch_attempt_count": 633,
-      "orbital_launch_attempt_count_year": 292,
-      "location_launch_attempt_count_year": 24,
-      "pad_launch_attempt_count_year": 8,
-      "agency_launch_attempt_count_year": 63,
-      "pad_turnaround": "P35DT11H1M",
-      "mission_patches": [],
-      "type": "detailed",
-      "ai_enrichment": {
-        "launch_id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
-        "importance_score": 5,
-        "reasoning": "Standard operational mission.",
-        "key_facts": [
-          "Rocket: Long March 12",
-          "Launch Site: Wenchang Space Launch Site, People's Republic of China",
-          "Target Orbit: Low Earth Orbit",
-          "Mission Type: Communications"
-        ],
-        "viewing_info": {
-          "visible_from_europe": false,
-          "best_viewing_distance_km": 50,
-          "live_stream_recommended": true,
-          "visibility_window": "10 minutes before to 5 minutes after liftoff"
-        },
-        "tags": [],
-        "user_recommendation": "Worth watching if you're interested in space launches."
-      }
+      "ai_enrichment": null
     }
   ]
 }
