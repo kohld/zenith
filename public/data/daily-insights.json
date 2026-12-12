@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-09T11:13:23.928Z",
+  "generated_at": "2026-12-12T05:51:58.869Z",
   "daily_summary": {
-    "headline": "Routine Launches and Aurora Calm",
+    "headline": "Exciting Day for Space Enthusiasts with Multiple Launches",
     "top_events": [
       {
         "rank": 1,
-        "title": "Long March 4B | Unknown Payload",
-        "description": "A standard operational mission by China Aerospace Science and Technology Corporation using the Long March 4B rocket.",
-        "importance": 5,
-        "date": "2026-12-09T23:25:00Z",
+        "title": "Falcon 9 Block 5 | USSF-321 Launch",
+        "description": "A classified mission for the United States Space Force with potential global implications.",
+        "importance": 8,
+        "date": "2026-12-14T00:11:00Z",
         "type": "launch",
-        "action": "Watch live stream for launch visuals."
+        "action": "Watch live on SpaceX official webcast"
       },
       {
         "rank": 2,
-        "title": "Falcon 9 Block 5 | NROL-53",
-        "description": "A SpaceX mission carrying a classified payload for the National Reconnaissance Office, utilizing the Falcon 9 Block 5 rocket.",
+        "title": "Electron | BlackSky Gen-3 6 Launch",
+        "description": "Launch of Earth-imaging satellite by Rocket Lab.",
         "importance": 5,
-        "date": "2026-12-10T14:00:00Z",
+        "date": "2026-12-12T12:45:00Z",
         "type": "launch",
-        "action": "Watch live stream for launch visuals."
+        "action": "Watch live on Rocket Lab webcast"
       },
       {
         "rank": 3,
-        "title": "Aurora Forecast",
-        "description": "No significant aurora activity expected, with low Kp values throughout the day.",
-        "importance": 1,
-        "date": "2026-12-09",
+        "title": "Aurora Forecast for December 12",
+        "description": "Low geomagnetic activity with Kp index below 4, minimal aurora visibility expected.",
+        "importance": 2,
+        "date": "2026-12-12",
         "type": "aurora",
-        "action": "No action required."
+        "action": "No special viewing recommended"
       }
     ],
     "statistics": {
@@ -38,18 +38,33 @@
       "aurora_opportunities": 0
     }
   },
-  "alerts": [],
+  "alerts": [
+    {
+      "type": "launch",
+      "priority": "high",
+      "title": "Falcon 9 Block 5 | USSF-321 Launch",
+      "message": "A classified mission for the United States Space Force with potential global implications.",
+      "action_required": "Watch live on SpaceX official webcast",
+      "expires_at": "2026-12-14T04:11:00Z",
+      "tags": [
+        "SpaceX",
+        "USSF",
+        "classified"
+      ],
+      "id": "alert_1797054714888_inq6it2g4"
+    }
+  ],
   "aurora_insights": {
     "opportunities": [],
-    "best_window": null,
+    "best_window": {},
     "total_viewing_hours": 0
   },
   "special_events": [],
   "agent_metadata": {
     "model": "gpt-4o",
     "total_launches_analyzed": 5,
-    "total_aurora_entries_analyzed": 21,
+    "total_aurora_entries_analyzed": 23,
     "processing_time_seconds": 0,
-    "iterations": 3
+    "iterations": 4
   }
 }
