@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:39:43.670Z",
+  "updatedAt": "2026-12-18T01:56:24.963Z",
   "launches": [
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -495,17 +495,17 @@
         },
         {
           "type": {
-            "id": 3,
-            "abbrev": "Stage 1 LOX Load",
-            "description": "Start of liquid oxygen loading in the first stage"
+            "id": 2,
+            "abbrev": "Prop Load",
+            "description": "Start of propelland loading"
           },
           "relative_time": "-PT35M"
         },
         {
           "type": {
-            "id": 2,
-            "abbrev": "Prop Load",
-            "description": "Start of propelland loading"
+            "id": 3,
+            "abbrev": "Stage 1 LOX Load",
+            "description": "Start of liquid oxygen loading in the first stage"
           },
           "relative_time": "-PT35M"
         },
@@ -527,17 +527,17 @@
         },
         {
           "type": {
-            "id": 7,
-            "abbrev": "Tank Press",
-            "description": "Fuel tanks are pressurized to flight levels"
+            "id": 6,
+            "abbrev": "Startup",
+            "description": "The onboard computer takes control over the countdown and runs last checks"
           },
           "relative_time": "-PT1M"
         },
         {
           "type": {
-            "id": 6,
-            "abbrev": "Startup",
-            "description": "The onboard computer takes control over the countdown and runs last checks"
+            "id": 7,
+            "abbrev": "Tank Press",
+            "description": "Fuel tanks are pressurized to flight levels"
           },
           "relative_time": "-PT1M"
         },
@@ -651,474 +651,6 @@
       "agency_launch_attempt_count_year": 138,
       "pad_turnaround": "P3DT4H8M18S",
       "mission_patches": [],
-      "type": "detailed"
-    },
-    {
-      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/22e117bf-041c-49d5-9d09-7b180036e143/",
-      "slug": "ariane-62-metop-sg-b1",
-      "flightclub_url": null,
-      "r_spacex_api_id": null,
-      "name": "Ariane 62 | Metop-SG B1",
-      "status": {
-        "id": 1,
-        "name": "Go for Launch",
-        "abbrev": "Go",
-        "description": "Current T-0 confirmed by official or reliable sources."
-      },
-      "last_updated": "2026-12-17T18:24:25Z",
-      "updates": [
-        {
-          "id": 16877,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/arnaud2520muller_profile_20230607144351.jpg",
-          "comment": "Adding launch time and setting GO",
-          "info_url": "https://newsroom.arianespace.com/arianespace-to-launch-europes-metop-sgb1-weather-satellite-aboard-ariane-6-on-17-december-2026/",
-          "created_by": "Nosu",
-          "created_on": "2026-11-25T09:07:00Z"
-        },
-        {
-          "id": 16799,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "NET December 17.",
-          "info_url": "https://www.latribune.fr/article/defense-aerospatiale/spatial/55054710692498/ariane-6-arianespace-prevoit-de-lancer-six-fois-en-2026",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-11-19T11:44:00Z"
-        },
-        {
-          "id": 15992,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/arnaud2520muller_profile_20230607144351.jpg",
-          "comment": "NET November",
-          "info_url": "https://database.eohandbook.com/database/missionsummary.aspx?missionID=702",
-          "created_by": "Nosu",
-          "created_on": "2026-08-31T09:22:00Z"
-        },
-        {
-          "id": 14490,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "NET October 6.",
-          "info_url": "https://user.eumetsat.int/data/satellites/metop-sg",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-03-29T21:47:00Z"
-        },
-        {
-          "id": 14057,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "NET Q4 2026.",
-          "info_url": "https://www.ohb-italia.it/the-microwave-imager-developed-by-ohb-italia-s-p-a-cleared-for-flight/",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-02-21T16:47:00Z"
-        },
-        {
-          "id": 13599,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "NET Q3.",
-          "info_url": "https://esamultimedia.esa.int/docs/corporate/DGAnnualPressBriefing2026_slides.pdf",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-01-11T21:30:00Z"
-        },
-        {
-          "id": 8811,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "NET June 2026.",
-          "info_url": "https://www.eumetsat.int/planned-launches",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2024-10-10T10:59:00Z"
-        },
-        {
-          "id": 5985,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "NET Q1 2026.",
-          "info_url": "https://www.eumetsat.int/planned-launches",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2023-12-15T02:05:35Z"
-        },
-        {
-          "id": 2863,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/arnaud2520muller_profile_20230607144351.jpg",
-          "comment": "NET Q4 2025",
-          "info_url": "https://www.eumetsat.int/our-satellites/metop-series",
-          "created_by": "Nosu",
-          "created_on": "2022-11-21T20:01:42Z"
-        }
-      ],
-      "net": "2026-12-18T00:36:00Z",
-      "net_precision": {
-        "id": 1,
-        "name": "Minute",
-        "abbrev": "MIN",
-        "description": "The T-0 is accurate to the minute."
-      },
-      "window_end": "2026-12-18T00:36:00Z",
-      "window_start": "2026-12-18T00:36:00Z",
-      "probability": null,
-      "weather_concerns": null,
-      "holdreason": "",
-      "failreason": "",
-      "hashtag": "VA272",
-      "launch_service_provider": {
-        "id": 115,
-        "url": "https://ll.thespacedevs.com/2.2.0/agencies/115/",
-        "name": "Arianespace",
-        "featured": true,
-        "type": "Commercial",
-        "country_code": "FRA",
-        "abbrev": "ASA",
-        "description": "Arianespace SA is a multinational company founded in 1980 as the world's first commercial launch service provider. It undertakes the production, operation, and marketing of the Ariane programme. Their vehicles launch exclusively from French Guiana in South America.",
-        "administrator": "Interim CEO: Caroline Arnoux",
-        "founding_year": "1980",
-        "launchers": "Ariane | Vega",
-        "spacecraft": "",
-        "launch_library_url": null,
-        "total_launch_count": 329,
-        "consecutive_successful_launches": 17,
-        "successful_launches": 314,
-        "failed_launches": 15,
-        "pending_launches": 50,
-        "consecutive_successful_landings": 0,
-        "successful_landings": 0,
-        "failed_landings": 0,
-        "attempted_landings": 0,
-        "info_url": "https://www.arianespace.com",
-        "wiki_url": "https://en.wikipedia.org/wiki/Arianespace",
-        "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/arianespace_logo_20210603173752.png",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_64_lifto_image_20260213070745.jpg",
-        "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/arianespace_nation_20230530190314.jpg"
-      },
-      "rocket": {
-        "id": 170,
-        "configuration": {
-          "id": 121,
-          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/121/",
-          "name": "Ariane 62",
-          "active": true,
-          "reusable": false,
-          "description": "The Ariane 6 family is currently under development by the European Space Agency, with two variations including the Ariane 62 with two solid boosters intended for government and scientific missions.",
-          "family": "Ariane",
-          "full_name": "Ariane 62",
-          "manufacturer": {
-            "id": 1044,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/1044/",
-            "name": "ArianeGroup",
-            "featured": false,
-            "type": "Commercial",
-            "country_code": "FRA",
-            "abbrev": "AG",
-            "description": "ArianeGroup (formerly Airbus Safran Launchers) is an aerospace company based in France. A joint venture between Airbus and Safran, the company was founded in 2015 and is headquartered in Issy-les-Moulineaux. It consists of three core arms: aerospace, defence and security.",
-            "administrator": "CEO: Christophe Bruneau",
-            "founding_year": "2015",
-            "launchers": "Ariane",
-            "spacecraft": "",
-            "launch_library_url": null,
-            "total_launch_count": 0,
-            "consecutive_successful_launches": 0,
-            "successful_launches": 0,
-            "failed_launches": 0,
-            "pending_launches": 0,
-            "consecutive_successful_landings": 0,
-            "successful_landings": 0,
-            "failed_landings": 0,
-            "attempted_landings": 0,
-            "info_url": "https://www.ariane.group/",
-            "wiki_url": "https://en.wikipedia.org/wiki/ArianeGroup",
-            "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/arianegroup_logo_20221130111224.PNG",
-            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_on_el_image_20240708201807.jpeg",
-            "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/arianegroup_nation_20230802053255.jpg"
-          },
-          "program": [],
-          "variant": "62",
-          "alias": "",
-          "min_stage": 2,
-          "max_stage": 2,
-          "length": 63,
-          "diameter": 5.4,
-          "maiden_flight": "2024-07-09",
-          "launch_cost": "85000000",
-          "launch_mass": 530,
-          "leo_capacity": 10900,
-          "gto_capacity": 5100,
-          "to_thrust": 10370,
-          "apogee": null,
-          "vehicle_range": null,
-          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
-          "info_url": "https://www.arianespace.com/wp-content/uploads/2017/02/Ariane6_Users-Manual_February2017.pdf",
-          "wiki_url": "https://en.wikipedia.org/wiki/Ariane_6",
-          "total_launch_count": 6,
-          "consecutive_successful_launches": 6,
-          "successful_launches": 6,
-          "failed_launches": 0,
-          "pending_launches": 8,
-          "attempted_landings": 0,
-          "successful_landings": 0,
-          "failed_landings": 0,
-          "consecutive_successful_landings": 0
-        },
-        "launcher_stage": [],
-        "spacecraft_stage": null
-      },
-      "mission": {
-        "id": 5921,
-        "name": "Metop-SG B1",
-        "description": "Second of EUMETSAT's second generation of Metop weather satellites.",
-        "launch_designator": null,
-        "type": "Earth Science",
-        "orbit": {
-          "id": 17,
-          "name": "Sun-Synchronous Orbit",
-          "abbrev": "SSO"
-        },
-        "agencies": [
-          {
-            "id": 232,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/232/",
-            "name": "European Organisation for the Exploitation of Meteorological Satellites",
-            "featured": false,
-            "type": "Multinational",
-            "country_code": "FRA,ITA,DEU,ESP,CHE,GBR,AUT,SWE,TUR,BEL,PRT,NLD,HUN,POL,BGR,SVK,DNK,CZE,ROU,NOR,HRV,FIN,GRC,EST,IRL,ISL,LVA,LTU,LUX,SVN",
-            "abbrev": "EUMETSAT",
-            "description": "The European Organisation for the Exploitation of Meteorological Satellites (EUMETSAT) is an intergovernmental organisation created through an international convention agreed by a current total of 30 European Member States.\r\n\r\nEUMETSAT's primary objective is to establish, maintain and exploit European systems of operational meteorological satellites. EUMETSAT is responsible for the launch and operation of the satellites and for delivering satellite data to end-users as well as contributing to the operational monitoring of climate and the detection of global climate changes.",
-            "administrator": null,
-            "founding_year": "1986",
-            "launchers": "",
-            "spacecraft": "",
-            "launch_library_url": null,
-            "total_launch_count": 0,
-            "consecutive_successful_launches": 0,
-            "successful_launches": 0,
-            "failed_launches": 0,
-            "pending_launches": 0,
-            "consecutive_successful_landings": 0,
-            "successful_landings": 0,
-            "failed_landings": 0,
-            "attempted_landings": 0,
-            "info_url": "https://www.eumetsat.int/",
-            "wiki_url": "https://en.wikipedia.org/wiki/EUMETSAT",
-            "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/eumetsat_logo_image_20250723121030.png",
-            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/eumetsat_hq_image_20250723121241.jpg",
-            "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/eumetsat_social_image_20250723121041.jpg"
-          }
-        ],
-        "info_urls": [],
-        "vid_urls": []
-      },
-      "pad": {
-        "id": 67,
-        "url": "https://ll.thespacedevs.com/2.2.0/pad/67/",
-        "agency_id": 115,
-        "name": "Ariane Launch Area 4",
-        "description": "ELA-4, is a launch pad and associated facilities at the Centre Spatial Guyanais in French Guiana. The complex is composed of a launch pad with mobile gantry, an horizontal assembly building and a dedicated launch operations building. ELA-4 is operated by Arianespace as part of the Ariane 6 program.",
-        "info_url": null,
-        "wiki_url": "https://en.wikipedia.org/wiki/Guiana_Space_Centre",
-        "map_url": "https://www.google.com/maps?q=5.256319,-52.786838",
-        "latitude": "5.256319",
-        "longitude": "-52.786838",
-        "location": {
-          "id": 13,
-          "url": "https://ll.thespacedevs.com/2.2.0/location/13/",
-          "name": "Guiana Space Centre, French Guiana",
-          "country_code": "GUF",
-          "description": "The Guiana Space Centre is a European spaceport to the northwest of Kourou in French Guiana, a region of France in South America. Kourou is located at a latitude of 5°. In operation since 1968, it is a suitable location for a spaceport because of its equatorial location and open sea to the east.",
-          "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_13_20200803142412.jpg",
-          "timezone_name": "America/Cayenne",
-          "total_launch_count": 337,
-          "total_landing_count": 0
-        },
-        "country_code": "GUF",
-        "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_67_20200803143559.jpg",
-        "total_launch_count": 10,
-        "orbital_launch_attempt_count": 10
-      },
-      "infoURLs": [
-        {
-          "priority": 10,
-          "source": "arianespace.com",
-          "title": "Flight VA272 - Metop-SGB1",
-          "description": "Arianespace to launch Europe’s Metop-SGB1 weather satellite aboard Ariane 6 on 17 December 2026",
-          "feature_image": null,
-          "url": "https://www.arianespace.com/folders/flight-va272-metop-sgb1/",
-          "type": {
-            "id": 1,
-            "name": "Official Page"
-          },
-          "language": {
-            "id": 1,
-            "name": "English",
-            "code": "en"
-          }
-        },
-        {
-          "priority": 11,
-          "source": null,
-          "title": "and EUMETSAT announce the signature of a launch contract for the first Metop-SG satellites",
-          "description": "Arianespace and EUMETSAT announce the signature of a contract entrusting Arianespace with the launch of the first two Metop-SG satellites of the EUMETSAT Polar System of Second Generation (EPS-SG), plus an option for the launch of a third satellite, to be performed from the Guiana Space Center – Eur...",
-          "feature_image": null,
-          "url": "https://www.arianespace.com/press-release/arianespace-and-eumetsat-announce-signature-of-a-launch-contract-for-the-first-metop-sg-satellites/",
-          "type": null,
-          "language": null
-        }
-      ],
-      "vidURLs": [
-        {
-          "priority": 10,
-          "source": "youtube.com",
-          "publisher": "Arianespace",
-          "title": "Flight VA272 | Metop-SGB1 | Ariane 6 | Arianespace",
-          "description": "On 17 December 2026 at 21:36 local time (18 December at 00:36 UTC and 01:36 Paris/Berlin time), Arianespace will launch the Metop-SGB1 satellite aboard Ariane 6 from Europe's Spaceport in French Guiana.\n\nMission VA272 will last approximately one hour and five minutes from lift-off to satellite separation, placing Metop-SGB1 into a sun-synchronous polar orbit at an altitude of around 800 km. This will be the eleventh flight of Ariane 6, Europe's heavy-lift launcher developed by ArianeGroup as prime contractor under the European Space Agency (ESA) programme. The procurement chain managed by ArianeGroup involves more than 600 companies in 13 European countries.\n\n\n► Subscribe to our channel to keep on touch on our futur contents: https://www.youtube.com/c/arianespace/featured\n\n► Arianespa...",
-          "feature_image": "https://i.ytimg.com/vi/hVEwA7QldlU/maxresdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=hVEwA7QldlU",
-          "type": {
-            "id": 1,
-            "name": "Official Webcast"
-          },
-          "language": {
-            "id": 1,
-            "name": "English",
-            "code": "en"
-          },
-          "start_time": "2026-12-18T00:07:00Z",
-          "end_time": null
-        },
-        {
-          "priority": 11,
-          "source": "youtube.com",
-          "publisher": "European Space Agency, ESA",
-          "title": "MetOp-SG-B1 launch on Ariane 6 (Official broadcast)",
-          "description": "Europe’s next-generation weather satellite, MetOp-SG-B1, is set to launch aboard an Ariane 6 rocket from Europe’s Spaceport in French Guiana on 18 December 2026 (17 December at 21:37 local time). The live broadcast begins at 01:10 CET, with liftoff expected at 01:37 CET.\n\nDeveloped by ESA in partnership with @EUMETSAT1, the MetOp-SG mission will deliver advanced observations of Earth’s atmosphere and environment, supporting weather forecasting and climate monitoring.\n\nCopyright information about our videos is available here: https://www.esa.int/publications/about-us/publications/copyright",
-          "feature_image": "https://i.ytimg.com/vi/bb47_l6WIGs/maxresdefault.jpg?v=6b1c1153",
-          "url": "https://www.youtube.com/watch?v=bb47_l6WIGs",
-          "type": {
-            "id": 1,
-            "name": "Official Webcast"
-          },
-          "language": {
-            "id": 1,
-            "name": "English",
-            "code": "en"
-          },
-          "start_time": "2026-12-18T00:10:00Z",
-          "end_time": null
-        },
-        {
-          "priority": 12,
-          "source": "youtube.com",
-          "publisher": "Arianespace",
-          "title": "Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace",
-          "description": "Le 17 décembre 2026 à 21h36 heure locale (soit le 18 décembre à 00h36 UTC et 01h36 heure de Paris/Berlin), Arianespace lancera le satellite Metop-SGB1 avec Ariane 6, depuis le port spatial européen, en Guyane française.\n\nD'une durée d'environ une heure et cinq minutes entre le décollage et la séparation du satellite, la mission VA272 placera Metop-SGB1 sur une orbite polaire héliosynchrone, à environ 800km d'altitude. VA272 est le onzième vol du lanceur lourd européen Ariane 6, développé par ArianeGroup, maître d'œuvre du programme de l'Agence spatiale européenne (ESA). \n\nLa chaîne d'approvisionnement d'Ariane 6, pilotée par ArianeGroup, implique plus de 600 entreprises réparties dans 13 pays européens.\n\n\n► Subscribe to our channel to keep on touch on our futur contents: https://www.y...",
-          "feature_image": "https://i.ytimg.com/vi/AD0MyjLVnMw/maxresdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=AD0MyjLVnMw",
-          "type": {
-            "id": 1,
-            "name": "Official Webcast"
-          },
-          "language": {
-            "id": 4,
-            "name": "French",
-            "code": "fr"
-          },
-          "start_time": "2026-12-18T00:07:00Z",
-          "end_time": null
-        }
-      ],
-      "webcast_live": false,
-      "timeline": [
-        {
-          "type": {
-            "id": 9,
-            "abbrev": "Ignition",
-            "description": "Start of the engine ignition sequence"
-          },
-          "relative_time": "-PT7S"
-        },
-        {
-          "type": {
-            "id": 10,
-            "abbrev": "Liftoff",
-            "description": "First upwards movement of the rocket"
-          },
-          "relative_time": "P0D"
-        },
-        {
-          "type": {
-            "id": 77,
-            "abbrev": "SRB Separation",
-            "description": "The solid rocket boosters are separated from the launcher."
-          },
-          "relative_time": "PT2M15S"
-        },
-        {
-          "type": {
-            "id": 15,
-            "abbrev": "Fairing Separation",
-            "description": "Separation of the payload fairing"
-          },
-          "relative_time": "PT3M28S"
-        },
-        {
-          "type": {
-            "id": 13,
-            "abbrev": "Stage 2 Separation",
-            "description": "Separation of the second stage from the first"
-          },
-          "relative_time": "PT7M45S"
-        },
-        {
-          "type": {
-            "id": 14,
-            "abbrev": "SES-1",
-            "description": "First start of the second engine"
-          },
-          "relative_time": "PT7M53S"
-        },
-        {
-          "type": {
-            "id": 21,
-            "abbrev": "SES-2",
-            "description": "Second start of the second engine"
-          },
-          "relative_time": "PT54M30S"
-        },
-        {
-          "type": {
-            "id": 35,
-            "abbrev": "Payload Separation",
-            "description": "Final deployment of the payload from the rocket"
-          },
-          "relative_time": "PT1H5M"
-        },
-        {
-          "type": {
-            "id": 80,
-            "abbrev": "SES-3",
-            "description": "Third start of the second engine"
-          },
-          "relative_time": "PT1H59M"
-        }
-      ],
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
-      "infographic": null,
-      "program": [],
-      "orbital_launch_attempt_count": 7470,
-      "location_launch_attempt_count": 338,
-      "pad_launch_attempt_count": 11,
-      "agency_launch_attempt_count": 330,
-      "orbital_launch_attempt_count_year": 297,
-      "location_launch_attempt_count_year": 8,
-      "pad_launch_attempt_count_year": 6,
-      "agency_launch_attempt_count_year": 6,
-      "pad_turnaround": "P23DT13H21M8S",
-      "mission_patches": [
-        {
-          "id": 1359,
-          "name": "VA272 Patch",
-          "priority": 10,
-          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/va2722520patch_mission_patch_20261125091341.png",
-          "agency": {
-            "id": 115,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/115/",
-            "name": "Arianespace",
-            "type": "Commercial"
-          }
-        }
-      ],
       "type": "detailed"
     },
     {
@@ -1318,6 +850,538 @@
       "agency_launch_attempt_count_year": 64,
       "pad_turnaround": "P21DT4H5M",
       "mission_patches": [],
+      "type": "detailed"
+    },
+    {
+      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/22e117bf-041c-49d5-9d09-7b180036e143/",
+      "slug": "ariane-62-metop-sg-b1",
+      "flightclub_url": null,
+      "r_spacex_api_id": null,
+      "name": "Ariane 62 | Metop-SG B1",
+      "status": {
+        "id": 8,
+        "name": "To Be Confirmed",
+        "abbrev": "TBC",
+        "description": "Awaiting official confirmation - current date is known with some certainty."
+      },
+      "last_updated": "2026-12-18T00:55:06Z",
+      "updates": [
+        {
+          "id": 17088,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Scrub for the day.",
+          "info_url": "https://www.youtube.com/watch?v=hVEwA7QldlU",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-18T00:40:00Z"
+        },
+        {
+          "id": 17087,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Hold at T-00:58.",
+          "info_url": "https://www.youtube.com/watch?v=hVEwA7QldlU",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-18T00:37:00Z"
+        },
+        {
+          "id": 17086,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Updated T-0.",
+          "info_url": "https://www.youtube.com/watch?v=hVEwA7QldlU",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-18T00:16:00Z"
+        },
+        {
+          "id": 17085,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/ll2_profile_20230311134739.png",
+          "comment": "Official Webcast by Arianespace has started",
+          "info_url": "https://www.youtube.com/watch?v=hVEwA7QldlU",
+          "created_by": "LL2",
+          "created_on": "2026-12-18T00:08:00Z"
+        },
+        {
+          "id": 16877,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/arnaud2520muller_profile_20230607144351.jpg",
+          "comment": "Adding launch time and setting GO",
+          "info_url": "https://newsroom.arianespace.com/arianespace-to-launch-europes-metop-sgb1-weather-satellite-aboard-ariane-6-on-17-december-2026/",
+          "created_by": "Nosu",
+          "created_on": "2026-11-25T09:07:00Z"
+        },
+        {
+          "id": 16799,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "NET December 17.",
+          "info_url": "https://www.latribune.fr/article/defense-aerospatiale/spatial/55054710692498/ariane-6-arianespace-prevoit-de-lancer-six-fois-en-2026",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-11-19T11:44:00Z"
+        },
+        {
+          "id": 15992,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/arnaud2520muller_profile_20230607144351.jpg",
+          "comment": "NET November",
+          "info_url": "https://database.eohandbook.com/database/missionsummary.aspx?missionID=702",
+          "created_by": "Nosu",
+          "created_on": "2026-08-31T09:22:00Z"
+        },
+        {
+          "id": 14490,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "NET October 6.",
+          "info_url": "https://user.eumetsat.int/data/satellites/metop-sg",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-03-29T21:47:00Z"
+        },
+        {
+          "id": 14057,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "NET Q4 2026.",
+          "info_url": "https://www.ohb-italia.it/the-microwave-imager-developed-by-ohb-italia-s-p-a-cleared-for-flight/",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-02-21T16:47:00Z"
+        },
+        {
+          "id": 13599,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "NET Q3.",
+          "info_url": "https://esamultimedia.esa.int/docs/corporate/DGAnnualPressBriefing2026_slides.pdf",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-01-11T21:30:00Z"
+        },
+        {
+          "id": 8811,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "NET June 2026.",
+          "info_url": "https://www.eumetsat.int/planned-launches",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2024-10-10T10:59:00Z"
+        },
+        {
+          "id": 5985,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "NET Q1 2026.",
+          "info_url": "https://www.eumetsat.int/planned-launches",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2023-12-15T02:05:35Z"
+        },
+        {
+          "id": 2863,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/arnaud2520muller_profile_20230607144351.jpg",
+          "comment": "NET Q4 2025",
+          "info_url": "https://www.eumetsat.int/our-satellites/metop-series",
+          "created_by": "Nosu",
+          "created_on": "2022-11-21T20:01:42Z"
+        }
+      ],
+      "net": "2026-12-19T00:37:05Z",
+      "net_precision": {
+        "id": 0,
+        "name": "Second",
+        "abbrev": "SEC",
+        "description": "The T-0 is accurate to the second."
+      },
+      "window_end": "2026-12-19T00:37:05Z",
+      "window_start": "2026-12-19T00:37:05Z",
+      "probability": null,
+      "weather_concerns": null,
+      "holdreason": "",
+      "failreason": "",
+      "hashtag": "VA272",
+      "launch_service_provider": {
+        "id": 115,
+        "url": "https://ll.thespacedevs.com/2.2.0/agencies/115/",
+        "name": "Arianespace",
+        "featured": true,
+        "type": "Commercial",
+        "country_code": "FRA",
+        "abbrev": "ASA",
+        "description": "Arianespace SA is a multinational company founded in 1980 as the world's first commercial launch service provider. It undertakes the production, operation, and marketing of the Ariane programme. Their vehicles launch exclusively from French Guiana in South America.",
+        "administrator": "Interim CEO: Caroline Arnoux",
+        "founding_year": "1980",
+        "launchers": "Ariane | Vega",
+        "spacecraft": "",
+        "launch_library_url": null,
+        "total_launch_count": 329,
+        "consecutive_successful_launches": 17,
+        "successful_launches": 314,
+        "failed_launches": 15,
+        "pending_launches": 49,
+        "consecutive_successful_landings": 0,
+        "successful_landings": 0,
+        "failed_landings": 0,
+        "attempted_landings": 0,
+        "info_url": "https://www.arianespace.com",
+        "wiki_url": "https://en.wikipedia.org/wiki/Arianespace",
+        "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/arianespace_logo_20210603173752.png",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_64_lifto_image_20260213070745.jpg",
+        "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/arianespace_nation_20230530190314.jpg"
+      },
+      "rocket": {
+        "id": 170,
+        "configuration": {
+          "id": 121,
+          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/121/",
+          "name": "Ariane 62",
+          "active": true,
+          "reusable": false,
+          "description": "The Ariane 6 family is currently under development by the European Space Agency, with two variations including the Ariane 62 with two solid boosters intended for government and scientific missions.",
+          "family": "Ariane",
+          "full_name": "Ariane 62",
+          "manufacturer": {
+            "id": 1044,
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/1044/",
+            "name": "ArianeGroup",
+            "featured": false,
+            "type": "Commercial",
+            "country_code": "FRA",
+            "abbrev": "AG",
+            "description": "ArianeGroup (formerly Airbus Safran Launchers) is an aerospace company based in France. A joint venture between Airbus and Safran, the company was founded in 2015 and is headquartered in Issy-les-Moulineaux. It consists of three core arms: aerospace, defence and security.",
+            "administrator": "CEO: Christophe Bruneau",
+            "founding_year": "2015",
+            "launchers": "Ariane",
+            "spacecraft": "",
+            "launch_library_url": null,
+            "total_launch_count": 0,
+            "consecutive_successful_launches": 0,
+            "successful_launches": 0,
+            "failed_launches": 0,
+            "pending_launches": 0,
+            "consecutive_successful_landings": 0,
+            "successful_landings": 0,
+            "failed_landings": 0,
+            "attempted_landings": 0,
+            "info_url": "https://www.ariane.group/",
+            "wiki_url": "https://en.wikipedia.org/wiki/ArianeGroup",
+            "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/arianegroup_logo_20221130111224.PNG",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_on_el_image_20240708201807.jpeg",
+            "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/arianegroup_nation_20230802053255.jpg"
+          },
+          "program": [],
+          "variant": "62",
+          "alias": "",
+          "min_stage": 2,
+          "max_stage": 2,
+          "length": 63,
+          "diameter": 5.4,
+          "maiden_flight": "2024-07-09",
+          "launch_cost": "85000000",
+          "launch_mass": 530,
+          "leo_capacity": 10900,
+          "gto_capacity": 5100,
+          "to_thrust": 10370,
+          "apogee": null,
+          "vehicle_range": null,
+          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
+          "info_url": "https://www.arianespace.com/wp-content/uploads/2017/02/Ariane6_Users-Manual_February2017.pdf",
+          "wiki_url": "https://en.wikipedia.org/wiki/Ariane_6",
+          "total_launch_count": 6,
+          "consecutive_successful_launches": 6,
+          "successful_launches": 6,
+          "failed_launches": 0,
+          "pending_launches": 7,
+          "attempted_landings": 0,
+          "successful_landings": 0,
+          "failed_landings": 0,
+          "consecutive_successful_landings": 0
+        },
+        "launcher_stage": [],
+        "spacecraft_stage": null
+      },
+      "mission": {
+        "id": 5921,
+        "name": "Metop-SG B1",
+        "description": "Second of EUMETSAT's second generation of Metop weather satellites.",
+        "launch_designator": null,
+        "type": "Earth Science",
+        "orbit": {
+          "id": 17,
+          "name": "Sun-Synchronous Orbit",
+          "abbrev": "SSO"
+        },
+        "agencies": [
+          {
+            "id": 232,
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/232/",
+            "name": "European Organisation for the Exploitation of Meteorological Satellites",
+            "featured": false,
+            "type": "Multinational",
+            "country_code": "FRA,ITA,DEU,ESP,CHE,GBR,AUT,SWE,TUR,BEL,PRT,NLD,HUN,POL,BGR,SVK,DNK,CZE,ROU,NOR,HRV,FIN,GRC,EST,IRL,ISL,LVA,LTU,LUX,SVN",
+            "abbrev": "EUMETSAT",
+            "description": "The European Organisation for the Exploitation of Meteorological Satellites (EUMETSAT) is an intergovernmental organisation created through an international convention agreed by a current total of 30 European Member States.\r\n\r\nEUMETSAT's primary objective is to establish, maintain and exploit European systems of operational meteorological satellites. EUMETSAT is responsible for the launch and operation of the satellites and for delivering satellite data to end-users as well as contributing to the operational monitoring of climate and the detection of global climate changes.",
+            "administrator": null,
+            "founding_year": "1986",
+            "launchers": "",
+            "spacecraft": "",
+            "launch_library_url": null,
+            "total_launch_count": 0,
+            "consecutive_successful_launches": 0,
+            "successful_launches": 0,
+            "failed_launches": 0,
+            "pending_launches": 0,
+            "consecutive_successful_landings": 0,
+            "successful_landings": 0,
+            "failed_landings": 0,
+            "attempted_landings": 0,
+            "info_url": "https://www.eumetsat.int/",
+            "wiki_url": "https://en.wikipedia.org/wiki/EUMETSAT",
+            "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/eumetsat_logo_image_20250723121030.png",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/eumetsat_hq_image_20250723121241.jpg",
+            "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/eumetsat_social_image_20250723121041.jpg"
+          }
+        ],
+        "info_urls": [],
+        "vid_urls": []
+      },
+      "pad": {
+        "id": 67,
+        "url": "https://ll.thespacedevs.com/2.2.0/pad/67/",
+        "agency_id": 115,
+        "name": "Ariane Launch Area 4",
+        "description": "ELA-4, is a launch pad and associated facilities at the Centre Spatial Guyanais in French Guiana. The complex is composed of a launch pad with mobile gantry, an horizontal assembly building and a dedicated launch operations building. ELA-4 is operated by Arianespace as part of the Ariane 6 program.",
+        "info_url": null,
+        "wiki_url": "https://en.wikipedia.org/wiki/Guiana_Space_Centre",
+        "map_url": "https://www.google.com/maps?q=5.256319,-52.786838",
+        "latitude": "5.256319",
+        "longitude": "-52.786838",
+        "location": {
+          "id": 13,
+          "url": "https://ll.thespacedevs.com/2.2.0/location/13/",
+          "name": "Guiana Space Centre, French Guiana",
+          "country_code": "GUF",
+          "description": "The Guiana Space Centre is a European spaceport to the northwest of Kourou in French Guiana, a region of France in South America. Kourou is located at a latitude of 5°. In operation since 1968, it is a suitable location for a spaceport because of its equatorial location and open sea to the east.",
+          "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_13_20200803142412.jpg",
+          "timezone_name": "America/Cayenne",
+          "total_launch_count": 337,
+          "total_landing_count": 0
+        },
+        "country_code": "GUF",
+        "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_67_20200803143559.jpg",
+        "total_launch_count": 10,
+        "orbital_launch_attempt_count": 10
+      },
+      "infoURLs": [
+        {
+          "priority": 10,
+          "source": "arianespace.com",
+          "title": "Flight VA272 - Metop-SGB1",
+          "description": "Arianespace to launch Europe’s Metop-SGB1 weather satellite aboard Ariane 6 on 17 December 2026",
+          "feature_image": null,
+          "url": "https://www.arianespace.com/folders/flight-va272-metop-sgb1/",
+          "type": {
+            "id": 1,
+            "name": "Official Page"
+          },
+          "language": {
+            "id": 1,
+            "name": "English",
+            "code": "en"
+          }
+        },
+        {
+          "priority": 11,
+          "source": null,
+          "title": "and EUMETSAT announce the signature of a launch contract for the first Metop-SG satellites",
+          "description": "Arianespace and EUMETSAT announce the signature of a contract entrusting Arianespace with the launch of the first two Metop-SG satellites of the EUMETSAT Polar System of Second Generation (EPS-SG), plus an option for the launch of a third satellite, to be performed from the Guiana Space Center – Eur...",
+          "feature_image": null,
+          "url": "https://www.arianespace.com/press-release/arianespace-and-eumetsat-announce-signature-of-a-launch-contract-for-the-first-metop-sg-satellites/",
+          "type": null,
+          "language": null
+        }
+      ],
+      "vidURLs": [
+        {
+          "priority": 10,
+          "source": "youtube.com",
+          "publisher": "Arianespace",
+          "title": "Flight VA272 | Metop-SGB1 | Ariane 6 | Arianespace",
+          "description": "On 17 December 2026 at 21:36 local time (18 December at 00:36 UTC and 01:36 Paris/Berlin time), Arianespace will launch the Metop-SGB1 satellite aboard Ariane 6 from Europe's Spaceport in French Guiana.\n\nMission VA272 will last approximately one hour and five minutes from lift-off to satellite separation, placing Metop-SGB1 into a sun-synchronous polar orbit at an altitude of around 800 km. This will be the eleventh flight of Ariane 6, Europe's heavy-lift launcher developed by ArianeGroup as prime contractor under the European Space Agency (ESA) programme. The procurement chain managed by ArianeGroup involves more than 600 companies in 13 European countries.\n\n\n► Subscribe to our channel to keep on touch on our futur contents: https://www.youtube.com/c/arianespace/featured\n\n► Arianespa...",
+          "feature_image": "https://i.ytimg.com/vi/hVEwA7QldlU/maxresdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=hVEwA7QldlU",
+          "type": {
+            "id": 1,
+            "name": "Official Webcast"
+          },
+          "language": {
+            "id": 1,
+            "name": "English",
+            "code": "en"
+          },
+          "start_time": "2026-12-18T00:07:34Z",
+          "end_time": "2026-12-18T00:43:52Z"
+        },
+        {
+          "priority": 11,
+          "source": "youtube.com",
+          "publisher": "European Space Agency, ESA",
+          "title": "MetOp-SG-B1 launch on Ariane 6 (Official broadcast)",
+          "description": "Europe’s next-generation weather satellite, MetOp-SG-B1, is set to launch aboard an Ariane 6 rocket from Europe’s Spaceport in French Guiana on 18 December 2026 (17 December at 21:37 local time). The live broadcast begins at 01:10 CET, with liftoff expected at 01:37 CET.\n\nDeveloped by ESA in partnership with @EUMETSAT1, the MetOp-SG mission will deliver advanced observations of Earth’s atmosphere and environment, supporting weather forecasting and climate monitoring.\n\nCopyright information about our videos is available here: https://www.esa.int/publications/about-us/publications/copyright",
+          "feature_image": "https://i.ytimg.com/vi/bb47_l6WIGs/maxresdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=bb47_l6WIGs",
+          "type": {
+            "id": 1,
+            "name": "Official Webcast"
+          },
+          "language": {
+            "id": 1,
+            "name": "English",
+            "code": "en"
+          },
+          "start_time": "2026-12-18T00:09:37Z",
+          "end_time": "2026-12-18T00:45:25Z"
+        },
+        {
+          "priority": 12,
+          "source": "youtube.com",
+          "publisher": "Arianespace",
+          "title": "Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace",
+          "description": "Le 17 décembre 2026 à 21h36 heure locale (soit le 18 décembre à 00h36 UTC et 01h36 heure de Paris/Berlin), Arianespace lancera le satellite Metop-SGB1 avec Ariane 6, depuis le port spatial européen, en Guyane française.\n\nD'une durée d'environ une heure et cinq minutes entre le décollage et la séparation du satellite, la mission VA272 placera Metop-SGB1 sur une orbite polaire héliosynchrone, à environ 800km d'altitude. VA272 est le onzième vol du lanceur lourd européen Ariane 6, développé par ArianeGroup, maître d'œuvre du programme de l'Agence spatiale européenne (ESA). \n\nLa chaîne d'approvisionnement d'Ariane 6, pilotée par ArianeGroup, implique plus de 600 entreprises réparties dans 13 pays européens.\n\n\n► Subscribe to our channel to keep on touch on our futur contents: https://www.y...",
+          "feature_image": "https://i.ytimg.com/vi/AD0MyjLVnMw/maxresdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=AD0MyjLVnMw",
+          "type": {
+            "id": 1,
+            "name": "Official Webcast"
+          },
+          "language": {
+            "id": 4,
+            "name": "French",
+            "code": "fr"
+          },
+          "start_time": "2026-12-18T00:07:23Z",
+          "end_time": "2026-12-18T00:43:55Z"
+        }
+      ],
+      "webcast_live": false,
+      "timeline": [
+        {
+          "type": {
+            "id": 9,
+            "abbrev": "Ignition",
+            "description": "Start of the engine ignition sequence"
+          },
+          "relative_time": "-PT7S"
+        },
+        {
+          "type": {
+            "id": 10,
+            "abbrev": "Liftoff",
+            "description": "First upwards movement of the rocket"
+          },
+          "relative_time": "P0D"
+        },
+        {
+          "type": {
+            "id": 77,
+            "abbrev": "SRB Separation",
+            "description": "The solid rocket boosters are separated from the launcher."
+          },
+          "relative_time": "PT2M15S"
+        },
+        {
+          "type": {
+            "id": 15,
+            "abbrev": "Fairing Separation",
+            "description": "Separation of the payload fairing"
+          },
+          "relative_time": "PT3M28S"
+        },
+        {
+          "type": {
+            "id": 12,
+            "abbrev": "MECO",
+            "description": "Cut-off of the main engine"
+          },
+          "relative_time": "PT7M39S"
+        },
+        {
+          "type": {
+            "id": 13,
+            "abbrev": "Stage 2 Separation",
+            "description": "Separation of the second stage from the first"
+          },
+          "relative_time": "PT7M45S"
+        },
+        {
+          "type": {
+            "id": 14,
+            "abbrev": "SES-1",
+            "description": "First start of the second engine"
+          },
+          "relative_time": "PT7M53S"
+        },
+        {
+          "type": {
+            "id": 20,
+            "abbrev": "SECO-1",
+            "description": "First cut-off of the second engine"
+          },
+          "relative_time": "PT19M31S"
+        },
+        {
+          "type": {
+            "id": 21,
+            "abbrev": "SES-2",
+            "description": "Second start of the second engine"
+          },
+          "relative_time": "PT54M30S"
+        },
+        {
+          "type": {
+            "id": 22,
+            "abbrev": "SECO-2",
+            "description": "Second cut-off of the second engine"
+          },
+          "relative_time": "PT55M18S"
+        },
+        {
+          "type": {
+            "id": 35,
+            "abbrev": "Payload Separation",
+            "description": "Final deployment of the payload from the rocket"
+          },
+          "relative_time": "PT1H4M54S"
+        },
+        {
+          "type": {
+            "id": 80,
+            "abbrev": "SES-3",
+            "description": "Third start of the second engine"
+          },
+          "relative_time": "PT1H59M"
+        },
+        {
+          "type": {
+            "id": 81,
+            "abbrev": "SECO-3",
+            "description": "Third cut-off of the second engine"
+          },
+          "relative_time": "PT1H59M18S"
+        }
+      ],
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
+      "infographic": null,
+      "program": [],
+      "orbital_launch_attempt_count": 7471,
+      "location_launch_attempt_count": 338,
+      "pad_launch_attempt_count": 11,
+      "agency_launch_attempt_count": 330,
+      "orbital_launch_attempt_count_year": 298,
+      "location_launch_attempt_count_year": 8,
+      "pad_launch_attempt_count_year": 6,
+      "agency_launch_attempt_count_year": 6,
+      "pad_turnaround": "P24DT13H22M13S",
+      "mission_patches": [
+        {
+          "id": 1359,
+          "name": "VA272 Patch",
+          "priority": 10,
+          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/va2722520patch_mission_patch_20261125091341.png",
+          "agency": {
+            "id": 115,
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/115/",
+            "name": "Arianespace",
+            "type": "Commercial"
+          }
+        }
+      ],
       "type": "detailed"
     },
     {
@@ -1766,17 +1830,17 @@
         },
         {
           "type": {
-            "id": 2,
-            "abbrev": "Prop Load",
-            "description": "Start of propelland loading"
+            "id": 3,
+            "abbrev": "Stage 1 LOX Load",
+            "description": "Start of liquid oxygen loading in the first stage"
           },
           "relative_time": "-PT35M"
         },
         {
           "type": {
-            "id": 3,
-            "abbrev": "Stage 1 LOX Load",
-            "description": "Start of liquid oxygen loading in the first stage"
+            "id": 2,
+            "abbrev": "Prop Load",
+            "description": "Start of propelland loading"
           },
           "relative_time": "-PT35M"
         },
@@ -1798,17 +1862,17 @@
         },
         {
           "type": {
-            "id": 6,
-            "abbrev": "Startup",
-            "description": "The onboard computer takes control over the countdown and runs last checks"
+            "id": 7,
+            "abbrev": "Tank Press",
+            "description": "Fuel tanks are pressurized to flight levels"
           },
           "relative_time": "-PT1M"
         },
         {
           "type": {
-            "id": 7,
-            "abbrev": "Tank Press",
-            "description": "Fuel tanks are pressurized to flight levels"
+            "id": 6,
+            "abbrev": "Startup",
+            "description": "The onboard computer takes control over the countdown and runs last checks"
           },
           "relative_time": "-PT1M"
         },
@@ -2010,8 +2074,16 @@
         "abbrev": "Go",
         "description": "Current T-0 confirmed by official or reliable sources."
       },
-      "last_updated": "2026-12-16T16:35:21Z",
+      "last_updated": "2026-12-18T01:12:25Z",
       "updates": [
+        {
+          "id": 17090,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Now targeting Dec 20 at 20:45 UTC",
+          "info_url": "https://www.spacex.com/launches/sl-15-21",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-18T01:09:00Z"
+        },
         {
           "id": 16988,
           "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
@@ -2077,15 +2149,15 @@
           "created_on": "2026-10-19T17:19:00Z"
         }
       ],
-      "net": "2026-12-19T16:35:00Z",
+      "net": "2026-12-20T20:45:00Z",
       "net_precision": {
         "id": 1,
         "name": "Minute",
         "abbrev": "MIN",
         "description": "The T-0 is accurate to the minute."
       },
-      "window_end": "2026-12-19T20:35:00Z",
-      "window_start": "2026-12-19T16:35:00Z",
+      "window_end": "2026-12-21T00:45:00Z",
+      "window_start": "2026-12-20T20:45:00Z",
       "probability": null,
       "weather_concerns": null,
       "holdreason": "",
@@ -2309,7 +2381,7 @@
               }
             },
             "previous_flight_date": "2026-11-24T16:08:59Z",
-            "turn_around_time_days": 25,
+            "turn_around_time_days": 26,
             "previous_flight": {
               "id": "460d9db7-eaf6-4cd9-b095-cff433534c09",
               "name": "Falcon 9 Block 5 | USSF-266"
@@ -2447,7 +2519,7 @@
             "name": "English",
             "code": "en"
           },
-          "start_time": "2026-12-19T16:25:00Z",
+          "start_time": "2026-12-20T20:35:00Z",
           "end_time": null
         }
       ],
@@ -2463,17 +2535,17 @@
         },
         {
           "type": {
-            "id": 2,
-            "abbrev": "Prop Load",
-            "description": "Start of propelland loading"
+            "id": 3,
+            "abbrev": "Stage 1 LOX Load",
+            "description": "Start of liquid oxygen loading in the first stage"
           },
           "relative_time": "-PT35M"
         },
         {
           "type": {
-            "id": 3,
-            "abbrev": "Stage 1 LOX Load",
-            "description": "Start of liquid oxygen loading in the first stage"
+            "id": 2,
+            "abbrev": "Prop Load",
+            "description": "Start of propelland loading"
           },
           "relative_time": "-PT35M"
         },
@@ -2495,17 +2567,17 @@
         },
         {
           "type": {
-            "id": 7,
-            "abbrev": "Tank Press",
-            "description": "Fuel tanks are pressurized to flight levels"
+            "id": 6,
+            "abbrev": "Startup",
+            "description": "The onboard computer takes control over the countdown and runs last checks"
           },
           "relative_time": "-PT1M"
         },
         {
           "type": {
-            "id": 6,
-            "abbrev": "Startup",
-            "description": "The onboard computer takes control over the countdown and runs last checks"
+            "id": 7,
+            "abbrev": "Tank Press",
+            "description": "Fuel tanks are pressurized to flight levels"
           },
           "relative_time": "-PT1M"
         },
@@ -2687,7 +2759,7 @@
       "location_launch_attempt_count_year": 82,
       "pad_launch_attempt_count_year": 80,
       "agency_launch_attempt_count_year": 140,
-      "pad_turnaround": "P2DT10H15M44S",
+      "pad_turnaround": "P3DT14H25M44S",
       "mission_patches": [
         {
           "id": 7,
@@ -3775,229 +3847,6 @@
       "type": "detailed"
     },
     {
-      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
-      "slug": "electron-loxsat-1",
-      "flightclub_url": null,
-      "r_spacex_api_id": null,
-      "name": "Electron | LOXSAT 1",
-      "status": {
-        "id": 8,
-        "name": "To Be Confirmed",
-        "abbrev": "TBC",
-        "description": "Awaiting official confirmation - current date is known with some certainty."
-      },
-      "last_updated": "2026-12-16T00:55:49Z",
-      "updates": [
-        {
-          "id": 17061,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "NET December 21, TBC.",
-          "info_url": "https://rocketlabcorp.com/launch/launch-safety/",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-12-16T00:55:00Z"
-        },
-        {
-          "id": 14970,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "NET July 17.",
-          "info_url": "https://www.nasa.gov/directorates/stmd/tech-demo-missions-program/cryogenic-fluid-management-cfm/nasa-industry-prepare-cryogenic-fuel-technology-demo/",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-05-15T13:14:00Z"
-        },
-        {
-          "id": 13967,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "NET June 25.",
-          "info_url": "https://etaspace.com/loxsat",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-02-14T21:37:00Z"
-        },
-        {
-          "id": 12509,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "Added launch.",
-          "info_url": "https://natlawreview.com/press-releases/eta-spaces-loxsat-rolls-out-rocket-lab-launch-integration",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2025-10-08T03:33:00Z"
-        }
-      ],
-      "net": "2026-12-21T01:45:00Z",
-      "net_precision": {
-        "id": 1,
-        "name": "Minute",
-        "abbrev": "MIN",
-        "description": "The T-0 is accurate to the minute."
-      },
-      "window_end": "2026-12-21T01:45:00Z",
-      "window_start": "2026-12-21T01:45:00Z",
-      "probability": null,
-      "weather_concerns": null,
-      "holdreason": "",
-      "failreason": "",
-      "hashtag": null,
-      "launch_service_provider": {
-        "id": 147,
-        "url": "https://ll.thespacedevs.com/2.2.0/agencies/147/",
-        "name": "Rocket Lab",
-        "featured": true,
-        "type": "Commercial",
-        "country_code": "USA",
-        "abbrev": "RL",
-        "description": "Rocket Lab is an American aerospace manufacturer with a wholly owned New Zealand subsidiary. The company develops lightweight, cost-effective commercial rocket launch services. The Electron Program was founded on the premise that small payloads such as CubeSats require dedicated small launch vehicles and flexibility not currently offered by traditional rocket systems. Its rocket, the Electron, is a light-weight rocket and is now operating commercially. The company is also producing a variety of spacecrafts and spacecrafts components.",
-        "administrator": "CEO: Peter Beck",
-        "founding_year": "2006",
-        "launchers": "Electron",
-        "spacecraft": "",
-        "launch_library_url": null,
-        "total_launch_count": 103,
-        "consecutive_successful_launches": 61,
-        "successful_launches": 98,
-        "failed_launches": 4,
-        "pending_launches": 55,
-        "consecutive_successful_landings": 4,
-        "successful_landings": 7,
-        "failed_landings": 2,
-        "attempted_landings": 9,
-        "info_url": "https://rocketlabcorp.com",
-        "wiki_url": "https://en.wikipedia.org/wiki/Rocket_Lab",
-        "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rocket2520lab2520ltd_logo_20220218075411.png",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rocket2520lab2520ltd_image_20190207032456.jpeg",
-        "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rocket2520lab2520ltd_nation_20230531050352.jpg"
-      },
-      "rocket": {
-        "id": 8764,
-        "configuration": {
-          "id": 26,
-          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/26/",
-          "name": "Electron",
-          "active": true,
-          "reusable": false,
-          "description": "Electron is a two-stage orbital expendable launch vehicle (with an optional third stage) developed by the American aerospace company Rocket Lab. Electron is a small-lift launch vehicle designed to launch small satellites and cubesats to sun-synchronous orbit and low earth orbit. The Electron is the first orbital class rocket to use electric-pump-fed engines, powered by the 9 Rutherford engines on the first stage. It is also used as a suborbital testbed (called HASTE) for hypersonics research.",
-          "family": "",
-          "full_name": "Electron",
-          "manufacturer": {
-            "id": 147,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/147/",
-            "name": "Rocket Lab",
-            "featured": true,
-            "type": "Commercial",
-            "country_code": "USA",
-            "abbrev": "RL",
-            "description": "Rocket Lab is an American aerospace manufacturer with a wholly owned New Zealand subsidiary. The company develops lightweight, cost-effective commercial rocket launch services. The Electron Program was founded on the premise that small payloads such as CubeSats require dedicated small launch vehicles and flexibility not currently offered by traditional rocket systems. Its rocket, the Electron, is a light-weight rocket and is now operating commercially. The company is also producing a variety of spacecrafts and spacecrafts components.",
-            "administrator": "CEO: Peter Beck",
-            "founding_year": "2006",
-            "launchers": "Electron",
-            "spacecraft": "",
-            "launch_library_url": null,
-            "total_launch_count": 103,
-            "consecutive_successful_launches": 61,
-            "successful_launches": 98,
-            "failed_launches": 4,
-            "pending_launches": 55,
-            "consecutive_successful_landings": 4,
-            "successful_landings": 7,
-            "failed_landings": 2,
-            "attempted_landings": 9,
-            "info_url": "https://rocketlabcorp.com",
-            "wiki_url": "https://en.wikipedia.org/wiki/Rocket_Lab",
-            "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rocket2520lab2520ltd_logo_20220218075411.png",
-            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rocket2520lab2520ltd_image_20190207032456.jpeg",
-            "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rocket2520lab2520ltd_nation_20230531050352.jpg"
-          },
-          "program": [],
-          "variant": "",
-          "alias": "",
-          "min_stage": 2,
-          "max_stage": 3,
-          "length": 18,
-          "diameter": 1.2,
-          "maiden_flight": "2017-05-25",
-          "launch_cost": "6000000",
-          "launch_mass": 13,
-          "leo_capacity": 300,
-          "gto_capacity": null,
-          "to_thrust": 162,
-          "apogee": null,
-          "vehicle_range": null,
-          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-          "info_url": "https://www.rocketlabusa.com/electron/",
-          "wiki_url": "https://en.wikipedia.org/wiki/Rocket_Lab_Electron",
-          "total_launch_count": 103,
-          "consecutive_successful_launches": 61,
-          "successful_launches": 98,
-          "failed_launches": 4,
-          "pending_launches": 52,
-          "attempted_landings": 9,
-          "successful_landings": 7,
-          "failed_landings": 2,
-          "consecutive_successful_landings": 4
-        },
-        "launcher_stage": [],
-        "spacecraft_stage": null
-      },
-      "mission": {
-        "id": 7355,
-        "name": "LOXSAT 1",
-        "description": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Space plans to use technology developed for this mission to develop a truly commercial depot intended to serve multiple customers in the future.",
-        "launch_designator": null,
-        "type": "Technology",
-        "orbit": {
-          "id": 8,
-          "name": "Low Earth Orbit",
-          "abbrev": "LEO"
-        },
-        "agencies": [],
-        "info_urls": [],
-        "vid_urls": []
-      },
-      "pad": {
-        "id": 210,
-        "url": "https://ll.thespacedevs.com/2.2.0/pad/210/",
-        "agency_id": null,
-        "name": "Unknown Pad",
-        "description": null,
-        "info_url": null,
-        "wiki_url": null,
-        "map_url": null,
-        "latitude": "-39.260881",
-        "longitude": "177.865826",
-        "location": {
-          "id": 10,
-          "url": "https://ll.thespacedevs.com/2.2.0/location/10/",
-          "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-          "country_code": "NZL",
-          "description": "Rocket Lab Launch Complex 1 is a commercial spaceport located close to Ahuriri Point at the southern tip of Māhia Peninsula, on the east coast of New Zealand's North Island. It is owned and operated by private spaceflight company Rocket Lab and supports launches of the company's Electron rocket for small satellites. With the launch of Electron on 25 May 2017, it became the first private spaceport to host an orbital launch attempt, and the first site in New Zealand to host an orbital launch attempt. With the Electron launch of 21 January 2018, it became the first private spaceport to host a successful orbital launch.",
-          "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_10_20200803142509.jpg",
-          "timezone_name": "Pacific/Auckland",
-          "total_launch_count": 89,
-          "total_landing_count": 17
-        },
-        "country_code": "NZL",
-        "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_210_20230819165718.jpg",
-        "total_launch_count": 0,
-        "orbital_launch_attempt_count": 0
-      },
-      "infoURLs": [],
-      "vidURLs": [],
-      "webcast_live": false,
-      "timeline": [],
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-      "infographic": null,
-      "program": [],
-      "orbital_launch_attempt_count": 7476,
-      "location_launch_attempt_count": 90,
-      "pad_launch_attempt_count": 1,
-      "agency_launch_attempt_count": 104,
-      "orbital_launch_attempt_count_year": 303,
-      "location_launch_attempt_count_year": 21,
-      "pad_launch_attempt_count_year": 1,
-      "agency_launch_attempt_count_year": 25,
-      "pad_turnaround": "P0D",
-      "mission_patches": [],
-      "type": "detailed"
-    },
-    {
       "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
       "url": "https://ll.thespacedevs.com/2.2.0/launch/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/",
       "slug": "kuaizhou-11-unknown-payload",
@@ -4193,6 +4042,245 @@
       "pad_launch_attempt_count_year": 7,
       "agency_launch_attempt_count_year": 5,
       "pad_turnaround": "P19DT6H39M",
+      "mission_patches": [],
+      "type": "detailed"
+    },
+    {
+      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
+      "slug": "electron-loxsat-1",
+      "flightclub_url": null,
+      "r_spacex_api_id": null,
+      "name": "Electron | LOXSAT 1",
+      "status": {
+        "id": 1,
+        "name": "Go for Launch",
+        "abbrev": "Go",
+        "description": "Current T-0 confirmed by official or reliable sources."
+      },
+      "last_updated": "2026-12-18T01:51:21Z",
+      "updates": [
+        {
+          "id": 17091,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Delayed to NET December 22.",
+          "info_url": "https://rocketlabcorp.com/launch/launch-safety/",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-18T01:51:00Z"
+        },
+        {
+          "id": 17089,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "GO for launch.",
+          "info_url": "https://x.com/eta_space/status/2133702931283366258",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-18T00:51:00Z"
+        },
+        {
+          "id": 17061,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "NET December 21, TBC.",
+          "info_url": "https://rocketlabcorp.com/launch/launch-safety/",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-16T00:55:00Z"
+        },
+        {
+          "id": 14970,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "NET July 17.",
+          "info_url": "https://www.nasa.gov/directorates/stmd/tech-demo-missions-program/cryogenic-fluid-management-cfm/nasa-industry-prepare-cryogenic-fuel-technology-demo/",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-05-15T13:14:00Z"
+        },
+        {
+          "id": 13967,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "NET June 25.",
+          "info_url": "https://etaspace.com/loxsat",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-02-14T21:37:00Z"
+        },
+        {
+          "id": 12509,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Added launch.",
+          "info_url": "https://natlawreview.com/press-releases/eta-spaces-loxsat-rolls-out-rocket-lab-launch-integration",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2025-10-08T03:33:00Z"
+        }
+      ],
+      "net": "2026-12-22T01:45:00Z",
+      "net_precision": {
+        "id": 1,
+        "name": "Minute",
+        "abbrev": "MIN",
+        "description": "The T-0 is accurate to the minute."
+      },
+      "window_end": "2026-12-22T01:45:00Z",
+      "window_start": "2026-12-22T01:45:00Z",
+      "probability": null,
+      "weather_concerns": null,
+      "holdreason": "",
+      "failreason": "",
+      "hashtag": null,
+      "launch_service_provider": {
+        "id": 147,
+        "url": "https://ll.thespacedevs.com/2.2.0/agencies/147/",
+        "name": "Rocket Lab",
+        "featured": true,
+        "type": "Commercial",
+        "country_code": "USA",
+        "abbrev": "RL",
+        "description": "Rocket Lab is an American aerospace manufacturer with a wholly owned New Zealand subsidiary. The company develops lightweight, cost-effective commercial rocket launch services. The Electron Program was founded on the premise that small payloads such as CubeSats require dedicated small launch vehicles and flexibility not currently offered by traditional rocket systems. Its rocket, the Electron, is a light-weight rocket and is now operating commercially. The company is also producing a variety of spacecrafts and spacecrafts components.",
+        "administrator": "CEO: Peter Beck",
+        "founding_year": "2006",
+        "launchers": "Electron",
+        "spacecraft": "",
+        "launch_library_url": null,
+        "total_launch_count": 103,
+        "consecutive_successful_launches": 61,
+        "successful_launches": 98,
+        "failed_launches": 4,
+        "pending_launches": 56,
+        "consecutive_successful_landings": 4,
+        "successful_landings": 7,
+        "failed_landings": 2,
+        "attempted_landings": 9,
+        "info_url": "https://rocketlabcorp.com",
+        "wiki_url": "https://en.wikipedia.org/wiki/Rocket_Lab",
+        "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rocket2520lab2520ltd_logo_20220218075411.png",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rocket2520lab2520ltd_image_20190207032456.jpeg",
+        "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rocket2520lab2520ltd_nation_20230531050352.jpg"
+      },
+      "rocket": {
+        "id": 8764,
+        "configuration": {
+          "id": 26,
+          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/26/",
+          "name": "Electron",
+          "active": true,
+          "reusable": false,
+          "description": "Electron is a two-stage orbital expendable launch vehicle (with an optional third stage) developed by the American aerospace company Rocket Lab. Electron is a small-lift launch vehicle designed to launch small satellites and cubesats to sun-synchronous orbit and low earth orbit. The Electron is the first orbital class rocket to use electric-pump-fed engines, powered by the 9 Rutherford engines on the first stage. It is also used as a suborbital testbed (called HASTE) for hypersonics research.",
+          "family": "",
+          "full_name": "Electron",
+          "manufacturer": {
+            "id": 147,
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/147/",
+            "name": "Rocket Lab",
+            "featured": true,
+            "type": "Commercial",
+            "country_code": "USA",
+            "abbrev": "RL",
+            "description": "Rocket Lab is an American aerospace manufacturer with a wholly owned New Zealand subsidiary. The company develops lightweight, cost-effective commercial rocket launch services. The Electron Program was founded on the premise that small payloads such as CubeSats require dedicated small launch vehicles and flexibility not currently offered by traditional rocket systems. Its rocket, the Electron, is a light-weight rocket and is now operating commercially. The company is also producing a variety of spacecrafts and spacecrafts components.",
+            "administrator": "CEO: Peter Beck",
+            "founding_year": "2006",
+            "launchers": "Electron",
+            "spacecraft": "",
+            "launch_library_url": null,
+            "total_launch_count": 103,
+            "consecutive_successful_launches": 61,
+            "successful_launches": 98,
+            "failed_launches": 4,
+            "pending_launches": 56,
+            "consecutive_successful_landings": 4,
+            "successful_landings": 7,
+            "failed_landings": 2,
+            "attempted_landings": 9,
+            "info_url": "https://rocketlabcorp.com",
+            "wiki_url": "https://en.wikipedia.org/wiki/Rocket_Lab",
+            "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rocket2520lab2520ltd_logo_20220218075411.png",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rocket2520lab2520ltd_image_20190207032456.jpeg",
+            "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rocket2520lab2520ltd_nation_20230531050352.jpg"
+          },
+          "program": [],
+          "variant": "",
+          "alias": "",
+          "min_stage": 2,
+          "max_stage": 3,
+          "length": 18,
+          "diameter": 1.2,
+          "maiden_flight": "2017-05-25",
+          "launch_cost": "6000000",
+          "launch_mass": 13,
+          "leo_capacity": 300,
+          "gto_capacity": null,
+          "to_thrust": 162,
+          "apogee": null,
+          "vehicle_range": null,
+          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
+          "info_url": "https://www.rocketlabusa.com/electron/",
+          "wiki_url": "https://en.wikipedia.org/wiki/Rocket_Lab_Electron",
+          "total_launch_count": 103,
+          "consecutive_successful_launches": 61,
+          "successful_launches": 98,
+          "failed_launches": 4,
+          "pending_launches": 53,
+          "attempted_landings": 9,
+          "successful_landings": 7,
+          "failed_landings": 2,
+          "consecutive_successful_landings": 4
+        },
+        "launcher_stage": [],
+        "spacecraft_stage": null
+      },
+      "mission": {
+        "id": 7355,
+        "name": "LOXSAT 1",
+        "description": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Space plans to use technology developed for this mission to develop a truly commercial depot intended to serve multiple customers in the future.",
+        "launch_designator": null,
+        "type": "Technology",
+        "orbit": {
+          "id": 8,
+          "name": "Low Earth Orbit",
+          "abbrev": "LEO"
+        },
+        "agencies": [],
+        "info_urls": [],
+        "vid_urls": []
+      },
+      "pad": {
+        "id": 210,
+        "url": "https://ll.thespacedevs.com/2.2.0/pad/210/",
+        "agency_id": null,
+        "name": "Unknown Pad",
+        "description": null,
+        "info_url": null,
+        "wiki_url": null,
+        "map_url": null,
+        "latitude": "-39.260881",
+        "longitude": "177.865826",
+        "location": {
+          "id": 10,
+          "url": "https://ll.thespacedevs.com/2.2.0/location/10/",
+          "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+          "country_code": "NZL",
+          "description": "Rocket Lab Launch Complex 1 is a commercial spaceport located close to Ahuriri Point at the southern tip of Māhia Peninsula, on the east coast of New Zealand's North Island. It is owned and operated by private spaceflight company Rocket Lab and supports launches of the company's Electron rocket for small satellites. With the launch of Electron on 25 May 2017, it became the first private spaceport to host an orbital launch attempt, and the first site in New Zealand to host an orbital launch attempt. With the Electron launch of 21 January 2018, it became the first private spaceport to host a successful orbital launch.",
+          "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_10_20200803142509.jpg",
+          "timezone_name": "Pacific/Auckland",
+          "total_launch_count": 89,
+          "total_landing_count": 17
+        },
+        "country_code": "NZL",
+        "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_210_20230819165718.jpg",
+        "total_launch_count": 0,
+        "orbital_launch_attempt_count": 0
+      },
+      "infoURLs": [],
+      "vidURLs": [],
+      "webcast_live": false,
+      "timeline": [],
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
+      "infographic": null,
+      "program": [],
+      "orbital_launch_attempt_count": 7477,
+      "location_launch_attempt_count": 90,
+      "pad_launch_attempt_count": 1,
+      "agency_launch_attempt_count": 104,
+      "orbital_launch_attempt_count_year": 304,
+      "location_launch_attempt_count_year": 21,
+      "pad_launch_attempt_count_year": 1,
+      "agency_launch_attempt_count_year": 25,
+      "pad_turnaround": "P0D",
       "mission_patches": [],
       "type": "detailed"
     },
@@ -4654,17 +4742,17 @@
         },
         {
           "type": {
-            "id": 6,
-            "abbrev": "Startup",
-            "description": "The onboard computer takes control over the countdown and runs last checks"
+            "id": 7,
+            "abbrev": "Tank Press",
+            "description": "Fuel tanks are pressurized to flight levels"
           },
           "relative_time": "-PT1M"
         },
         {
           "type": {
-            "id": 7,
-            "abbrev": "Tank Press",
-            "description": "Fuel tanks are pressurized to flight levels"
+            "id": 6,
+            "abbrev": "Startup",
+            "description": "The onboard computer takes control over the countdown and runs last checks"
           },
           "relative_time": "-PT1M"
         },
@@ -6191,7 +6279,7 @@
         "consecutive_successful_launches": 61,
         "successful_launches": 98,
         "failed_launches": 4,
-        "pending_launches": 55,
+        "pending_launches": 56,
         "consecutive_successful_landings": 4,
         "successful_landings": 7,
         "failed_landings": 2,
@@ -6231,7 +6319,7 @@
             "consecutive_successful_launches": 61,
             "successful_launches": 98,
             "failed_launches": 4,
-            "pending_launches": 55,
+            "pending_launches": 56,
             "consecutive_successful_landings": 4,
             "successful_landings": 7,
             "failed_landings": 2,
@@ -6264,7 +6352,7 @@
           "consecutive_successful_launches": 61,
           "successful_launches": 98,
           "failed_launches": 4,
-          "pending_launches": 52,
+          "pending_launches": 53,
           "attempted_landings": 9,
           "successful_landings": 7,
           "failed_landings": 2,
@@ -8270,7 +8358,7 @@
         "consecutive_successful_launches": 61,
         "successful_launches": 98,
         "failed_launches": 4,
-        "pending_launches": 55,
+        "pending_launches": 56,
         "consecutive_successful_landings": 4,
         "successful_landings": 7,
         "failed_landings": 2,
@@ -8310,7 +8398,7 @@
             "consecutive_successful_launches": 61,
             "successful_launches": 98,
             "failed_launches": 4,
-            "pending_launches": 55,
+            "pending_launches": 56,
             "consecutive_successful_landings": 4,
             "successful_landings": 7,
             "failed_landings": 2,
@@ -8343,7 +8431,7 @@
           "consecutive_successful_launches": 61,
           "successful_launches": 98,
           "failed_launches": 4,
-          "pending_launches": 52,
+          "pending_launches": 53,
           "attempted_landings": 9,
           "successful_landings": 7,
           "failed_landings": 2,
@@ -8473,7 +8561,7 @@
         "consecutive_successful_launches": 61,
         "successful_launches": 98,
         "failed_launches": 4,
-        "pending_launches": 55,
+        "pending_launches": 56,
         "consecutive_successful_landings": 4,
         "successful_landings": 7,
         "failed_landings": 2,
@@ -8513,7 +8601,7 @@
             "consecutive_successful_launches": 61,
             "successful_launches": 98,
             "failed_launches": 4,
-            "pending_launches": 55,
+            "pending_launches": 56,
             "consecutive_successful_landings": 4,
             "successful_landings": 7,
             "failed_landings": 2,
@@ -8546,7 +8634,7 @@
           "consecutive_successful_launches": 61,
           "successful_launches": 98,
           "failed_launches": 4,
-          "pending_launches": 52,
+          "pending_launches": 53,
           "attempted_landings": 9,
           "successful_landings": 7,
           "failed_landings": 2,
@@ -10386,7 +10474,7 @@
         "consecutive_successful_launches": 61,
         "successful_launches": 98,
         "failed_launches": 4,
-        "pending_launches": 55,
+        "pending_launches": 56,
         "consecutive_successful_landings": 4,
         "successful_landings": 7,
         "failed_landings": 2,
@@ -10426,7 +10514,7 @@
             "consecutive_successful_launches": 61,
             "successful_launches": 98,
             "failed_launches": 4,
-            "pending_launches": 55,
+            "pending_launches": 56,
             "consecutive_successful_landings": 4,
             "successful_landings": 7,
             "failed_landings": 2,
@@ -10459,7 +10547,7 @@
           "consecutive_successful_launches": 61,
           "successful_launches": 98,
           "failed_launches": 4,
-          "pending_launches": 52,
+          "pending_launches": 53,
           "attempted_landings": 9,
           "successful_landings": 7,
           "failed_landings": 2,
@@ -13875,7 +13963,7 @@
         "consecutive_successful_launches": 17,
         "successful_launches": 314,
         "failed_launches": 15,
-        "pending_launches": 50,
+        "pending_launches": 49,
         "consecutive_successful_landings": 0,
         "successful_landings": 0,
         "failed_landings": 0,
@@ -13948,7 +14036,7 @@
           "consecutive_successful_launches": 6,
           "successful_launches": 6,
           "failed_launches": 0,
-          "pending_launches": 8,
+          "pending_launches": 7,
           "attempted_landings": 0,
           "successful_landings": 0,
           "failed_landings": 0,
@@ -15388,7 +15476,7 @@
         "consecutive_successful_launches": 17,
         "successful_launches": 314,
         "failed_launches": 15,
-        "pending_launches": 50,
+        "pending_launches": 49,
         "consecutive_successful_landings": 0,
         "successful_landings": 0,
         "failed_landings": 0,
@@ -17523,7 +17611,7 @@
         "consecutive_successful_launches": 17,
         "successful_launches": 314,
         "failed_launches": 15,
-        "pending_launches": 50,
+        "pending_launches": 49,
         "consecutive_successful_landings": 0,
         "successful_landings": 0,
         "failed_landings": 0,
@@ -17596,7 +17684,7 @@
           "consecutive_successful_launches": 6,
           "successful_launches": 6,
           "failed_launches": 0,
-          "pending_launches": 8,
+          "pending_launches": 7,
           "attempted_landings": 0,
           "successful_landings": 0,
           "failed_landings": 0,
@@ -17809,7 +17897,7 @@
         "consecutive_successful_launches": 61,
         "successful_launches": 98,
         "failed_launches": 4,
-        "pending_launches": 55,
+        "pending_launches": 56,
         "consecutive_successful_landings": 4,
         "successful_landings": 7,
         "failed_landings": 2,
@@ -17849,7 +17937,7 @@
             "consecutive_successful_launches": 61,
             "successful_launches": 98,
             "failed_launches": 4,
-            "pending_launches": 55,
+            "pending_launches": 56,
             "consecutive_successful_landings": 4,
             "successful_landings": 7,
             "failed_landings": 2,
@@ -17882,7 +17970,7 @@
           "consecutive_successful_launches": 61,
           "successful_launches": 98,
           "failed_launches": 4,
-          "pending_launches": 52,
+          "pending_launches": 53,
           "attempted_landings": 9,
           "successful_landings": 7,
           "failed_landings": 2,
@@ -23439,7 +23527,7 @@
         "consecutive_successful_launches": 61,
         "successful_launches": 98,
         "failed_launches": 4,
-        "pending_launches": 55,
+        "pending_launches": 56,
         "consecutive_successful_landings": 4,
         "successful_landings": 7,
         "failed_landings": 2,
@@ -23479,7 +23567,7 @@
             "consecutive_successful_launches": 61,
             "successful_launches": 98,
             "failed_launches": 4,
-            "pending_launches": 55,
+            "pending_launches": 56,
             "consecutive_successful_landings": 4,
             "successful_landings": 7,
             "failed_landings": 2,
@@ -23512,7 +23600,7 @@
           "consecutive_successful_launches": 61,
           "successful_launches": 98,
           "failed_launches": 4,
-          "pending_launches": 52,
+          "pending_launches": 53,
           "attempted_landings": 9,
           "successful_landings": 7,
           "failed_landings": 2,
@@ -23638,7 +23726,7 @@
         "consecutive_successful_launches": 61,
         "successful_launches": 98,
         "failed_launches": 4,
-        "pending_launches": 55,
+        "pending_launches": 56,
         "consecutive_successful_landings": 4,
         "successful_landings": 7,
         "failed_landings": 2,
@@ -23678,7 +23766,7 @@
             "consecutive_successful_launches": 61,
             "successful_launches": 98,
             "failed_launches": 4,
-            "pending_launches": 55,
+            "pending_launches": 56,
             "consecutive_successful_landings": 4,
             "successful_landings": 7,
             "failed_landings": 2,
@@ -23711,7 +23799,7 @@
           "consecutive_successful_launches": 61,
           "successful_launches": 98,
           "failed_launches": 4,
-          "pending_launches": 52,
+          "pending_launches": 53,
           "attempted_landings": 9,
           "successful_landings": 7,
           "failed_landings": 2,
