@@ -7,7 +7,7 @@
     "missionType": "Interstellar Probe",
     "ra": 259.02649999999994,
     "dec": 12.035805555555555,
-    "date": "2026-12-20T12:43:50.494Z",
+    "date": "2026-12-20T21:50:05.009Z",
     "status": "AWAITING SIGNAL"
   },
   {
@@ -18,17 +18,8 @@
     "missionType": "Interstellar Probe",
     "ra": 302.78633333333335,
     "dec": -59.449888888888886,
-    "date": "2026-12-20T12:43:51.086Z",
-    "dsnSignal": {
-      "id": "-32",
-      "name": "VGR2",
-      "upSignal": false,
-      "downSignal": true,
-      "dataRate": 160,
-      "power": -160,
-      "frequency": 0
-    },
-    "status": "DOWNLINK ACTIVE"
+    "date": "2026-12-20T21:50:05.649Z",
+    "status": "AWAITING SIGNAL"
   },
   {
     "name": "New Horizons",
@@ -38,17 +29,8 @@
     "missionType": "Pluto/Kuiper Belt",
     "ra": 289.48895833333336,
     "dec": -20.241833333333336,
-    "date": "2026-12-20T12:43:51.691Z",
-    "dsnSignal": {
-      "id": "-98",
-      "name": "NHPC",
-      "upSignal": false,
-      "downSignal": true,
-      "dataRate": 631.3,
-      "power": -150,
-      "frequency": 0
-    },
-    "status": "DOWNLINK ACTIVE"
+    "date": "2026-12-20T21:50:06.298Z",
+    "status": "AWAITING SIGNAL"
   },
   {
     "name": "James Webb",
@@ -58,8 +40,17 @@
     "missionType": "Space Telescope",
     "ra": 81.4235,
     "dec": 11.306222222222223,
-    "date": "2026-12-20T12:43:52.312Z",
-    "status": "AWAITING SIGNAL"
+    "date": "2026-12-20T21:50:06.964Z",
+    "dsnSignal": {
+      "id": "-170",
+      "name": "JWST",
+      "upSignal": false,
+      "downSignal": true,
+      "dataRate": 40000,
+      "power": -120,
+      "frequency": 0
+    },
+    "status": "DOWNLINK ACTIVE"
   },
   {
     "name": "Parker Solar Probe",
@@ -69,7 +60,7 @@
     "missionType": "Heliophysics",
     "ra": 282.99875000000003,
     "dec": -23.907916666666665,
-    "date": "2026-12-20T12:43:52.905Z",
+    "date": "2026-12-20T21:50:07.687Z",
     "status": "AWAITING SIGNAL"
   }
 ]
