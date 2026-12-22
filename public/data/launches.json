@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T09:50:56.406Z",
+  "updatedAt": "2026-12-22T17:23:37.740Z",
   "launches": [
     {
       "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
@@ -221,7 +221,7 @@
         "abbrev": "In Flight",
         "description": "Launch in Flight"
       },
-      "last_updated": "2026-12-22T09:14:17Z",
+      "last_updated": "2026-12-22T14:46:48Z",
       "updates": [
         {
           "id": 17144,
@@ -538,7 +538,7 @@
                   "total_launch_count": 25,
                   "total_landing_count": 15
                 },
-                "successful_landings": 1
+                "successful_landings": 2
               },
               "type": {
                 "id": 2,
@@ -566,10 +566,10 @@
             "name": "Ship 43",
             "serial_number": "S43",
             "is_placeholder": false,
-            "in_space": false,
-            "time_in_space": "P0D",
+            "in_space": true,
+            "time_in_space": "PT17H30M38S",
             "time_docked": "P0D",
-            "flights_count": 0,
+            "flights_count": 1,
             "mission_ends_count": 0,
             "status": {
               "id": 1,
@@ -641,7 +641,7 @@
                 "total_launch_count": 25,
                 "total_landing_count": 15
               },
-              "successful_landings": 1
+              "successful_landings": 2
             },
             "type": {
               "id": 2,
@@ -1244,263 +1244,135 @@
       "type": "detailed"
     },
     {
-      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/22e117bf-041c-49d5-9d09-7b180036e143/",
-      "slug": "ariane-62-metop-sg-b1",
+      "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/82949491-5117-4e7c-8d48-10304d2868ca/",
+      "slug": "soyuz-21bfregat-kosmos-eks-7tundra-7",
       "flightclub_url": null,
       "r_spacex_api_id": null,
-      "name": "Ariane 62 | Metop-SG B1",
+      "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
       "status": {
         "id": 1,
         "name": "Go for Launch",
         "abbrev": "Go",
         "description": "Current T-0 confirmed by official or reliable sources."
       },
-      "last_updated": "2026-12-21T20:36:24Z",
+      "last_updated": "2026-12-22T16:20:59Z",
       "updates": [
         {
-          "id": 17136,
+          "id": 17153,
           "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "Delayed to December 23 UTC due to high-altitude winds.",
-          "info_url": "https://x.com/Arianespace/status/2135099577959350644",
+          "comment": "Added launch per NOTAMs; Payload identity highly uncertain and is based on launch drop zone locations, TBC.",
+          "info_url": "https://forum.nasaspaceflight.com/index.php?topic=66795.msg2850905#msg2850905",
           "created_by": "Cosmic_Penguin",
-          "created_on": "2026-12-21T19:45:00Z"
-        },
-        {
-          "id": 17114,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "Delayed to December 22 UTC due to high-altitude winds.",
-          "info_url": "https://x.com/Arianespace/status/2134421856664862855",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-12-19T23:08:00Z"
-        },
-        {
-          "id": 17102,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "Rescheduled for December 19 LT.",
-          "info_url": "https://x.com/arianespace/status/2134055549931000027",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-12-18T22:40:00Z"
-        },
-        {
-          "id": 17095,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "Reverted to NET December TBD.",
-          "info_url": "https://x.com/Arianespace/status/2133726706191990814",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-12-18T14:25:00Z"
-        },
-        {
-          "id": 17088,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "Scrub for the day.",
-          "info_url": "https://www.youtube.com/watch?v=hVEwA7QldlU",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-12-18T00:40:00Z"
-        },
-        {
-          "id": 17087,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "Hold at T-00:58.",
-          "info_url": "https://www.youtube.com/watch?v=hVEwA7QldlU",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-12-18T00:37:00Z"
-        },
-        {
-          "id": 17086,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "Updated T-0.",
-          "info_url": "https://www.youtube.com/watch?v=hVEwA7QldlU",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-12-18T00:16:00Z"
-        },
-        {
-          "id": 17085,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/ll2_profile_20230311134739.png",
-          "comment": "Official Webcast by Arianespace has started",
-          "info_url": "https://www.youtube.com/watch?v=hVEwA7QldlU",
-          "created_by": "LL2",
-          "created_on": "2026-12-18T00:08:00Z"
-        },
-        {
-          "id": 16877,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/arnaud2520muller_profile_20230607144351.jpg",
-          "comment": "Adding launch time and setting GO",
-          "info_url": "https://newsroom.arianespace.com/arianespace-to-launch-europes-metop-sgb1-weather-satellite-aboard-ariane-6-on-17-december-2026/",
-          "created_by": "Nosu",
-          "created_on": "2026-11-25T09:07:00Z"
-        },
-        {
-          "id": 16799,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "NET December 17.",
-          "info_url": "https://www.latribune.fr/article/defense-aerospatiale/spatial/55054710692498/ariane-6-arianespace-prevoit-de-lancer-six-fois-en-2026",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-11-19T11:44:00Z"
-        },
-        {
-          "id": 15992,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/arnaud2520muller_profile_20230607144351.jpg",
-          "comment": "NET November",
-          "info_url": "https://database.eohandbook.com/database/missionsummary.aspx?missionID=702",
-          "created_by": "Nosu",
-          "created_on": "2026-08-31T09:22:00Z"
-        },
-        {
-          "id": 14490,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "NET October 6.",
-          "info_url": "https://user.eumetsat.int/data/satellites/metop-sg",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-03-29T21:47:00Z"
-        },
-        {
-          "id": 14057,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "NET Q4 2026.",
-          "info_url": "https://www.ohb-italia.it/the-microwave-imager-developed-by-ohb-italia-s-p-a-cleared-for-flight/",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-02-21T16:47:00Z"
-        },
-        {
-          "id": 13599,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "NET Q3.",
-          "info_url": "https://esamultimedia.esa.int/docs/corporate/DGAnnualPressBriefing2026_slides.pdf",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-01-11T21:30:00Z"
-        },
-        {
-          "id": 8811,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "NET June 2026.",
-          "info_url": "https://www.eumetsat.int/planned-launches",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2024-10-10T10:59:00Z"
-        },
-        {
-          "id": 5985,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "NET Q1 2026.",
-          "info_url": "https://www.eumetsat.int/planned-launches",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2023-12-15T02:05:35Z"
-        },
-        {
-          "id": 2863,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/arnaud2520muller_profile_20230607144351.jpg",
-          "comment": "NET Q4 2025",
-          "info_url": "https://www.eumetsat.int/our-satellites/metop-series",
-          "created_by": "Nosu",
-          "created_on": "2022-11-21T20:01:42Z"
+          "created_on": "2026-12-22T16:20:00Z"
         }
       ],
-      "net": "2026-12-23T00:36:00Z",
+      "net": "2026-12-22T21:00:00Z",
       "net_precision": {
-        "id": 1,
-        "name": "Minute",
-        "abbrev": "MIN",
-        "description": "The T-0 is accurate to the minute."
+        "id": 5,
+        "name": "Day",
+        "abbrev": "DAY",
+        "description": "The T-0 is expected on the given day."
       },
-      "window_end": "2026-12-23T00:36:00Z",
-      "window_start": "2026-12-23T00:36:00Z",
+      "window_end": "2026-12-23T09:00:00Z",
+      "window_start": "2026-12-22T21:00:00Z",
       "probability": null,
       "weather_concerns": null,
       "holdreason": "",
       "failreason": "",
-      "hashtag": "VA272",
+      "hashtag": null,
       "launch_service_provider": {
-        "id": 115,
-        "url": "https://ll.thespacedevs.com/2.2.0/agencies/115/",
-        "name": "Arianespace",
-        "featured": true,
-        "type": "Commercial",
-        "country_code": "FRA",
-        "abbrev": "ASA",
-        "description": "Arianespace SA is a multinational company founded in 1980 as the world's first commercial launch service provider. It undertakes the production, operation, and marketing of the Ariane programme. Their vehicles launch exclusively from French Guiana in South America.",
-        "administrator": "Interim CEO: Caroline Arnoux",
-        "founding_year": "1980",
-        "launchers": "Ariane | Vega",
+        "id": 193,
+        "url": "https://ll.thespacedevs.com/2.2.0/agencies/193/",
+        "name": "Russian Space Forces",
+        "featured": false,
+        "type": "Government",
+        "country_code": "RUS",
+        "abbrev": "VKS",
+        "description": "The Russian Space Forces are a branch of the Russian Aerospace Forces, that provides aerospace warning, air sovereignty, and protection for Russia. Having been reestablished following August 1, 2015 merger between the Russian Air Force and the Russian Aerospace Defence Forces after a 2011 dissolving of the branch. The Russian Space Forces were originally formed on August 10, 1992 and the creation of the Russian Armed Forces.",
+        "administrator": "Commander: Aleksandr Golovko",
+        "founding_year": "1992",
+        "launchers": "",
         "spacecraft": "",
         "launch_library_url": null,
-        "total_launch_count": 329,
-        "consecutive_successful_launches": 17,
-        "successful_launches": 314,
-        "failed_launches": 15,
-        "pending_launches": 50,
+        "total_launch_count": 160,
+        "consecutive_successful_launches": 72,
+        "successful_launches": 152,
+        "failed_launches": 8,
+        "pending_launches": 1,
         "consecutive_successful_landings": 0,
         "successful_landings": 0,
         "failed_landings": 0,
         "attempted_landings": 0,
-        "info_url": "https://www.arianespace.com",
-        "wiki_url": "https://en.wikipedia.org/wiki/Arianespace",
-        "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/arianespace_logo_20210603173752.png",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_64_lifto_image_20260213070745.jpg",
-        "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/arianespace_nation_20230530190314.jpg"
+        "info_url": null,
+        "wiki_url": "https://en.wikipedia.org/wiki/Russian_Aerospace_Forces",
+        "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/russian2520space2520forces_logo_20200805185824.png",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/russian2520space2520forces_image_20191210085547.png",
+        "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/russian2520space2520forces_nation_20230805154528.png"
       },
       "rocket": {
-        "id": 170,
+        "id": 9334,
         "configuration": {
-          "id": 121,
-          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/121/",
-          "name": "Ariane 62",
+          "id": 42,
+          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/42/",
+          "name": "Soyuz 2.1b/Fregat",
           "active": true,
           "reusable": false,
-          "description": "The Ariane 6 family is currently under development by the European Space Agency, with two variations including the Ariane 62 with two solid boosters intended for government and scientific missions.",
-          "family": "Ariane",
-          "full_name": "Ariane 62",
+          "description": "Soyuz-2, GRAU index 14A14, is the collective designation for the 21st-century version of the Russian Soyuz rocket. In its basic form, it is a three-stage carrier rocket for placing payloads into low Earth orbit. The first-stage boosters and two core stages feature uprated engines with improved injection systems, compared to the previous versions of the Soyuz. Digital flight control and telemetry systems allow the rocket to be launched from a fixed launch platform, whereas the launch platforms for earlier Soyuz rockets had to be rotated as the rocket could not perform a roll to change its heading in flight.\r\n\r\nThe Soyuz 2.1b represents the latest development stage of the proven rocket.\r\n\r\nIt uses the new RD-0124 engines in the first three stages, coupled with an improved injection system that significantly boosts the performance of the Soyuz.\r\nFurthermore, she wears a new, digital startup control system.\r\nThis will allow the Soyuz 2.1b to carry around 1.2 tonnes more payload into low earth orbit compared to its predecessor.",
+          "family": "Soyuz",
+          "full_name": "Soyuz 2.1b Fregat",
           "manufacturer": {
-            "id": 1044,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/1044/",
-            "name": "ArianeGroup",
+            "id": 111,
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/111/",
+            "name": "Progress Rocket Space Center",
             "featured": false,
             "type": "Commercial",
-            "country_code": "FRA",
-            "abbrev": "AG",
-            "description": "ArianeGroup (formerly Airbus Safran Launchers) is an aerospace company based in France. A joint venture between Airbus and Safran, the company was founded in 2015 and is headquartered in Issy-les-Moulineaux. It consists of three core arms: aerospace, defence and security.",
-            "administrator": "CEO: Christophe Bruneau",
-            "founding_year": "2015",
-            "launchers": "Ariane",
+            "country_code": "RUS",
+            "abbrev": "PRSC",
+            "description": "Progress Rocket Space Centre, formerly known as TsSKB-Progress, is a space science and aerospace research company which is known for manufacturing launch vehicles and satellites. Most notably, Progress Rocket Space Centre is the manufacturer of Soyuz launch vehicles.",
+            "administrator": "CEO: Dmitry Baranov",
+            "founding_year": "1996",
+            "launchers": "",
             "spacecraft": "",
             "launch_library_url": null,
-            "total_launch_count": 0,
-            "consecutive_successful_launches": 0,
-            "successful_launches": 0,
-            "failed_launches": 0,
+            "total_launch_count": 45,
+            "consecutive_successful_launches": 3,
+            "successful_launches": 44,
+            "failed_launches": 1,
             "pending_launches": 0,
             "consecutive_successful_landings": 0,
             "successful_landings": 0,
             "failed_landings": 0,
             "attempted_landings": 0,
-            "info_url": "https://www.ariane.group/",
-            "wiki_url": "https://en.wikipedia.org/wiki/ArianeGroup",
-            "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/arianegroup_logo_20221130111224.PNG",
-            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_on_el_image_20240708201807.jpeg",
-            "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/arianegroup_nation_20230802053255.jpg"
+            "info_url": "https://en.samspace.ru/",
+            "wiki_url": "https://en.wikipedia.org/wiki/Progress_Rocket_Space_Centre",
+            "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/progress2520rocket2520space2520center_logo_20210313175054.png",
+            "image_url": null,
+            "nation_url": null
           },
           "program": [],
-          "variant": "62",
+          "variant": "Fregat",
           "alias": "",
-          "min_stage": 2,
-          "max_stage": 2,
-          "length": 63,
-          "diameter": 5.4,
-          "maiden_flight": "2024-07-09",
-          "launch_cost": "85000000",
-          "launch_mass": 530,
-          "leo_capacity": 10900,
-          "gto_capacity": 5100,
-          "to_thrust": 10370,
+          "min_stage": 3,
+          "max_stage": 4,
+          "length": 46.3,
+          "diameter": 2.95,
+          "maiden_flight": "2006-12-27",
+          "launch_cost": "80000000",
+          "launch_mass": 312,
+          "leo_capacity": 8200,
+          "gto_capacity": 3250,
+          "to_thrust": 4150,
           "apogee": null,
           "vehicle_range": null,
-          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
-          "info_url": "https://www.arianespace.com/wp-content/uploads/2017/02/Ariane6_Users-Manual_February2017.pdf",
-          "wiki_url": "https://en.wikipedia.org/wiki/Ariane_6",
-          "total_launch_count": 6,
-          "consecutive_successful_launches": 6,
-          "successful_launches": 6,
-          "failed_launches": 0,
-          "pending_launches": 8,
+          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
+          "info_url": null,
+          "wiki_url": "https://en.wikipedia.org/wiki/Soyuz-2",
+          "total_launch_count": 26,
+          "consecutive_successful_launches": 10,
+          "successful_launches": 24,
+          "failed_launches": 2,
+          "pending_launches": 1,
           "attempted_landings": 0,
           "successful_landings": 0,
           "failed_landings": 0,
@@ -1510,301 +1382,64 @@
         "spacecraft_stage": null
       },
       "mission": {
-        "id": 5921,
-        "name": "Metop-SG B1",
-        "description": "Second of EUMETSAT's second generation of Metop weather satellites.",
+        "id": 7934,
+        "name": "Kosmos (EKS 7/Tundra 7?)",
+        "description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
         "launch_designator": null,
-        "type": "Earth Science",
+        "type": "Government/Top Secret",
         "orbit": {
-          "id": 17,
-          "name": "Sun-Synchronous Orbit",
-          "abbrev": "SSO"
+          "id": 0,
+          "name": "Elliptical Orbit",
+          "abbrev": "Elliptical"
         },
-        "agencies": [
-          {
-            "id": 232,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/232/",
-            "name": "European Organisation for the Exploitation of Meteorological Satellites",
-            "featured": false,
-            "type": "Multinational",
-            "country_code": "FRA,ITA,DEU,ESP,CHE,GBR,AUT,SWE,TUR,BEL,PRT,NLD,HUN,POL,BGR,SVK,DNK,CZE,ROU,NOR,HRV,FIN,GRC,EST,IRL,ISL,LVA,LTU,LUX,SVN",
-            "abbrev": "EUMETSAT",
-            "description": "The European Organisation for the Exploitation of Meteorological Satellites (EUMETSAT) is an intergovernmental organisation created through an international convention agreed by a current total of 30 European Member States.\r\n\r\nEUMETSAT's primary objective is to establish, maintain and exploit European systems of operational meteorological satellites. EUMETSAT is responsible for the launch and operation of the satellites and for delivering satellite data to end-users as well as contributing to the operational monitoring of climate and the detection of global climate changes.",
-            "administrator": null,
-            "founding_year": "1986",
-            "launchers": "",
-            "spacecraft": "",
-            "launch_library_url": null,
-            "total_launch_count": 0,
-            "consecutive_successful_launches": 0,
-            "successful_launches": 0,
-            "failed_launches": 0,
-            "pending_launches": 0,
-            "consecutive_successful_landings": 0,
-            "successful_landings": 0,
-            "failed_landings": 0,
-            "attempted_landings": 0,
-            "info_url": "https://www.eumetsat.int/",
-            "wiki_url": "https://en.wikipedia.org/wiki/EUMETSAT",
-            "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/eumetsat_logo_image_20250723121030.png",
-            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/eumetsat_hq_image_20250723121241.jpg",
-            "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/eumetsat_social_image_20250723121041.jpg"
-          }
-        ],
+        "agencies": [],
         "info_urls": [],
         "vid_urls": []
       },
       "pad": {
-        "id": 67,
-        "url": "https://ll.thespacedevs.com/2.2.0/pad/67/",
-        "agency_id": 115,
-        "name": "Ariane Launch Area 4",
-        "description": "ELA-4, is a launch pad and associated facilities at the Centre Spatial Guyanais in French Guiana. The complex is composed of a launch pad with mobile gantry, an horizontal assembly building and a dedicated launch operations building. ELA-4 is operated by Arianespace as part of the Ariane 6 program.",
+        "id": 48,
+        "url": "https://ll.thespacedevs.com/2.2.0/pad/48/",
+        "agency_id": 163,
+        "name": "Unknown Pad",
+        "description": null,
         "info_url": null,
-        "wiki_url": "https://en.wikipedia.org/wiki/Guiana_Space_Centre",
-        "map_url": "https://www.google.com/maps?q=5.256319,-52.786838",
-        "latitude": "5.256319",
-        "longitude": "-52.786838",
+        "wiki_url": "https://en.wikipedia.org/wiki/Plesetsk_Cosmodrome",
+        "map_url": "https://www.google.com/maps?q=62.925556,40.577778",
+        "latitude": "62.925556",
+        "longitude": "40.577778",
         "location": {
-          "id": 13,
-          "url": "https://ll.thespacedevs.com/2.2.0/location/13/",
-          "name": "Guiana Space Centre, French Guiana",
-          "country_code": "GUF",
-          "description": "The Guiana Space Centre is a European spaceport to the northwest of Kourou in French Guiana, a region of France in South America. Kourou is located at a latitude of 5°. In operation since 1968, it is a suitable location for a spaceport because of its equatorial location and open sea to the east.",
-          "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_13_20200803142412.jpg",
-          "timezone_name": "America/Cayenne",
-          "total_launch_count": 337,
+          "id": 6,
+          "url": "https://ll.thespacedevs.com/2.2.0/location/6/",
+          "name": "Plesetsk Cosmodrome, Russian Federation",
+          "country_code": "RUS",
+          "description": "Plesetsk Cosmodrome is a Russian spaceport located in Mirny, Arkhangelsk Oblast, about 800 km north of Moscow and approximately 200 km south of Arkhangelsk. Originally developed as an ICBM site for the R-7 missile, it also served for numerous satellite launches using the R-7 and other rockets. Its high latitude makes it useful only for certain types of launches, especially the Molniya orbits, so for much of the site's history it functioned as a secondary location, with most orbital launches taking place from Baikonur, in the Kazakh SSR. With the end of the Soviet Union, Baikonur became a foreign territory, and Kazakhstan charged $115 million usage fees annually. Consequently, Plesetsk has seen considerably more activity since the 2000s.",
+          "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_6_20200803142434.jpg",
+          "timezone_name": "Europe/Moscow",
+          "total_launch_count": 1691,
           "total_landing_count": 0
         },
-        "country_code": "GUF",
-        "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_67_20200803143559.jpg",
-        "total_launch_count": 10,
-        "orbital_launch_attempt_count": 10
+        "country_code": "RUS",
+        "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_48_20200803143459.jpg",
+        "total_launch_count": 0,
+        "orbital_launch_attempt_count": 0
       },
-      "infoURLs": [
-        {
-          "priority": 10,
-          "source": "arianespace.com",
-          "title": "Flight VA272 - Metop-SGB1",
-          "description": "Arianespace to launch Europe’s Metop-SGB1 weather satellite aboard Ariane 6 on 17 December 2026",
-          "feature_image": null,
-          "url": "https://www.arianespace.com/folders/flight-va272-metop-sgb1/",
-          "type": {
-            "id": 1,
-            "name": "Official Page"
-          },
-          "language": {
-            "id": 1,
-            "name": "English",
-            "code": "en"
-          }
-        },
-        {
-          "priority": 11,
-          "source": null,
-          "title": "and EUMETSAT announce the signature of a launch contract for the first Metop-SG satellites",
-          "description": "Arianespace and EUMETSAT announce the signature of a contract entrusting Arianespace with the launch of the first two Metop-SG satellites of the EUMETSAT Polar System of Second Generation (EPS-SG), plus an option for the launch of a third satellite, to be performed from the Guiana Space Center – Eur...",
-          "feature_image": null,
-          "url": "https://www.arianespace.com/press-release/arianespace-and-eumetsat-announce-signature-of-a-launch-contract-for-the-first-metop-sg-satellites/",
-          "type": null,
-          "language": null
-        }
-      ],
-      "vidURLs": [
-        {
-          "priority": 10,
-          "source": "youtube.com",
-          "publisher": "Arianespace",
-          "title": "Postponed | Flight VA272 | Metop-SGB1 | Ariane 6 | Arianespace",
-          "description": "After today's weather conditions checks completed, high-altitude wind conditions are again not in favor of a launch today. Therefore, today's Arianespace flight VA272 launch is rescheduled.\n\nThe launch is now planned on Tuesday December 22nd, 2026 at:\n\n19:36 (Washington, D.C.)\n21:36 (Kourou)\n00:36 (UTC), in the night from Tuesday December 22nd to Wednesday 23rd, 2026  \n01:36 (Paris/Berlin), in the night from Tuesday December 22nd to Wednesday 23rd, 2026  \n\n► Subscribe to our channel to keep on touch on our futur contents: https://www.youtube.com/c/arianespace/featured\n\n► Arianespace is the world’s leading satellite launch company. Founded in 1980, it provides launch services with Ariane to meet the needs of commercial and government customers.\n\n► Follow this link to discover the world...",
-          "feature_image": "https://i.ytimg.com/vi/mBuMJ2oDjbQ/maxresdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=mBuMJ2oDjbQ",
-          "type": {
-            "id": 1,
-            "name": "Official Webcast"
-          },
-          "language": {
-            "id": 1,
-            "name": "English",
-            "code": "en"
-          },
-          "start_time": "2026-12-23T00:07:00Z",
-          "end_time": null
-        },
-        {
-          "priority": 11,
-          "source": "youtube.com",
-          "publisher": "European Space Agency, ESA",
-          "title": "MetOp-SG-B1 launch on Ariane 6 (Official broadcast)",
-          "description": "UPDATE 21 December 20:50 CET: Due to unfavourable weather conditions (high-altitude wind conditions), today's launch of Arianespace flight VA272 is rescheduled.\n\nEurope’s next-generation weather satellite, MetOp-SG-B1, is set to launch aboard an Ariane 6 rocket from Europe’s Spaceport in French Guiana on 23 December 2026 (22 December at 21:36 local time). The live broadcast begins at 01:10 CET, with liftoff expected at 01:36 CET.\n\nDeveloped by ESA in partnership with @EUMETSAT1, the MetOp-SG mission will deliver advanced observations of Earth’s atmosphere and environment, supporting weather forecasting and climate monitoring.\n\nCopyright information about our videos is available here: https://www.esa.int/publications/about-us/publications/copyright",
-          "feature_image": "https://i.ytimg.com/vi/KctsOOi_jis/maxresdefault.jpg?v=6b264250",
-          "url": "https://www.youtube.com/watch?v=KctsOOi_jis",
-          "type": {
-            "id": 1,
-            "name": "Official Webcast"
-          },
-          "language": {
-            "id": 1,
-            "name": "English",
-            "code": "en"
-          },
-          "start_time": "2026-12-23T00:07:00Z",
-          "end_time": null
-        },
-        {
-          "priority": 12,
-          "source": "youtube.com",
-          "publisher": "Arianespace",
-          "title": "Report | Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace",
-          "description": "Après les vérifications des conditions météorologiques faites ce jour, il s'avère que les vents en haute altitude restent défavorables à un lancement aujourd'hui.  Le vol Arianespace VA272 de ce jour est reprogrammé.\n\nLe lancement est désormais prévu mardi 22 décembre 2026 à : \n\n19:36 (Washington, D.C.)\n21:36 (Kourou)\n00:36 (UTC), dans la nuit du mardi 22 décembre au mercredi 23 décembre 2026\n01:36 (Paris/Berlin), dans la nuit du mardi 22 décembre au mercredi 23 décembre 2026\n\n► Subscribe to our channel to keep on touch on our futur contents: https://www.youtube.com/c/arianespace/featured\n\n► Arianespace is the world’s leading satellite launch company. Founded in 1980, it provides launch services with Ariane to meet the needs of commercial and government customers.\n\n► Follow this link ...",
-          "feature_image": "https://i.ytimg.com/vi/PK3ktub36WM/maxresdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=PK3ktub36WM",
-          "type": {
-            "id": 1,
-            "name": "Official Webcast"
-          },
-          "language": {
-            "id": 4,
-            "name": "French",
-            "code": "fr"
-          },
-          "start_time": "2026-12-23T00:07:00Z",
-          "end_time": null
-        }
-      ],
+      "infoURLs": [],
+      "vidURLs": [],
       "webcast_live": false,
-      "timeline": [
-        {
-          "type": {
-            "id": 9,
-            "abbrev": "Ignition",
-            "description": "Start of the engine ignition sequence"
-          },
-          "relative_time": "-PT7S"
-        },
-        {
-          "type": {
-            "id": 10,
-            "abbrev": "Liftoff",
-            "description": "First upwards movement of the rocket"
-          },
-          "relative_time": "P0D"
-        },
-        {
-          "type": {
-            "id": 77,
-            "abbrev": "SRB Separation",
-            "description": "The solid rocket boosters are separated from the launcher."
-          },
-          "relative_time": "PT2M15S"
-        },
-        {
-          "type": {
-            "id": 15,
-            "abbrev": "Fairing Separation",
-            "description": "Separation of the payload fairing"
-          },
-          "relative_time": "PT3M28S"
-        },
-        {
-          "type": {
-            "id": 12,
-            "abbrev": "MECO",
-            "description": "Cut-off of the main engine"
-          },
-          "relative_time": "PT7M39S"
-        },
-        {
-          "type": {
-            "id": 13,
-            "abbrev": "Stage 2 Separation",
-            "description": "Separation of the second stage from the first"
-          },
-          "relative_time": "PT7M45S"
-        },
-        {
-          "type": {
-            "id": 14,
-            "abbrev": "SES-1",
-            "description": "First start of the second engine"
-          },
-          "relative_time": "PT7M53S"
-        },
-        {
-          "type": {
-            "id": 20,
-            "abbrev": "SECO-1",
-            "description": "First cut-off of the second engine"
-          },
-          "relative_time": "PT19M31S"
-        },
-        {
-          "type": {
-            "id": 21,
-            "abbrev": "SES-2",
-            "description": "Second start of the second engine"
-          },
-          "relative_time": "PT54M30S"
-        },
-        {
-          "type": {
-            "id": 22,
-            "abbrev": "SECO-2",
-            "description": "Second cut-off of the second engine"
-          },
-          "relative_time": "PT55M18S"
-        },
-        {
-          "type": {
-            "id": 35,
-            "abbrev": "Payload Separation",
-            "description": "Final deployment of the payload from the rocket"
-          },
-          "relative_time": "PT1H4M54S"
-        },
-        {
-          "type": {
-            "id": 80,
-            "abbrev": "SES-3",
-            "description": "Third start of the second engine"
-          },
-          "relative_time": "PT1H59M"
-        },
-        {
-          "type": {
-            "id": 81,
-            "abbrev": "SECO-3",
-            "description": "Third cut-off of the second engine"
-          },
-          "relative_time": "PT1H59M18S"
-        }
-      ],
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
+      "timeline": [],
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
       "infographic": null,
       "program": [],
       "orbital_launch_attempt_count": 7475,
-      "location_launch_attempt_count": 338,
-      "pad_launch_attempt_count": 11,
-      "agency_launch_attempt_count": 330,
+      "location_launch_attempt_count": 1692,
+      "pad_launch_attempt_count": 1,
+      "agency_launch_attempt_count": 161,
       "orbital_launch_attempt_count_year": 302,
-      "location_launch_attempt_count_year": 8,
-      "pad_launch_attempt_count_year": 6,
-      "agency_launch_attempt_count_year": 6,
-      "pad_turnaround": "P28DT13H21M8S",
-      "mission_patches": [
-        {
-          "id": 1359,
-          "name": "VA272 Patch",
-          "priority": 10,
-          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/va2722520patch_mission_patch_20261125091341.png",
-          "agency": {
-            "id": 115,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/115/",
-            "name": "Arianespace",
-            "type": "Commercial"
-          }
-        }
-      ],
+      "location_launch_attempt_count_year": 12,
+      "pad_launch_attempt_count_year": 1,
+      "agency_launch_attempt_count_year": 9,
+      "pad_turnaround": "P0D",
+      "mission_patches": [],
       "type": "detailed"
     },
     {
@@ -2144,7 +1779,7 @@
         "abbrev": "Go",
         "description": "Current T-0 confirmed by official or reliable sources."
       },
-      "last_updated": "2026-12-20T20:02:13Z",
+      "last_updated": "2026-12-22T15:42:26Z",
       "updates": [
         {
           "id": 17118,
@@ -2599,7 +2234,7 @@
         {
           "priority": 10,
           "source": "x.com",
-          "publisher": "X",
+          "publisher": "SpaceX",
           "title": "Starlink Mission",
           "description": "Livestream on X",
           "feature_image": "https://pbs.twimg.com/media/HY9kMdcWMAAhmbs.jpg",
@@ -2845,11 +2480,11 @@
           }
         }
       ],
-      "orbital_launch_attempt_count": 7478,
+      "orbital_launch_attempt_count": 7477,
       "location_launch_attempt_count": 934,
       "pad_launch_attempt_count": 318,
       "agency_launch_attempt_count": 760,
-      "orbital_launch_attempt_count_year": 305,
+      "orbital_launch_attempt_count_year": 304,
       "location_launch_attempt_count_year": 82,
       "pad_launch_attempt_count_year": 80,
       "agency_launch_attempt_count_year": 141,
@@ -3057,11 +2692,11 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_2_image_20230803100234.jpeg",
       "infographic": null,
       "program": [],
-      "orbital_launch_attempt_count": 7479,
+      "orbital_launch_attempt_count": 7478,
       "location_launch_attempt_count": 245,
       "pad_launch_attempt_count": 111,
       "agency_launch_attempt_count": 636,
-      "orbital_launch_attempt_count_year": 306,
+      "orbital_launch_attempt_count_year": 305,
       "location_launch_attempt_count_year": 9,
       "pad_launch_attempt_count_year": 6,
       "agency_launch_attempt_count_year": 66,
@@ -3285,312 +2920,6 @@
       "type": "detailed"
     },
     {
-      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
-      "slug": "vega-c-iride-1",
-      "flightclub_url": null,
-      "r_spacex_api_id": null,
-      "name": "Vega-C | IRIDE 1",
-      "status": {
-        "id": 8,
-        "name": "To Be Confirmed",
-        "abbrev": "TBC",
-        "description": "Awaiting official confirmation - current date is known with some certainty."
-      },
-      "last_updated": "2026-12-21T19:53:55Z",
-      "updates": [
-        {
-          "id": 17137,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "Delayed to NET December 26 per new NOTAMs; TBC.",
-          "info_url": "https://forum.nasaspaceflight.com/index.php?topic=64250.msg2850497#msg2850497",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-12-21T19:53:00Z"
-        },
-        {
-          "id": 17057,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "Tweaked T-0.",
-          "info_url": "https://x.com/Avio_Group/status/2132770413524504596",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-12-15T13:39:00Z"
-        },
-        {
-          "id": 17056,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/arnaud2520muller_profile_20230607144351.jpg",
-          "comment": "Setting GO",
-          "info_url": "https://www.avio.com/press-release/avio-to-launch-six-nimbus-sar-satellites-for-the-iride-program-on-december-23rd-2026-on-vega-c",
-          "created_by": "Nosu",
-          "created_on": "2026-12-15T10:07:00Z"
-        },
-        {
-          "id": 17046,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "Added tentative launch time per NOTAMs.",
-          "info_url": "https://forum.nasaspaceflight.com/index.php?topic=64250.msg2848724#msg2848724",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-12-14T06:59:00Z"
-        },
-        {
-          "id": 16973,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "NET December 23 per air space closure notices.",
-          "info_url": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83381702",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-12-09T18:13:00Z"
-        },
-        {
-          "id": 16785,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/arnaud2520muller_profile_20230607144351.jpg",
-          "comment": "Targeting December 2026",
-          "info_url": "https://europeanspaceflight.com/next-vega-c-launch-edges-closer-to-christmas-day-as-satellites-arrive-late/",
-          "created_by": "Nosu",
-          "created_on": "2026-11-16T12:44:00Z"
-        },
-        {
-          "id": 3555,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/arnaud2520muller_profile_20230607144351.jpg",
-          "comment": "Adding launch NET Q4 2025",
-          "info_url": "https://newsroom.arianespace.com/arianespace-awarded-new-vega-c-launches-for-the-iride-programme/",
-          "created_by": "Nosu",
-          "created_on": "2023-03-14T17:31:28Z"
-        }
-      ],
-      "net": "2026-12-26T09:44:25Z",
-      "net_precision": {
-        "id": 0,
-        "name": "Second",
-        "abbrev": "SEC",
-        "description": "The T-0 is accurate to the second."
-      },
-      "window_end": "2026-12-26T09:44:25Z",
-      "window_start": "2026-12-26T09:44:25Z",
-      "probability": null,
-      "weather_concerns": null,
-      "holdreason": "",
-      "failreason": "",
-      "hashtag": "VV31",
-      "launch_service_provider": {
-        "id": 159,
-        "url": "https://ll.thespacedevs.com/2.2.0/agencies/159/",
-        "name": "Avio S.p.A",
-        "featured": true,
-        "type": "Commercial",
-        "country_code": "ITA",
-        "abbrev": "Avio",
-        "description": "Avio S.p.A. is an Italian company operating in the aerospace sector with its head office in Colleferro near Rome, Italy. Founded in 1908, it is present in Italy and abroad with different commercial offices and 10 production sites.",
-        "administrator": "CEO: Giulio Ranzo",
-        "founding_year": "1908",
-        "launchers": "Vega",
-        "spacecraft": "",
-        "launch_library_url": null,
-        "total_launch_count": 2,
-        "consecutive_successful_launches": 2,
-        "successful_launches": 2,
-        "failed_launches": 0,
-        "pending_launches": 23,
-        "consecutive_successful_landings": 0,
-        "successful_landings": 0,
-        "failed_landings": 0,
-        "attempted_landings": 0,
-        "info_url": "https://www.avio.com/",
-        "wiki_url": "https://en.wikipedia.org/wiki/Avio",
-        "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/avio2520s.p.a_logo_20221130103121.png",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
-        "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/avio_social_log_image_20250211190007.jpg"
-      },
-      "rocket": {
-        "id": 7820,
-        "configuration": {
-          "id": 127,
-          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/127/",
-          "name": "Vega-C",
-          "active": true,
-          "reusable": false,
-          "description": "Vega-C is a single-body rocket nearly 35 m high with that weighs 210 tonnes on the launch pad. As with Vega, its main elements are three solid-propellant stages, an upper stage powered by a reignitable liquid-propellant engine and a payload fairing. Vega-C's P120C first stage replaces Vega’s smaller P80 to provide a significant increase in thrust at liftoff. It is also used as boosters (2 or 4) for the Ariane 6 rocket.",
-          "family": "Vega",
-          "full_name": "Vega-C",
-          "manufacturer": {
-            "id": 159,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/159/",
-            "name": "Avio S.p.A",
-            "featured": true,
-            "type": "Commercial",
-            "country_code": "ITA",
-            "abbrev": "Avio",
-            "description": "Avio S.p.A. is an Italian company operating in the aerospace sector with its head office in Colleferro near Rome, Italy. Founded in 1908, it is present in Italy and abroad with different commercial offices and 10 production sites.",
-            "administrator": "CEO: Giulio Ranzo",
-            "founding_year": "1908",
-            "launchers": "Vega",
-            "spacecraft": "",
-            "launch_library_url": null,
-            "total_launch_count": 2,
-            "consecutive_successful_launches": 2,
-            "successful_launches": 2,
-            "failed_launches": 0,
-            "pending_launches": 23,
-            "consecutive_successful_landings": 0,
-            "successful_landings": 0,
-            "failed_landings": 0,
-            "attempted_landings": 0,
-            "info_url": "https://www.avio.com/",
-            "wiki_url": "https://en.wikipedia.org/wiki/Avio",
-            "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/avio2520s.p.a_logo_20221130103121.png",
-            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
-            "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/avio_social_log_image_20250211190007.jpg"
-          },
-          "program": [],
-          "variant": "",
-          "alias": "",
-          "min_stage": 4,
-          "max_stage": 4,
-          "length": 34.8,
-          "diameter": 3,
-          "maiden_flight": "2022-07-13",
-          "launch_cost": "48000000",
-          "launch_mass": 210,
-          "leo_capacity": 3300,
-          "gto_capacity": null,
-          "to_thrust": 2974,
-          "apogee": null,
-          "vehicle_range": null,
-          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
-          "info_url": "https://www.arianespace.com/vehicle/vega/",
-          "wiki_url": "https://en.wikipedia.org/wiki/Vega_(rocket)",
-          "total_launch_count": 8,
-          "consecutive_successful_launches": 6,
-          "successful_launches": 7,
-          "failed_launches": 1,
-          "pending_launches": 21,
-          "attempted_landings": 0,
-          "successful_landings": 0,
-          "failed_landings": 0,
-          "consecutive_successful_landings": 0
-        },
-        "launcher_stage": [],
-        "spacecraft_stage": null
-      },
-      "mission": {
-        "id": 6326,
-        "name": "IRIDE 1",
-        "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
-        "launch_designator": null,
-        "type": "Earth Science",
-        "orbit": {
-          "id": 8,
-          "name": "Low Earth Orbit",
-          "abbrev": "LEO"
-        },
-        "agencies": [
-          {
-            "id": 27,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/27/",
-            "name": "European Space Agency",
-            "featured": false,
-            "type": "Multinational",
-            "country_code": "FRA,ITA,DEU,ESP,CHE,GBR,AUT,SWE,BEL,PRT,NLD,HUN,POL,DNK,CZE,ROU,NOR,FIN,GRC,EST,IRL,LUX,SVN",
-            "abbrev": "ESA",
-            "description": "The European Space Agency is an intergovernmental organisation of 22 member states. Established in 1975 and headquartered in Paris, France, ESA has a worldwide staff of about 2,000 employees.\r\n\r\nESA's space flight programme includes human spaceflight (mainly through participation in the International Space Station program); the launch and operation of unmanned exploration missions to other planets and the Moon; Earth observation, science and telecommunication; designing launch vehicles; and maintaining a major spaceport, the Guiana Space Centre at Kourou, French Guiana.",
-            "administrator": "Director General: Josef Aschbacher",
-            "founding_year": "1975",
-            "launchers": "Ariane | Vega",
-            "spacecraft": "Space Rider",
-            "launch_library_url": null,
-            "total_launch_count": 7,
-            "consecutive_successful_launches": 5,
-            "successful_launches": 6,
-            "failed_launches": 1,
-            "pending_launches": 1,
-            "consecutive_successful_landings": 0,
-            "successful_landings": 0,
-            "failed_landings": 0,
-            "attempted_landings": 0,
-            "info_url": "https://www.esa.int/",
-            "wiki_url": "https://en.wikipedia.org/wiki/European_Space_Agency",
-            "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/european2520space2520agency_logo_20221130101442.png",
-            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/esa_patch_float_image_20250211192109.png",
-            "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/european2520space2520agency_logo_20221130101442.png"
-          },
-          {
-            "id": 36,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/36/",
-            "name": "Italian Space Agency",
-            "featured": false,
-            "type": "Government",
-            "country_code": "ITA",
-            "abbrev": "ASI",
-            "description": null,
-            "administrator": null,
-            "founding_year": null,
-            "launchers": "",
-            "spacecraft": "",
-            "launch_library_url": null,
-            "total_launch_count": 3,
-            "consecutive_successful_launches": 3,
-            "successful_launches": 3,
-            "failed_launches": 0,
-            "pending_launches": 0,
-            "consecutive_successful_landings": 0,
-            "successful_landings": 0,
-            "failed_landings": 0,
-            "attempted_landings": 0,
-            "info_url": "https://www.asi.it/",
-            "wiki_url": "https://en.wikipedia.org/wiki/Italian_Space_Agency",
-            "logo_url": null,
-            "image_url": null,
-            "nation_url": null
-          }
-        ],
-        "info_urls": [],
-        "vid_urls": []
-      },
-      "pad": {
-        "id": 34,
-        "url": "https://ll.thespacedevs.com/2.2.0/pad/34/",
-        "agency_id": 115,
-        "name": "Ariane Launch Area 1 (ELV)",
-        "description": "ELA-1, now named Ensemble de Lancement Vega (short ELV), is a launch pad at the Centre Spatial Guyanais in French Guiana. It has been used to support launches of the Europa rocket, Ariane 1, Ariane 3, and is currently used to launch Vega rockets.",
-        "info_url": null,
-        "wiki_url": "https://en.wikipedia.org/wiki/ELA-1",
-        "map_url": "https://www.google.com/maps?q=5.236,-52.775",
-        "latitude": "5.236",
-        "longitude": "-52.775",
-        "location": {
-          "id": 13,
-          "url": "https://ll.thespacedevs.com/2.2.0/location/13/",
-          "name": "Guiana Space Centre, French Guiana",
-          "country_code": "GUF",
-          "description": "The Guiana Space Centre is a European spaceport to the northwest of Kourou in French Guiana, a region of France in South America. Kourou is located at a latitude of 5°. In operation since 1968, it is a suitable location for a spaceport because of its equatorial location and open sea to the east.",
-          "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_13_20200803142412.jpg",
-          "timezone_name": "America/Cayenne",
-          "total_launch_count": 337,
-          "total_landing_count": 0
-        },
-        "country_code": "GUF",
-        "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_34_20200803143527.jpg",
-        "total_launch_count": 56,
-        "orbital_launch_attempt_count": 56
-      },
-      "infoURLs": [],
-      "vidURLs": [],
-      "webcast_live": false,
-      "timeline": [],
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
-      "infographic": null,
-      "program": [],
-      "orbital_launch_attempt_count": 7479,
-      "location_launch_attempt_count": 339,
-      "pad_launch_attempt_count": 57,
-      "agency_launch_attempt_count": 3,
-      "orbital_launch_attempt_count_year": 306,
-      "location_launch_attempt_count_year": 9,
-      "pad_launch_attempt_count_year": 3,
-      "agency_launch_attempt_count_year": 3,
-      "pad_turnaround": "P102DT8H23M18S",
-      "mission_patches": [],
-      "type": "detailed"
-    },
-    {
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
       "url": "https://ll.thespacedevs.com/2.2.0/launch/517a5db1-26e7-499c-9b1b-67a81d88e7bd/",
       "slug": "long-march-4b-unknown-payload",
@@ -3785,11 +3114,11 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg",
       "infographic": null,
       "program": [],
-      "orbital_launch_attempt_count": 7480,
+      "orbital_launch_attempt_count": 7481,
       "location_launch_attempt_count": 308,
       "pad_launch_attempt_count": 142,
       "agency_launch_attempt_count": 637,
-      "orbital_launch_attempt_count_year": 307,
+      "orbital_launch_attempt_count_year": 308,
       "location_launch_attempt_count_year": 35,
       "pad_launch_attempt_count_year": 10,
       "agency_launch_attempt_count_year": 67,
@@ -4568,11 +3897,11 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
       "infographic": null,
       "program": [],
-      "orbital_launch_attempt_count": 7482,
+      "orbital_launch_attempt_count": 7483,
       "location_launch_attempt_count": 935,
       "pad_launch_attempt_count": 319,
       "agency_launch_attempt_count": 761,
-      "orbital_launch_attempt_count_year": 309,
+      "orbital_launch_attempt_count_year": 310,
       "location_launch_attempt_count_year": 83,
       "pad_launch_attempt_count_year": 81,
       "agency_launch_attempt_count_year": 142,
@@ -4767,11 +4096,11 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_20241128132937.jpg",
       "infographic": null,
       "program": [],
-      "orbital_launch_attempt_count": 7483,
+      "orbital_launch_attempt_count": 7484,
       "location_launch_attempt_count": 81,
       "pad_launch_attempt_count": 13,
       "agency_launch_attempt_count": 638,
-      "orbital_launch_attempt_count_year": 310,
+      "orbital_launch_attempt_count_year": 311,
       "location_launch_attempt_count_year": 26,
       "pad_launch_attempt_count_year": 9,
       "agency_launch_attempt_count_year": 68,
@@ -5445,11 +4774,11 @@
           }
         }
       ],
-      "orbital_launch_attempt_count": 7484,
+      "orbital_launch_attempt_count": 7485,
       "location_launch_attempt_count": 936,
       "pad_launch_attempt_count": 320,
       "agency_launch_attempt_count": 762,
-      "orbital_launch_attempt_count_year": 311,
+      "orbital_launch_attempt_count_year": 312,
       "location_launch_attempt_count_year": 84,
       "pad_launch_attempt_count_year": 82,
       "agency_launch_attempt_count_year": 143,
@@ -5468,6 +4797,892 @@
           }
         }
       ],
+      "type": "detailed"
+    },
+    {
+      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/22e117bf-041c-49d5-9d09-7b180036e143/",
+      "slug": "ariane-62-metop-sg-b1",
+      "flightclub_url": null,
+      "r_spacex_api_id": null,
+      "name": "Ariane 62 | Metop-SG B1",
+      "status": {
+        "id": 2,
+        "name": "To Be Determined",
+        "abbrev": "TBD",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "last_updated": "2026-12-22T15:43:49Z",
+      "updates": [
+        {
+          "id": 17151,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Scrubbed due to ground equipment issue, new date TBD.",
+          "info_url": "https://x.com/Arianespace/status/2135351229890916377",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-22T15:43:00Z"
+        },
+        {
+          "id": 17136,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Delayed to December 23 UTC due to high-altitude winds.",
+          "info_url": "https://x.com/Arianespace/status/2135099577959350644",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-21T19:45:00Z"
+        },
+        {
+          "id": 17114,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Delayed to December 22 UTC due to high-altitude winds.",
+          "info_url": "https://x.com/Arianespace/status/2134421856664862855",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-19T23:08:00Z"
+        },
+        {
+          "id": 17102,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Rescheduled for December 19 LT.",
+          "info_url": "https://x.com/arianespace/status/2134055549931000027",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-18T22:40:00Z"
+        },
+        {
+          "id": 17095,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Reverted to NET December TBD.",
+          "info_url": "https://x.com/Arianespace/status/2133726706191990814",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-18T14:25:00Z"
+        },
+        {
+          "id": 17088,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Scrub for the day.",
+          "info_url": "https://www.youtube.com/watch?v=hVEwA7QldlU",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-18T00:40:00Z"
+        },
+        {
+          "id": 17087,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Hold at T-00:58.",
+          "info_url": "https://www.youtube.com/watch?v=hVEwA7QldlU",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-18T00:37:00Z"
+        },
+        {
+          "id": 17086,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Updated T-0.",
+          "info_url": "https://www.youtube.com/watch?v=hVEwA7QldlU",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-18T00:16:00Z"
+        },
+        {
+          "id": 17085,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/ll2_profile_20230311134739.png",
+          "comment": "Official Webcast by Arianespace has started",
+          "info_url": "https://www.youtube.com/watch?v=hVEwA7QldlU",
+          "created_by": "LL2",
+          "created_on": "2026-12-18T00:08:00Z"
+        },
+        {
+          "id": 16877,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/arnaud2520muller_profile_20230607144351.jpg",
+          "comment": "Adding launch time and setting GO",
+          "info_url": "https://newsroom.arianespace.com/arianespace-to-launch-europes-metop-sgb1-weather-satellite-aboard-ariane-6-on-17-december-2026/",
+          "created_by": "Nosu",
+          "created_on": "2026-11-25T09:07:00Z"
+        },
+        {
+          "id": 16799,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "NET December 17.",
+          "info_url": "https://www.latribune.fr/article/defense-aerospatiale/spatial/55054710692498/ariane-6-arianespace-prevoit-de-lancer-six-fois-en-2026",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-11-19T11:44:00Z"
+        },
+        {
+          "id": 15992,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/arnaud2520muller_profile_20230607144351.jpg",
+          "comment": "NET November",
+          "info_url": "https://database.eohandbook.com/database/missionsummary.aspx?missionID=702",
+          "created_by": "Nosu",
+          "created_on": "2026-08-31T09:22:00Z"
+        },
+        {
+          "id": 14490,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "NET October 6.",
+          "info_url": "https://user.eumetsat.int/data/satellites/metop-sg",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-03-29T21:47:00Z"
+        },
+        {
+          "id": 14057,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "NET Q4 2026.",
+          "info_url": "https://www.ohb-italia.it/the-microwave-imager-developed-by-ohb-italia-s-p-a-cleared-for-flight/",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-02-21T16:47:00Z"
+        },
+        {
+          "id": 13599,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "NET Q3.",
+          "info_url": "https://esamultimedia.esa.int/docs/corporate/DGAnnualPressBriefing2026_slides.pdf",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-01-11T21:30:00Z"
+        },
+        {
+          "id": 8811,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "NET June 2026.",
+          "info_url": "https://www.eumetsat.int/planned-launches",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2024-10-10T10:59:00Z"
+        },
+        {
+          "id": 5985,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "NET Q1 2026.",
+          "info_url": "https://www.eumetsat.int/planned-launches",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2023-12-15T02:05:35Z"
+        },
+        {
+          "id": 2863,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/arnaud2520muller_profile_20230607144351.jpg",
+          "comment": "NET Q4 2025",
+          "info_url": "https://www.eumetsat.int/our-satellites/metop-series",
+          "created_by": "Nosu",
+          "created_on": "2022-11-21T20:01:42Z"
+        }
+      ],
+      "net": "2026-12-31T00:00:00Z",
+      "net_precision": {
+        "id": 7,
+        "name": "Month",
+        "abbrev": "M",
+        "description": "The T-0 is expected in the given month."
+      },
+      "window_end": "2026-12-31T00:00:00Z",
+      "window_start": "2026-12-31T00:00:00Z",
+      "probability": null,
+      "weather_concerns": null,
+      "holdreason": "",
+      "failreason": "",
+      "hashtag": "VA272",
+      "launch_service_provider": {
+        "id": 115,
+        "url": "https://ll.thespacedevs.com/2.2.0/agencies/115/",
+        "name": "Arianespace",
+        "featured": true,
+        "type": "Commercial",
+        "country_code": "FRA",
+        "abbrev": "ASA",
+        "description": "Arianespace SA is a multinational company founded in 1980 as the world's first commercial launch service provider. It undertakes the production, operation, and marketing of the Ariane programme. Their vehicles launch exclusively from French Guiana in South America.",
+        "administrator": "Interim CEO: Caroline Arnoux",
+        "founding_year": "1980",
+        "launchers": "Ariane | Vega",
+        "spacecraft": "",
+        "launch_library_url": null,
+        "total_launch_count": 329,
+        "consecutive_successful_launches": 17,
+        "successful_launches": 314,
+        "failed_launches": 15,
+        "pending_launches": 50,
+        "consecutive_successful_landings": 0,
+        "successful_landings": 0,
+        "failed_landings": 0,
+        "attempted_landings": 0,
+        "info_url": "https://www.arianespace.com",
+        "wiki_url": "https://en.wikipedia.org/wiki/Arianespace",
+        "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/arianespace_logo_20210603173752.png",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_64_lifto_image_20260213070745.jpg",
+        "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/arianespace_nation_20230530190314.jpg"
+      },
+      "rocket": {
+        "id": 170,
+        "configuration": {
+          "id": 121,
+          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/121/",
+          "name": "Ariane 62",
+          "active": true,
+          "reusable": false,
+          "description": "The Ariane 6 family is currently under development by the European Space Agency, with two variations including the Ariane 62 with two solid boosters intended for government and scientific missions.",
+          "family": "Ariane",
+          "full_name": "Ariane 62",
+          "manufacturer": {
+            "id": 1044,
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/1044/",
+            "name": "ArianeGroup",
+            "featured": false,
+            "type": "Commercial",
+            "country_code": "FRA",
+            "abbrev": "AG",
+            "description": "ArianeGroup (formerly Airbus Safran Launchers) is an aerospace company based in France. A joint venture between Airbus and Safran, the company was founded in 2015 and is headquartered in Issy-les-Moulineaux. It consists of three core arms: aerospace, defence and security.",
+            "administrator": "CEO: Christophe Bruneau",
+            "founding_year": "2015",
+            "launchers": "Ariane",
+            "spacecraft": "",
+            "launch_library_url": null,
+            "total_launch_count": 0,
+            "consecutive_successful_launches": 0,
+            "successful_launches": 0,
+            "failed_launches": 0,
+            "pending_launches": 0,
+            "consecutive_successful_landings": 0,
+            "successful_landings": 0,
+            "failed_landings": 0,
+            "attempted_landings": 0,
+            "info_url": "https://www.ariane.group/",
+            "wiki_url": "https://en.wikipedia.org/wiki/ArianeGroup",
+            "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/arianegroup_logo_20221130111224.PNG",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_on_el_image_20240708201807.jpeg",
+            "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/arianegroup_nation_20230802053255.jpg"
+          },
+          "program": [],
+          "variant": "62",
+          "alias": "",
+          "min_stage": 2,
+          "max_stage": 2,
+          "length": 63,
+          "diameter": 5.4,
+          "maiden_flight": "2024-07-09",
+          "launch_cost": "85000000",
+          "launch_mass": 530,
+          "leo_capacity": 10900,
+          "gto_capacity": 5100,
+          "to_thrust": 10370,
+          "apogee": null,
+          "vehicle_range": null,
+          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
+          "info_url": "https://www.arianespace.com/wp-content/uploads/2017/02/Ariane6_Users-Manual_February2017.pdf",
+          "wiki_url": "https://en.wikipedia.org/wiki/Ariane_6",
+          "total_launch_count": 6,
+          "consecutive_successful_launches": 6,
+          "successful_launches": 6,
+          "failed_launches": 0,
+          "pending_launches": 8,
+          "attempted_landings": 0,
+          "successful_landings": 0,
+          "failed_landings": 0,
+          "consecutive_successful_landings": 0
+        },
+        "launcher_stage": [],
+        "spacecraft_stage": null
+      },
+      "mission": {
+        "id": 5921,
+        "name": "Metop-SG B1",
+        "description": "Second of EUMETSAT's second generation of Metop weather satellites.",
+        "launch_designator": null,
+        "type": "Earth Science",
+        "orbit": {
+          "id": 17,
+          "name": "Sun-Synchronous Orbit",
+          "abbrev": "SSO"
+        },
+        "agencies": [
+          {
+            "id": 232,
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/232/",
+            "name": "European Organisation for the Exploitation of Meteorological Satellites",
+            "featured": false,
+            "type": "Multinational",
+            "country_code": "FRA,ITA,DEU,ESP,CHE,GBR,AUT,SWE,TUR,BEL,PRT,NLD,HUN,POL,BGR,SVK,DNK,CZE,ROU,NOR,HRV,FIN,GRC,EST,IRL,ISL,LVA,LTU,LUX,SVN",
+            "abbrev": "EUMETSAT",
+            "description": "The European Organisation for the Exploitation of Meteorological Satellites (EUMETSAT) is an intergovernmental organisation created through an international convention agreed by a current total of 30 European Member States.\r\n\r\nEUMETSAT's primary objective is to establish, maintain and exploit European systems of operational meteorological satellites. EUMETSAT is responsible for the launch and operation of the satellites and for delivering satellite data to end-users as well as contributing to the operational monitoring of climate and the detection of global climate changes.",
+            "administrator": null,
+            "founding_year": "1986",
+            "launchers": "",
+            "spacecraft": "",
+            "launch_library_url": null,
+            "total_launch_count": 0,
+            "consecutive_successful_launches": 0,
+            "successful_launches": 0,
+            "failed_launches": 0,
+            "pending_launches": 0,
+            "consecutive_successful_landings": 0,
+            "successful_landings": 0,
+            "failed_landings": 0,
+            "attempted_landings": 0,
+            "info_url": "https://www.eumetsat.int/",
+            "wiki_url": "https://en.wikipedia.org/wiki/EUMETSAT",
+            "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/eumetsat_logo_image_20250723121030.png",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/eumetsat_hq_image_20250723121241.jpg",
+            "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/eumetsat_social_image_20250723121041.jpg"
+          }
+        ],
+        "info_urls": [],
+        "vid_urls": []
+      },
+      "pad": {
+        "id": 67,
+        "url": "https://ll.thespacedevs.com/2.2.0/pad/67/",
+        "agency_id": 115,
+        "name": "Ariane Launch Area 4",
+        "description": "ELA-4, is a launch pad and associated facilities at the Centre Spatial Guyanais in French Guiana. The complex is composed of a launch pad with mobile gantry, an horizontal assembly building and a dedicated launch operations building. ELA-4 is operated by Arianespace as part of the Ariane 6 program.",
+        "info_url": null,
+        "wiki_url": "https://en.wikipedia.org/wiki/Guiana_Space_Centre",
+        "map_url": "https://www.google.com/maps?q=5.256319,-52.786838",
+        "latitude": "5.256319",
+        "longitude": "-52.786838",
+        "location": {
+          "id": 13,
+          "url": "https://ll.thespacedevs.com/2.2.0/location/13/",
+          "name": "Guiana Space Centre, French Guiana",
+          "country_code": "GUF",
+          "description": "The Guiana Space Centre is a European spaceport to the northwest of Kourou in French Guiana, a region of France in South America. Kourou is located at a latitude of 5°. In operation since 1968, it is a suitable location for a spaceport because of its equatorial location and open sea to the east.",
+          "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_13_20200803142412.jpg",
+          "timezone_name": "America/Cayenne",
+          "total_launch_count": 337,
+          "total_landing_count": 0
+        },
+        "country_code": "GUF",
+        "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_67_20200803143559.jpg",
+        "total_launch_count": 10,
+        "orbital_launch_attempt_count": 10
+      },
+      "infoURLs": [
+        {
+          "priority": 10,
+          "source": "arianespace.com",
+          "title": "Flight VA272 - Metop-SGB1",
+          "description": "Arianespace to launch Europe’s Metop-SGB1 weather satellite aboard Ariane 6 on 17 December 2026",
+          "feature_image": null,
+          "url": "https://www.arianespace.com/folders/flight-va272-metop-sgb1/",
+          "type": {
+            "id": 1,
+            "name": "Official Page"
+          },
+          "language": {
+            "id": 1,
+            "name": "English",
+            "code": "en"
+          }
+        },
+        {
+          "priority": 11,
+          "source": null,
+          "title": "and EUMETSAT announce the signature of a launch contract for the first Metop-SG satellites",
+          "description": "Arianespace and EUMETSAT announce the signature of a contract entrusting Arianespace with the launch of the first two Metop-SG satellites of the EUMETSAT Polar System of Second Generation (EPS-SG), plus an option for the launch of a third satellite, to be performed from the Guiana Space Center – Eur...",
+          "feature_image": null,
+          "url": "https://www.arianespace.com/press-release/arianespace-and-eumetsat-announce-signature-of-a-launch-contract-for-the-first-metop-sg-satellites/",
+          "type": null,
+          "language": null
+        }
+      ],
+      "vidURLs": [
+        {
+          "priority": 10,
+          "source": "youtube.com",
+          "publisher": "Arianespace",
+          "title": "Postponed | Flight VA272 | Metop-SGB1 | Ariane 6 | Arianespace",
+          "description": "After today's weather conditions checks completed, high-altitude wind conditions are again not in favor of a launch today. Therefore, today's Arianespace flight VA272 launch is rescheduled.\n\nThe launch is now planned on Tuesday December 22nd, 2026 at:\n\n19:36 (Washington, D.C.)\n21:36 (Kourou)\n00:36 (UTC), in the night from Tuesday December 22nd to Wednesday 23rd, 2026  \n01:36 (Paris/Berlin), in the night from Tuesday December 22nd to Wednesday 23rd, 2026  \n\n► Subscribe to our channel to keep on touch on our futur contents: https://www.youtube.com/c/arianespace/featured\n\n► Arianespace is the world’s leading satellite launch company. Founded in 1980, it provides launch services with Ariane to meet the needs of commercial and government customers.\n\n► Follow this link to discover the world...",
+          "feature_image": "https://i.ytimg.com/vi/mBuMJ2oDjbQ/maxresdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=mBuMJ2oDjbQ",
+          "type": {
+            "id": 1,
+            "name": "Official Webcast"
+          },
+          "language": {
+            "id": 1,
+            "name": "English",
+            "code": "en"
+          },
+          "start_time": "2026-12-23T00:07:00Z",
+          "end_time": null
+        },
+        {
+          "priority": 11,
+          "source": "youtube.com",
+          "publisher": "European Space Agency, ESA",
+          "title": "MetOp-SG-B1 launch on Ariane 6 (Official broadcast)",
+          "description": "UPDATE 21 December 20:50 CET: Due to unfavourable weather conditions (high-altitude wind conditions), today's launch of Arianespace flight VA272 is rescheduled.\n\nEurope’s next-generation weather satellite, MetOp-SG-B1, is set to launch aboard an Ariane 6 rocket from Europe’s Spaceport in French Guiana on 23 December 2026 (22 December at 21:36 local time). The live broadcast begins at 01:10 CET, with liftoff expected at 01:36 CET.\n\nDeveloped by ESA in partnership with @EUMETSAT1, the MetOp-SG mission will deliver advanced observations of Earth’s atmosphere and environment, supporting weather forecasting and climate monitoring.\n\nCopyright information about our videos is available here: https://www.esa.int/publications/about-us/publications/copyright",
+          "feature_image": "https://i.ytimg.com/vi/KctsOOi_jis/maxresdefault.jpg?v=6b264250",
+          "url": "https://www.youtube.com/watch?v=KctsOOi_jis",
+          "type": {
+            "id": 1,
+            "name": "Official Webcast"
+          },
+          "language": {
+            "id": 1,
+            "name": "English",
+            "code": "en"
+          },
+          "start_time": "2026-12-23T00:07:00Z",
+          "end_time": null
+        },
+        {
+          "priority": 12,
+          "source": "youtube.com",
+          "publisher": "Arianespace",
+          "title": "Report | Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace",
+          "description": "Après les vérifications des conditions météorologiques faites ce jour, il s'avère que les vents en haute altitude restent défavorables à un lancement aujourd'hui.  Le vol Arianespace VA272 de ce jour est reprogrammé.\n\nLe lancement est désormais prévu mardi 22 décembre 2026 à : \n\n19:36 (Washington, D.C.)\n21:36 (Kourou)\n00:36 (UTC), dans la nuit du mardi 22 décembre au mercredi 23 décembre 2026\n01:36 (Paris/Berlin), dans la nuit du mardi 22 décembre au mercredi 23 décembre 2026\n\n► Subscribe to our channel to keep on touch on our futur contents: https://www.youtube.com/c/arianespace/featured\n\n► Arianespace is the world’s leading satellite launch company. Founded in 1980, it provides launch services with Ariane to meet the needs of commercial and government customers.\n\n► Follow this link ...",
+          "feature_image": "https://i.ytimg.com/vi/PK3ktub36WM/maxresdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=PK3ktub36WM",
+          "type": {
+            "id": 1,
+            "name": "Official Webcast"
+          },
+          "language": {
+            "id": 4,
+            "name": "French",
+            "code": "fr"
+          },
+          "start_time": "2026-12-23T00:07:00Z",
+          "end_time": null
+        }
+      ],
+      "webcast_live": false,
+      "timeline": [
+        {
+          "type": {
+            "id": 9,
+            "abbrev": "Ignition",
+            "description": "Start of the engine ignition sequence"
+          },
+          "relative_time": "-PT7S"
+        },
+        {
+          "type": {
+            "id": 10,
+            "abbrev": "Liftoff",
+            "description": "First upwards movement of the rocket"
+          },
+          "relative_time": "P0D"
+        },
+        {
+          "type": {
+            "id": 77,
+            "abbrev": "SRB Separation",
+            "description": "The solid rocket boosters are separated from the launcher."
+          },
+          "relative_time": "PT2M15S"
+        },
+        {
+          "type": {
+            "id": 15,
+            "abbrev": "Fairing Separation",
+            "description": "Separation of the payload fairing"
+          },
+          "relative_time": "PT3M28S"
+        },
+        {
+          "type": {
+            "id": 12,
+            "abbrev": "MECO",
+            "description": "Cut-off of the main engine"
+          },
+          "relative_time": "PT7M39S"
+        },
+        {
+          "type": {
+            "id": 13,
+            "abbrev": "Stage 2 Separation",
+            "description": "Separation of the second stage from the first"
+          },
+          "relative_time": "PT7M45S"
+        },
+        {
+          "type": {
+            "id": 14,
+            "abbrev": "SES-1",
+            "description": "First start of the second engine"
+          },
+          "relative_time": "PT7M53S"
+        },
+        {
+          "type": {
+            "id": 20,
+            "abbrev": "SECO-1",
+            "description": "First cut-off of the second engine"
+          },
+          "relative_time": "PT19M31S"
+        },
+        {
+          "type": {
+            "id": 21,
+            "abbrev": "SES-2",
+            "description": "Second start of the second engine"
+          },
+          "relative_time": "PT54M30S"
+        },
+        {
+          "type": {
+            "id": 22,
+            "abbrev": "SECO-2",
+            "description": "Second cut-off of the second engine"
+          },
+          "relative_time": "PT55M18S"
+        },
+        {
+          "type": {
+            "id": 35,
+            "abbrev": "Payload Separation",
+            "description": "Final deployment of the payload from the rocket"
+          },
+          "relative_time": "PT1H4M54S"
+        },
+        {
+          "type": {
+            "id": 80,
+            "abbrev": "SES-3",
+            "description": "Third start of the second engine"
+          },
+          "relative_time": "PT1H59M"
+        },
+        {
+          "type": {
+            "id": 81,
+            "abbrev": "SECO-3",
+            "description": "Third cut-off of the second engine"
+          },
+          "relative_time": "PT1H59M18S"
+        }
+      ],
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
+      "infographic": null,
+      "program": [],
+      "orbital_launch_attempt_count": 7486,
+      "location_launch_attempt_count": 339,
+      "pad_launch_attempt_count": 11,
+      "agency_launch_attempt_count": 330,
+      "orbital_launch_attempt_count_year": 313,
+      "location_launch_attempt_count_year": 9,
+      "pad_launch_attempt_count_year": 6,
+      "agency_launch_attempt_count_year": 6,
+      "pad_turnaround": "P36DT12H45M8S",
+      "mission_patches": [
+        {
+          "id": 1359,
+          "name": "VA272 Patch",
+          "priority": 10,
+          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/va2722520patch_mission_patch_20261125091341.png",
+          "agency": {
+            "id": 115,
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/115/",
+            "name": "Arianespace",
+            "type": "Commercial"
+          }
+        }
+      ],
+      "type": "detailed"
+    },
+    {
+      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
+      "slug": "vega-c-iride-1",
+      "flightclub_url": null,
+      "r_spacex_api_id": null,
+      "name": "Vega-C | IRIDE 1",
+      "status": {
+        "id": 2,
+        "name": "To Be Determined",
+        "abbrev": "TBD",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "last_updated": "2026-12-22T15:45:10Z",
+      "updates": [
+        {
+          "id": 17152,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Reverted to NET December pending launch of Ariane 6/Metop-SG B1.",
+          "info_url": "https://x.com/Avio_Group/status/2135307713806839980",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-22T15:45:00Z"
+        },
+        {
+          "id": 17137,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Delayed to NET December 26 per new NOTAMs; TBC.",
+          "info_url": "https://forum.nasaspaceflight.com/index.php?topic=64250.msg2850497#msg2850497",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-21T19:53:00Z"
+        },
+        {
+          "id": 17057,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Tweaked T-0.",
+          "info_url": "https://x.com/Avio_Group/status/2132770413524504596",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-15T13:39:00Z"
+        },
+        {
+          "id": 17056,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/arnaud2520muller_profile_20230607144351.jpg",
+          "comment": "Setting GO",
+          "info_url": "https://www.avio.com/press-release/avio-to-launch-six-nimbus-sar-satellites-for-the-iride-program-on-december-23rd-2026-on-vega-c",
+          "created_by": "Nosu",
+          "created_on": "2026-12-15T10:07:00Z"
+        },
+        {
+          "id": 17046,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Added tentative launch time per NOTAMs.",
+          "info_url": "https://forum.nasaspaceflight.com/index.php?topic=64250.msg2848724#msg2848724",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-14T06:59:00Z"
+        },
+        {
+          "id": 16973,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "NET December 23 per air space closure notices.",
+          "info_url": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83381702",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-09T18:13:00Z"
+        },
+        {
+          "id": 16785,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/arnaud2520muller_profile_20230607144351.jpg",
+          "comment": "Targeting December 2026",
+          "info_url": "https://europeanspaceflight.com/next-vega-c-launch-edges-closer-to-christmas-day-as-satellites-arrive-late/",
+          "created_by": "Nosu",
+          "created_on": "2026-11-16T12:44:00Z"
+        },
+        {
+          "id": 3555,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/arnaud2520muller_profile_20230607144351.jpg",
+          "comment": "Adding launch NET Q4 2025",
+          "info_url": "https://newsroom.arianespace.com/arianespace-awarded-new-vega-c-launches-for-the-iride-programme/",
+          "created_by": "Nosu",
+          "created_on": "2023-03-14T17:31:28Z"
+        }
+      ],
+      "net": "2026-12-31T00:00:00Z",
+      "net_precision": {
+        "id": 7,
+        "name": "Month",
+        "abbrev": "M",
+        "description": "The T-0 is expected in the given month."
+      },
+      "window_end": "2026-12-31T00:00:00Z",
+      "window_start": "2026-12-31T00:00:00Z",
+      "probability": null,
+      "weather_concerns": null,
+      "holdreason": "",
+      "failreason": "",
+      "hashtag": "VV31",
+      "launch_service_provider": {
+        "id": 159,
+        "url": "https://ll.thespacedevs.com/2.2.0/agencies/159/",
+        "name": "Avio S.p.A",
+        "featured": true,
+        "type": "Commercial",
+        "country_code": "ITA",
+        "abbrev": "Avio",
+        "description": "Avio S.p.A. is an Italian company operating in the aerospace sector with its head office in Colleferro near Rome, Italy. Founded in 1908, it is present in Italy and abroad with different commercial offices and 10 production sites.",
+        "administrator": "CEO: Giulio Ranzo",
+        "founding_year": "1908",
+        "launchers": "Vega",
+        "spacecraft": "",
+        "launch_library_url": null,
+        "total_launch_count": 2,
+        "consecutive_successful_launches": 2,
+        "successful_launches": 2,
+        "failed_launches": 0,
+        "pending_launches": 24,
+        "consecutive_successful_landings": 0,
+        "successful_landings": 0,
+        "failed_landings": 0,
+        "attempted_landings": 0,
+        "info_url": "https://www.avio.com/",
+        "wiki_url": "https://en.wikipedia.org/wiki/Avio",
+        "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/avio2520s.p.a_logo_20221130103121.png",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
+        "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/avio_social_log_image_20250211190007.jpg"
+      },
+      "rocket": {
+        "id": 7820,
+        "configuration": {
+          "id": 127,
+          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/127/",
+          "name": "Vega-C",
+          "active": true,
+          "reusable": false,
+          "description": "Vega-C is a single-body rocket nearly 35 m high with that weighs 210 tonnes on the launch pad. As with Vega, its main elements are three solid-propellant stages, an upper stage powered by a reignitable liquid-propellant engine and a payload fairing. Vega-C's P120C first stage replaces Vega’s smaller P80 to provide a significant increase in thrust at liftoff. It is also used as boosters (2 or 4) for the Ariane 6 rocket.",
+          "family": "Vega",
+          "full_name": "Vega-C",
+          "manufacturer": {
+            "id": 159,
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/159/",
+            "name": "Avio S.p.A",
+            "featured": true,
+            "type": "Commercial",
+            "country_code": "ITA",
+            "abbrev": "Avio",
+            "description": "Avio S.p.A. is an Italian company operating in the aerospace sector with its head office in Colleferro near Rome, Italy. Founded in 1908, it is present in Italy and abroad with different commercial offices and 10 production sites.",
+            "administrator": "CEO: Giulio Ranzo",
+            "founding_year": "1908",
+            "launchers": "Vega",
+            "spacecraft": "",
+            "launch_library_url": null,
+            "total_launch_count": 2,
+            "consecutive_successful_launches": 2,
+            "successful_launches": 2,
+            "failed_launches": 0,
+            "pending_launches": 24,
+            "consecutive_successful_landings": 0,
+            "successful_landings": 0,
+            "failed_landings": 0,
+            "attempted_landings": 0,
+            "info_url": "https://www.avio.com/",
+            "wiki_url": "https://en.wikipedia.org/wiki/Avio",
+            "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/avio2520s.p.a_logo_20221130103121.png",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
+            "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/avio_social_log_image_20250211190007.jpg"
+          },
+          "program": [],
+          "variant": "",
+          "alias": "",
+          "min_stage": 4,
+          "max_stage": 4,
+          "length": 34.8,
+          "diameter": 3,
+          "maiden_flight": "2022-07-13",
+          "launch_cost": "48000000",
+          "launch_mass": 210,
+          "leo_capacity": 3300,
+          "gto_capacity": null,
+          "to_thrust": 2974,
+          "apogee": null,
+          "vehicle_range": null,
+          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
+          "info_url": "https://www.arianespace.com/vehicle/vega/",
+          "wiki_url": "https://en.wikipedia.org/wiki/Vega_(rocket)",
+          "total_launch_count": 8,
+          "consecutive_successful_launches": 6,
+          "successful_launches": 7,
+          "failed_launches": 1,
+          "pending_launches": 22,
+          "attempted_landings": 0,
+          "successful_landings": 0,
+          "failed_landings": 0,
+          "consecutive_successful_landings": 0
+        },
+        "launcher_stage": [],
+        "spacecraft_stage": null
+      },
+      "mission": {
+        "id": 6326,
+        "name": "IRIDE 1",
+        "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
+        "launch_designator": null,
+        "type": "Earth Science",
+        "orbit": {
+          "id": 8,
+          "name": "Low Earth Orbit",
+          "abbrev": "LEO"
+        },
+        "agencies": [
+          {
+            "id": 27,
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/27/",
+            "name": "European Space Agency",
+            "featured": false,
+            "type": "Multinational",
+            "country_code": "FRA,ITA,DEU,ESP,CHE,GBR,AUT,SWE,BEL,PRT,NLD,HUN,POL,DNK,CZE,ROU,NOR,FIN,GRC,EST,IRL,LUX,SVN",
+            "abbrev": "ESA",
+            "description": "The European Space Agency is an intergovernmental organisation of 22 member states. Established in 1975 and headquartered in Paris, France, ESA has a worldwide staff of about 2,000 employees.\r\n\r\nESA's space flight programme includes human spaceflight (mainly through participation in the International Space Station program); the launch and operation of unmanned exploration missions to other planets and the Moon; Earth observation, science and telecommunication; designing launch vehicles; and maintaining a major spaceport, the Guiana Space Centre at Kourou, French Guiana.",
+            "administrator": "Director General: Josef Aschbacher",
+            "founding_year": "1975",
+            "launchers": "Ariane | Vega",
+            "spacecraft": "Space Rider",
+            "launch_library_url": null,
+            "total_launch_count": 7,
+            "consecutive_successful_launches": 5,
+            "successful_launches": 6,
+            "failed_launches": 1,
+            "pending_launches": 1,
+            "consecutive_successful_landings": 0,
+            "successful_landings": 0,
+            "failed_landings": 0,
+            "attempted_landings": 0,
+            "info_url": "https://www.esa.int/",
+            "wiki_url": "https://en.wikipedia.org/wiki/European_Space_Agency",
+            "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/european2520space2520agency_logo_20221130101442.png",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/esa_patch_float_image_20250211192109.png",
+            "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/european2520space2520agency_logo_20221130101442.png"
+          },
+          {
+            "id": 36,
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/36/",
+            "name": "Italian Space Agency",
+            "featured": false,
+            "type": "Government",
+            "country_code": "ITA",
+            "abbrev": "ASI",
+            "description": null,
+            "administrator": null,
+            "founding_year": null,
+            "launchers": "",
+            "spacecraft": "",
+            "launch_library_url": null,
+            "total_launch_count": 3,
+            "consecutive_successful_launches": 3,
+            "successful_launches": 3,
+            "failed_launches": 0,
+            "pending_launches": 0,
+            "consecutive_successful_landings": 0,
+            "successful_landings": 0,
+            "failed_landings": 0,
+            "attempted_landings": 0,
+            "info_url": "https://www.asi.it/",
+            "wiki_url": "https://en.wikipedia.org/wiki/Italian_Space_Agency",
+            "logo_url": null,
+            "image_url": null,
+            "nation_url": null
+          }
+        ],
+        "info_urls": [],
+        "vid_urls": []
+      },
+      "pad": {
+        "id": 34,
+        "url": "https://ll.thespacedevs.com/2.2.0/pad/34/",
+        "agency_id": 115,
+        "name": "Ariane Launch Area 1 (ELV)",
+        "description": "ELA-1, now named Ensemble de Lancement Vega (short ELV), is a launch pad at the Centre Spatial Guyanais in French Guiana. It has been used to support launches of the Europa rocket, Ariane 1, Ariane 3, and is currently used to launch Vega rockets.",
+        "info_url": null,
+        "wiki_url": "https://en.wikipedia.org/wiki/ELA-1",
+        "map_url": "https://www.google.com/maps?q=5.236,-52.775",
+        "latitude": "5.236",
+        "longitude": "-52.775",
+        "location": {
+          "id": 13,
+          "url": "https://ll.thespacedevs.com/2.2.0/location/13/",
+          "name": "Guiana Space Centre, French Guiana",
+          "country_code": "GUF",
+          "description": "The Guiana Space Centre is a European spaceport to the northwest of Kourou in French Guiana, a region of France in South America. Kourou is located at a latitude of 5°. In operation since 1968, it is a suitable location for a spaceport because of its equatorial location and open sea to the east.",
+          "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_13_20200803142412.jpg",
+          "timezone_name": "America/Cayenne",
+          "total_launch_count": 337,
+          "total_landing_count": 0
+        },
+        "country_code": "GUF",
+        "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_34_20200803143527.jpg",
+        "total_launch_count": 56,
+        "orbital_launch_attempt_count": 56
+      },
+      "infoURLs": [],
+      "vidURLs": [],
+      "webcast_live": false,
+      "timeline": [],
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
+      "infographic": null,
+      "program": [],
+      "orbital_launch_attempt_count": 7486,
+      "location_launch_attempt_count": 339,
+      "pad_launch_attempt_count": 57,
+      "agency_launch_attempt_count": 3,
+      "orbital_launch_attempt_count_year": 313,
+      "location_launch_attempt_count_year": 9,
+      "pad_launch_attempt_count_year": 3,
+      "agency_launch_attempt_count_year": 3,
+      "pad_turnaround": "P106DT22H38M53S",
+      "mission_patches": [],
       "type": "detailed"
     },
     {
@@ -7255,7 +7470,7 @@
       "location_launch_attempt_count_year": 1,
       "pad_launch_attempt_count_year": 1,
       "agency_launch_attempt_count_year": 1,
-      "pad_turnaround": "P29D",
+      "pad_turnaround": "P33DT18H45M",
       "mission_patches": [],
       "type": "detailed"
     },
@@ -11333,15 +11548,15 @@
           }
         }
       ],
-      "orbital_launch_attempt_count": 7507,
+      "orbital_launch_attempt_count": 7508,
       "location_launch_attempt_count": 340,
       "pad_launch_attempt_count": 12,
       "agency_launch_attempt_count": 331,
-      "orbital_launch_attempt_count_year": 21,
+      "orbital_launch_attempt_count_year": 22,
       "location_launch_attempt_count_year": 1,
       "pad_launch_attempt_count_year": 1,
       "agency_launch_attempt_count_year": 1,
-      "pad_turnaround": "P67DT23H24M",
+      "pad_turnaround": "P66DT23H24M",
       "mission_patches": [],
       "type": "detailed"
     },
@@ -11641,11 +11856,11 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
       "infographic": null,
       "program": [],
-      "orbital_launch_attempt_count": 7507,
+      "orbital_launch_attempt_count": 7508,
       "location_launch_attempt_count": 941,
       "pad_launch_attempt_count": 324,
       "agency_launch_attempt_count": 773,
-      "orbital_launch_attempt_count_year": 21,
+      "orbital_launch_attempt_count_year": 22,
       "location_launch_attempt_count_year": 5,
       "pad_launch_attempt_count_year": 4,
       "agency_launch_attempt_count_year": 11,
@@ -11944,11 +12159,11 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
       "infographic": null,
       "program": [],
-      "orbital_launch_attempt_count": 7507,
+      "orbital_launch_attempt_count": 7508,
       "location_launch_attempt_count": 1143,
       "pad_launch_attempt_count": 2,
       "agency_launch_attempt_count": 773,
-      "orbital_launch_attempt_count_year": 21,
+      "orbital_launch_attempt_count_year": 22,
       "location_launch_attempt_count_year": 7,
       "pad_launch_attempt_count_year": 2,
       "agency_launch_attempt_count_year": 11,
@@ -12277,11 +12492,11 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
       "infographic": null,
       "program": [],
-      "orbital_launch_attempt_count": 7507,
+      "orbital_launch_attempt_count": 7508,
       "location_launch_attempt_count": 941,
       "pad_launch_attempt_count": 324,
       "agency_launch_attempt_count": 773,
-      "orbital_launch_attempt_count_year": 21,
+      "orbital_launch_attempt_count_year": 22,
       "location_launch_attempt_count_year": 5,
       "pad_launch_attempt_count_year": 4,
       "agency_launch_attempt_count_year": 11,
@@ -12568,11 +12783,11 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/new_glenn_on_lc_image_20240313170026.jpeg",
       "infographic": null,
       "program": [],
-      "orbital_launch_attempt_count": 7507,
+      "orbital_launch_attempt_count": 7508,
       "location_launch_attempt_count": 1143,
       "pad_launch_attempt_count": 72,
       "agency_launch_attempt_count": 42,
-      "orbital_launch_attempt_count_year": 21,
+      "orbital_launch_attempt_count_year": 22,
       "location_launch_attempt_count_year": 7,
       "pad_launch_attempt_count_year": 1,
       "agency_launch_attempt_count_year": 1,
@@ -20498,7 +20713,7 @@
         "consecutive_successful_launches": 2,
         "successful_launches": 2,
         "failed_launches": 0,
-        "pending_launches": 23,
+        "pending_launches": 24,
         "consecutive_successful_landings": 0,
         "successful_landings": 0,
         "failed_landings": 0,
@@ -20538,7 +20753,7 @@
             "consecutive_successful_launches": 2,
             "successful_launches": 2,
             "failed_launches": 0,
-            "pending_launches": 23,
+            "pending_launches": 24,
             "consecutive_successful_landings": 0,
             "successful_landings": 0,
             "failed_landings": 0,
@@ -20571,7 +20786,7 @@
           "consecutive_successful_launches": 6,
           "successful_launches": 7,
           "failed_launches": 1,
-          "pending_launches": 21,
+          "pending_launches": 22,
           "attempted_landings": 0,
           "successful_landings": 0,
           "failed_landings": 0,
@@ -20696,7 +20911,7 @@
       "location_launch_attempt_count_year": 4,
       "pad_launch_attempt_count_year": 1,
       "agency_launch_attempt_count_year": 1,
-      "pad_turnaround": "P127DT14H15M35S",
+      "pad_turnaround": "P124DT14H15M35S",
       "mission_patches": [],
       "type": "detailed"
     },
@@ -24866,7 +25081,7 @@
       "location_launch_attempt_count_year": 4,
       "pad_launch_attempt_count_year": 4,
       "agency_launch_attempt_count_year": 4,
-      "pad_turnaround": "P91D",
+      "pad_turnaround": "P122DT17H10M",
       "mission_patches": [],
       "type": "detailed"
     },
@@ -25073,7 +25288,7 @@
       "location_launch_attempt_count_year": 4,
       "pad_launch_attempt_count_year": 4,
       "agency_launch_attempt_count_year": 4,
-      "pad_turnaround": "P91D",
+      "pad_turnaround": "P122DT17H10M",
       "mission_patches": [],
       "type": "detailed"
     },
@@ -29737,7 +29952,7 @@
         "consecutive_successful_launches": 2,
         "successful_launches": 2,
         "failed_launches": 0,
-        "pending_launches": 23,
+        "pending_launches": 24,
         "consecutive_successful_landings": 0,
         "successful_landings": 0,
         "failed_landings": 0,
@@ -29777,7 +29992,7 @@
             "consecutive_successful_launches": 2,
             "successful_launches": 2,
             "failed_launches": 0,
-            "pending_launches": 23,
+            "pending_launches": 24,
             "consecutive_successful_landings": 0,
             "successful_landings": 0,
             "failed_landings": 0,
@@ -29810,7 +30025,7 @@
           "consecutive_successful_launches": 6,
           "successful_launches": 7,
           "failed_launches": 1,
-          "pending_launches": 21,
+          "pending_launches": 22,
           "attempted_landings": 0,
           "successful_landings": 0,
           "failed_landings": 0,
@@ -32926,221 +33141,6 @@
       "location_launch_attempt_count_year": 35,
       "pad_launch_attempt_count_year": 14,
       "agency_launch_attempt_count_year": 44,
-      "pad_turnaround": "P92D",
-      "mission_patches": [],
-      "type": "detailed"
-    },
-    {
-      "id": "ac02da00-6e8b-45a0-b829-09d614891e6a",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/ac02da00-6e8b-45a0-b829-09d614891e6a/",
-      "slug": "h3-22-ets-9",
-      "flightclub_url": null,
-      "r_spacex_api_id": null,
-      "name": "H3-22 | ETS-9",
-      "status": {
-        "id": 2,
-        "name": "To Be Determined",
-        "abbrev": "TBD",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-      },
-      "last_updated": "2026-12-07T17:41:21Z",
-      "updates": [
-        {
-          "id": 16957,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "NET Q3.",
-          "info_url": "https://www8.cao.go.jp/space/comittee/dai125/siryou1-3.pdf",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-12-07T17:41:00Z"
-        },
-        {
-          "id": 9469,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "Launch delayed pending mission review, new time TBD.",
-          "info_url": "https://www8.cao.go.jp/space/comittee/dai115/siryou2-3.pdf",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2024-12-10T14:11:00Z"
-        },
-        {
-          "id": 5888,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "NET late 2025.",
-          "info_url": "https://www8.cao.go.jp/space/comittee/dai108/siryou2_2.pdf",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2023-12-06T11:11:21Z"
-        }
-      ],
-      "net": "2027-09-30T00:00:00Z",
-      "net_precision": {
-        "id": 10,
-        "name": "Quarter 3",
-        "abbrev": "Q3",
-        "description": "The T-0 is expected in the third quarter of the given year."
-      },
-      "window_end": "2027-09-30T00:00:00Z",
-      "window_start": "2027-09-30T00:00:00Z",
-      "probability": null,
-      "weather_concerns": null,
-      "holdreason": "",
-      "failreason": "",
-      "hashtag": null,
-      "launch_service_provider": {
-        "id": 98,
-        "url": "https://ll.thespacedevs.com/2.2.0/agencies/98/",
-        "name": "Mitsubishi Heavy Industries",
-        "featured": false,
-        "type": "Commercial",
-        "country_code": "JPN",
-        "abbrev": "MHI",
-        "description": "Mitsubishi Heavy Industries, Ltd. is a Japanese multinational engineering, electrical equipment and electronics company headquartered in Tokyo, Japan. MHI is one of the core companies of the Mitsubishi Group.\r\n\r\nMHI's products include aerospace components, air conditioners, aircraft, automotive components, forklift trucks, hydraulic equipment, machine tools, missiles, power generation equipment, printing machines, ships and space launch vehicles. Through its defense-related activities, it is the world's 23rd-largest defense contractor measured by 2011 defense revenues and the largest based in Japan.",
-        "administrator": "President: Seiji Izumisawa",
-        "founding_year": "1884",
-        "launchers": "H-I, H-II, H-III",
-        "spacecraft": "Kounotori | HTV",
-        "launch_library_url": null,
-        "total_launch_count": 59,
-        "consecutive_successful_launches": 3,
-        "successful_launches": 57,
-        "failed_launches": 2,
-        "pending_launches": 14,
-        "consecutive_successful_landings": 0,
-        "successful_landings": 0,
-        "failed_landings": 0,
-        "attempted_landings": 0,
-        "info_url": "https://www.mhi.com/",
-        "wiki_url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
-        "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/mitsubishi2520heavy2520industries_logo_20200117065724.png",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/mitsubishi2520heavy2520industries_image_20200117065724.jpg",
-        "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/mitsubishi2520heavy2520industries_nation_20240112111043.jpg"
-      },
-      "rocket": {
-        "id": 7786,
-        "configuration": {
-          "id": 486,
-          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/486/",
-          "name": "H3-22",
-          "active": true,
-          "reusable": false,
-          "description": "The H3 Launch Vehicle is a Japanese expendable launch system.\r\nEach H3 booster configuration has a two-digit and a letter designation that indicates the features of that configuration. The first digit represents the number of LE-9 engines on the main stage, either \"2\" or \"3\". The second digit indicates the number of SRB-3 solid rocket boosters attached to the base of the rocket, and can be \"0\", \"2\" or \"4\". All layouts of solid boosters are symmetrical. The letter in the end shows the length of the payload fairing, either short \"S\" or long \"L\". For example, an H3-24L has two engines, four solid rocket boosters, and a long fairing, whereas an H3-30S has three engines, no solid rocket boosters, and a short fairing.",
-          "family": "H3",
-          "full_name": "H3-22",
-          "manufacturer": {
-            "id": 98,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/98/",
-            "name": "Mitsubishi Heavy Industries",
-            "featured": false,
-            "type": "Commercial",
-            "country_code": "JPN",
-            "abbrev": "MHI",
-            "description": "Mitsubishi Heavy Industries, Ltd. is a Japanese multinational engineering, electrical equipment and electronics company headquartered in Tokyo, Japan. MHI is one of the core companies of the Mitsubishi Group.\r\n\r\nMHI's products include aerospace components, air conditioners, aircraft, automotive components, forklift trucks, hydraulic equipment, machine tools, missiles, power generation equipment, printing machines, ships and space launch vehicles. Through its defense-related activities, it is the world's 23rd-largest defense contractor measured by 2011 defense revenues and the largest based in Japan.",
-            "administrator": "President: Seiji Izumisawa",
-            "founding_year": "1884",
-            "launchers": "H-I, H-II, H-III",
-            "spacecraft": "Kounotori | HTV",
-            "launch_library_url": null,
-            "total_launch_count": 59,
-            "consecutive_successful_launches": 3,
-            "successful_launches": 57,
-            "failed_launches": 2,
-            "pending_launches": 14,
-            "consecutive_successful_landings": 0,
-            "successful_landings": 0,
-            "failed_landings": 0,
-            "attempted_landings": 0,
-            "info_url": "https://www.mhi.com/",
-            "wiki_url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
-            "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/mitsubishi2520heavy2520industries_logo_20200117065724.png",
-            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/mitsubishi2520heavy2520industries_image_20200117065724.jpg",
-            "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/mitsubishi2520heavy2520industries_nation_20240112111043.jpg"
-          },
-          "program": [],
-          "variant": "22",
-          "alias": "",
-          "min_stage": 2,
-          "max_stage": 2,
-          "length": 63,
-          "diameter": 5.27,
-          "maiden_flight": "2023-03-07",
-          "launch_cost": "50000000",
-          "launch_mass": null,
-          "leo_capacity": null,
-          "gto_capacity": 5400,
-          "to_thrust": 7542,
-          "apogee": null,
-          "vehicle_range": null,
-          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-22_liftoff__image_20251028183835.jpg",
-          "info_url": "https://global.jaxa.jp/press/2015/07/20150702_h3.html",
-          "wiki_url": "https://en.wikipedia.org/wiki/H3_(rocket)",
-          "total_launch_count": 7,
-          "consecutive_successful_launches": 1,
-          "successful_launches": 5,
-          "failed_launches": 2,
-          "pending_launches": 3,
-          "attempted_landings": 0,
-          "successful_landings": 0,
-          "failed_landings": 0,
-          "consecutive_successful_landings": 0
-        },
-        "launcher_stage": [],
-        "spacecraft_stage": null
-      },
-      "mission": {
-        "id": 6303,
-        "name": "ETS-9",
-        "description": "The Engineering Test Satellite 9 (ETS-9) is a JAXA project aimed to develop an advanced satellite bus, or common model, for various high-throughput satellites (HTS) for communications. \r\n\r\nThe new satellite bus by Mitsubishi Electric will focus specifically on advanced communication needs:\r\n- Up to 25kW of power to support HTS communications\r\n- Light mass, all-electric bus system achieved with 6kW high-power Hall thrusters (Japan-made).\r\n- High-power Hall thrusters significantly shorten delivery of orbiting satellite compared to other manufacturer’s 4.5kW-class electric-propulsion bus systems\r\n- The first Japanese geostationary satellite equipped with GPS receivers (Japan-made) for laborsaving autonomous orbital transfer and orbital maneuvering.",
-        "launch_designator": null,
-        "type": "Communications",
-        "orbit": {
-          "id": 2,
-          "name": "Geostationary Transfer Orbit",
-          "abbrev": "GTO"
-        },
-        "agencies": [],
-        "info_urls": [],
-        "vid_urls": []
-      },
-      "pad": {
-        "id": 209,
-        "url": "https://ll.thespacedevs.com/2.2.0/pad/209/",
-        "agency_id": 37,
-        "name": "Yoshinobu Launch Complex LP-2",
-        "description": "",
-        "info_url": null,
-        "wiki_url": "https://en.wikipedia.org/wiki/Yoshinobu_Launch_Complex",
-        "map_url": "https://www.google.com/maps?q=30.400938,130.97564",
-        "latitude": "30.400938",
-        "longitude": "130.97564",
-        "location": {
-          "id": 26,
-          "url": "https://ll.thespacedevs.com/2.2.0/location/26/",
-          "name": "Tanegashima Space Center, Japan",
-          "country_code": "JPN",
-          "description": "The Tanegashima Space Center is the largest rocket-launch complex in Japan. It is located on the southeastern tip of Tanegashima, an island located south of Kyushu, an island and region and Japan. It was established in 1969 when the National Space Development Agency of Japan (NASDA) was formed, and is now run by JAXA. The activities that take place at TNSC include assembly, testing, launching, and tracking satellites, as well as rocket engine firing tests.",
-          "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_26_20200803142507.jpg",
-          "timezone_name": "Asia/Tokyo",
-          "total_launch_count": 100,
-          "total_landing_count": 0
-        },
-        "country_code": "JPN",
-        "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_yoshinobu_launch_complex_lp-2_20230707124715.jpg",
-        "total_launch_count": 19,
-        "orbital_launch_attempt_count": 19
-      },
-      "infoURLs": [],
-      "vidURLs": [],
-      "webcast_live": false,
-      "timeline": [],
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-22_liftoff__image_20251028183835.jpg",
-      "infographic": null,
-      "program": [],
-      "orbital_launch_attempt_count": 7571,
-      "location_launch_attempt_count": 105,
-      "pad_launch_attempt_count": 24,
-      "agency_launch_attempt_count": 64,
-      "orbital_launch_attempt_count_year": 85,
-      "location_launch_attempt_count_year": 5,
-      "pad_launch_attempt_count_year": 5,
-      "agency_launch_attempt_count_year": 5,
       "pad_turnaround": "P92D",
       "mission_patches": [],
       "type": "detailed"
