@@ -7,17 +7,8 @@
     "missionType": "Interstellar Probe",
     "ra": 259.04454166666665,
     "dec": 12.036444444444445,
-    "date": "2026-12-23T06:21:59.043Z",
-    "dsnSignal": {
-      "id": "-31",
-      "name": "VGR1",
-      "upSignal": false,
-      "downSignal": true,
-      "dataRate": 160,
-      "power": -160,
-      "frequency": 0
-    },
-    "status": "DOWNLINK ACTIVE"
+    "date": "2026-12-23T14:09:55.172Z",
+    "status": "AWAITING SIGNAL"
   },
   {
     "name": "Voyager 2",
@@ -27,17 +18,8 @@
     "missionType": "Interstellar Probe",
     "ra": 302.82208333333335,
     "dec": -59.44172222222222,
-    "date": "2026-12-23T06:21:59.638Z",
-    "dsnSignal": {
-      "id": "-32",
-      "name": "VGR2",
-      "upSignal": false,
-      "downSignal": true,
-      "dataRate": 160,
-      "power": -160,
-      "frequency": 0
-    },
-    "status": "DOWNLINK ACTIVE"
+    "date": "2026-12-23T14:09:55.803Z",
+    "status": "AWAITING SIGNAL"
   },
   {
     "name": "New Horizons",
@@ -47,8 +29,17 @@
     "missionType": "Pluto/Kuiper Belt",
     "ra": 289.53541666666666,
     "dec": -20.236444444444444,
-    "date": "2026-12-23T06:22:00.244Z",
-    "status": "AWAITING SIGNAL"
+    "date": "2026-12-23T14:09:56.438Z",
+    "dsnSignal": {
+      "id": "-98",
+      "name": "NHPC",
+      "upSignal": false,
+      "downSignal": true,
+      "dataRate": 0,
+      "power": -160,
+      "frequency": 0
+    },
+    "status": "DOWNLINK ACTIVE"
   },
   {
     "name": "James Webb",
@@ -58,7 +49,7 @@
     "missionType": "Space Telescope",
     "ra": 81.83816666666668,
     "dec": 11.6015,
-    "date": "2026-12-23T06:22:00.851Z",
+    "date": "2026-12-23T14:09:57.072Z",
     "status": "AWAITING SIGNAL"
   },
   {
@@ -69,7 +60,7 @@
     "missionType": "Heliophysics",
     "ra": 286.95758333333333,
     "dec": -23.62063888888889,
-    "date": "2026-12-23T06:22:01.504Z",
+    "date": "2026-12-23T14:09:57.701Z",
     "status": "AWAITING SIGNAL"
   }
 ]
