@@ -1,47 +1,125 @@
 {
-  "generated_at": "2026-12-14T03:45:55.330Z",
+  "generated_at": "2026-12-24T06:03:23.922Z",
   "daily_summary": {
-    "headline": "Routine Launches Dominate the Day",
+    "headline": "SpaceX and Long March Launches Highlight December 24th",
     "top_events": [
       {
         "rank": 1,
-        "title": "Long March 12 | SatNet LEO Group TBD",
-        "description": "Launch of a batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation.",
+        "title": "SpaceX Falcon 9 Block 5 Launch",
+        "description": "SpaceX is launching a batch of 27 Starlink satellites into Low Earth Orbit using the Falcon 9 Block 5 rocket. This mission supports the expansion of the Starlink internet constellation.",
         "importance": 5,
-        "date": "2026-12-14T07:25:00Z",
+        "date": "2026-12-24T19:47:00Z",
         "type": "launch",
-        "action": "Watch live stream"
+        "action": "Watch live stream for real-time coverage."
       },
       {
         "rank": 2,
-        "title": "Electron | BlackSky Gen-3 6",
-        "description": "Launch of the 6th BlackSky Gen-3 high resolution Earth-imaging satellite.",
+        "title": "Long March 2C Launch",
+        "description": "China's Long March 2C rocket is set to launch an unknown payload, likely reconnaissance satellites, from the Xichang Satellite Launch Center.",
         "importance": 5,
-        "date": "2026-12-14T12:00:00Z",
+        "date": "2026-12-24T14:25:00Z",
         "type": "launch",
-        "action": "Watch live stream"
+        "action": "Watch live stream for real-time coverage."
       },
       {
         "rank": 3,
-        "title": "HASTE | Blizzard",
-        "description": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program.",
-        "importance": 5,
-        "date": "2026-12-14T17:30:00Z",
-        "type": "launch",
-        "action": "Watch live stream"
+        "title": "Aurora Viewing Opportunity",
+        "description": "A minor geomagnetic storm (G1) may produce auroras visible at high latitudes. Best viewing at 65°+ latitude.",
+        "importance": 4,
+        "date": "2026-12-24T06:00:00Z",
+        "type": "aurora",
+        "action": "Check local conditions and head to dark areas for best viewing."
       }
     ],
     "statistics": {
       "total_launches_this_week": 5,
       "crewed_missions": 0,
       "historic_events": 0,
-      "aurora_opportunities": 0
+      "aurora_opportunities": 1
     }
   },
   "alerts": [],
   "aurora_insights": {
-    "opportunities": [],
-    "best_window": null,
+    "opportunities": [
+      {
+        "date": "2026-12-24T06:00:00",
+        "max_kp": 4.67,
+        "storm_level": "G1",
+        "probability": "Low (30-50%)",
+        "time_window": {
+          "start": "2026-12-24T06:00:00",
+          "end": "2026-12-24T06:00:00"
+        },
+        "duration_hours": 0,
+        "recommendation": "Possible aurora at high latitudes. Best for northern locations (65°+). Worth checking if conditions are optimal."
+      },
+      {
+        "date": "2026-12-24T09:00:00",
+        "max_kp": 4.33,
+        "storm_level": "G0 (Quiet)",
+        "probability": "Low (30-50%)",
+        "time_window": {
+          "start": "2026-12-24T09:00:00",
+          "end": "2026-12-24T09:00:00"
+        },
+        "duration_hours": 0,
+        "recommendation": "Possible aurora at high latitudes. Best for northern locations (65°+). Worth checking if conditions are optimal."
+      },
+      {
+        "date": "2026-12-24T18:00:00",
+        "max_kp": 4.33,
+        "storm_level": "G0 (Quiet)",
+        "probability": "Low (30-50%)",
+        "time_window": {
+          "start": "2026-12-24T18:00:00",
+          "end": "2026-12-24T18:00:00"
+        },
+        "duration_hours": 0,
+        "recommendation": "Possible aurora at high latitudes. Best for northern locations (65°+). Worth checking if conditions are optimal."
+      },
+      {
+        "date": "2026-12-24T21:00:00",
+        "max_kp": 4.33,
+        "storm_level": "G0 (Quiet)",
+        "probability": "Low (30-50%)",
+        "time_window": {
+          "start": "2026-12-24T21:00:00",
+          "end": "2026-12-24T21:00:00"
+        },
+        "duration_hours": 0,
+        "recommendation": "Possible aurora at high latitudes. Best for northern locations (65°+). Worth checking if conditions are optimal."
+      },
+      {
+        "date": "2026-12-24T12:00:00",
+        "max_kp": 4,
+        "storm_level": "G0 (Quiet)",
+        "probability": "Low (30-50%)",
+        "time_window": {
+          "start": "2026-12-24T12:00:00",
+          "end": "2026-12-24T12:00:00"
+        },
+        "duration_hours": 0,
+        "recommendation": "Possible aurora at high latitudes. Best for northern locations (65°+). Worth checking if conditions are optimal."
+      },
+      {
+        "date": "2026-12-24T15:00:00",
+        "max_kp": 4,
+        "storm_level": "G0 (Quiet)",
+        "probability": "Low (30-50%)",
+        "time_window": {
+          "start": "2026-12-24T15:00:00",
+          "end": "2026-12-24T15:00:00"
+        },
+        "duration_hours": 0,
+        "recommendation": "Possible aurora at high latitudes. Best for northern locations (65°+). Worth checking if conditions are optimal."
+      }
+    ],
+    "best_window": {
+      "date": "2026-12-24T06:00:00",
+      "time": "06:00-06:00 UTC",
+      "kp": 4.67,
+      "visibility_range": "Above 65° latitude"
+    },
     "total_viewing_hours": 0
   },
   "special_events": [],
@@ -50,6 +128,6 @@
     "total_launches_analyzed": 5,
     "total_aurora_entries_analyzed": 23,
     "processing_time_seconds": 0,
-    "iterations": 6
+    "iterations": 4
   }
 }
