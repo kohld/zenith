@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:01:25.824Z",
+  "updatedAt": "2026-12-24T02:51:30.210Z",
   "launches": [
     {
       "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
@@ -14,7 +14,7 @@
         "abbrev": "Success",
         "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
       },
-      "last_updated": "2026-12-23T06:46:06Z",
+      "last_updated": "2026-12-23T23:38:57Z",
       "updates": [
         {
           "id": 17164,
@@ -498,11 +498,11 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
       "infographic": null,
       "program": [],
-      "orbital_launch_attempt_count": 7476,
+      "orbital_launch_attempt_count": 7475,
       "location_launch_attempt_count": 90,
       "pad_launch_attempt_count": 43,
       "agency_launch_attempt_count": 104,
-      "orbital_launch_attempt_count_year": 303,
+      "orbital_launch_attempt_count_year": 302,
       "location_launch_attempt_count_year": 21,
       "pad_launch_attempt_count_year": 9,
       "agency_launch_attempt_count_year": 25,
@@ -524,6 +524,205 @@
       "type": "detailed"
     },
     {
+      "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/113d7d42-1e9d-4431-87a7-ccdf61580f4e/",
+      "slug": "long-march-2c-unknown-payload",
+      "flightclub_url": null,
+      "r_spacex_api_id": null,
+      "name": "Long March 2C | Unknown Payload",
+      "status": {
+        "id": 1,
+        "name": "Go for Launch",
+        "abbrev": "Go",
+        "description": "Current T-0 confirmed by official or reliable sources."
+      },
+      "last_updated": "2026-12-17T19:06:47Z",
+      "updates": [
+        {
+          "id": 17081,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Added launch per NOTAMs; Payload and launch vehicle identities uncertain, probably with Yaogan 51 series of reconnaissance satellites.",
+          "info_url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2849502#msg2849502",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-17T19:06:00Z"
+        }
+      ],
+      "net": "2026-12-24T14:25:00Z",
+      "net_precision": {
+        "id": 2,
+        "name": "Hour",
+        "abbrev": "HR",
+        "description": "The T-0 is accurate to the hour."
+      },
+      "window_end": "2026-12-24T14:46:00Z",
+      "window_start": "2026-12-24T14:21:00Z",
+      "probability": null,
+      "weather_concerns": null,
+      "holdreason": "",
+      "failreason": "",
+      "hashtag": null,
+      "launch_service_provider": {
+        "id": 88,
+        "url": "https://ll.thespacedevs.com/2.2.0/agencies/88/",
+        "name": "China Aerospace Science and Technology Corporation",
+        "featured": true,
+        "type": "Government",
+        "country_code": "CHN",
+        "abbrev": "CASC",
+        "description": "The China Aerospace Science and Technology Corporation (CASC) is the main contractor for the Chinese space program. It is state-owned and has a number of subordinate entities which design, develop and manufacture a range of spacecraft, launch vehicles, strategic and tactical missile systems, and ground equipment. It was officially established in July 1999 as part of a Chinese government reform drive, having previously been one part of the former China Aerospace Corporation. Various incarnations of the program date back to 1956.",
+        "administrator": "Chairman & President: Lei Fanpei",
+        "founding_year": "1999",
+        "launchers": "Long March",
+        "spacecraft": "",
+        "launch_library_url": null,
+        "total_launch_count": 635,
+        "consecutive_successful_launches": 26,
+        "successful_launches": 619,
+        "failed_launches": 16,
+        "pending_launches": 8,
+        "consecutive_successful_landings": 1,
+        "successful_landings": 1,
+        "failed_landings": 1,
+        "attempted_landings": 2,
+        "info_url": "https://english.spacechina.com/",
+        "wiki_url": "https://en.wikipedia.org/wiki/China_Aerospace_Science_and_Technology_Corporation",
+        "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_logo_20220826093937.png",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_image_20191228094408.jpeg",
+        "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_nation_20230604193716.png"
+      },
+      "rocket": {
+        "id": 9329,
+        "configuration": {
+          "id": 61,
+          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/61/",
+          "name": "Long March 2C",
+          "active": true,
+          "reusable": false,
+          "description": "The Long March 2C is a family of expendable launch vehicles made and operated by China. It is a two stage launch vehicle with storable propellants, consisting of Nitrogen Tetroxide and Unsymmetrical Dimethylhydrazine.",
+          "family": "Long March",
+          "full_name": "Long March 2C",
+          "manufacturer": {
+            "id": 88,
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/88/",
+            "name": "China Aerospace Science and Technology Corporation",
+            "featured": true,
+            "type": "Government",
+            "country_code": "CHN",
+            "abbrev": "CASC",
+            "description": "The China Aerospace Science and Technology Corporation (CASC) is the main contractor for the Chinese space program. It is state-owned and has a number of subordinate entities which design, develop and manufacture a range of spacecraft, launch vehicles, strategic and tactical missile systems, and ground equipment. It was officially established in July 1999 as part of a Chinese government reform drive, having previously been one part of the former China Aerospace Corporation. Various incarnations of the program date back to 1956.",
+            "administrator": "Chairman & President: Lei Fanpei",
+            "founding_year": "1999",
+            "launchers": "Long March",
+            "spacecraft": "",
+            "launch_library_url": null,
+            "total_launch_count": 635,
+            "consecutive_successful_launches": 26,
+            "successful_launches": 619,
+            "failed_launches": 16,
+            "pending_launches": 8,
+            "consecutive_successful_landings": 1,
+            "successful_landings": 1,
+            "failed_landings": 1,
+            "attempted_landings": 2,
+            "info_url": "https://english.spacechina.com/",
+            "wiki_url": "https://en.wikipedia.org/wiki/China_Aerospace_Science_and_Technology_Corporation",
+            "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_logo_20220826093937.png",
+            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_image_20191228094408.jpeg",
+            "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_nation_20230604193716.png"
+          },
+          "program": [],
+          "variant": "C",
+          "alias": "",
+          "min_stage": 2,
+          "max_stage": 2,
+          "length": 42,
+          "diameter": 3.35,
+          "maiden_flight": "1982-09-09",
+          "launch_cost": null,
+          "launch_mass": 233,
+          "leo_capacity": 3850,
+          "gto_capacity": null,
+          "to_thrust": null,
+          "apogee": null,
+          "vehicle_range": null,
+          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_2_image_20230803100234.jpeg",
+          "info_url": null,
+          "wiki_url": "https://en.wikipedia.org/wiki/Long_March_2C",
+          "total_launch_count": 67,
+          "consecutive_successful_launches": 45,
+          "successful_launches": 66,
+          "failed_launches": 1,
+          "pending_launches": 1,
+          "attempted_landings": 0,
+          "successful_landings": 0,
+          "failed_landings": 0,
+          "consecutive_successful_landings": 0
+        },
+        "launcher_stage": [],
+        "spacecraft_stage": null
+      },
+      "mission": {
+        "id": 7929,
+        "name": "Unknown Payload",
+        "description": "Details TBD.",
+        "launch_designator": null,
+        "type": "Unknown",
+        "orbit": {
+          "id": 25,
+          "name": "Unknown",
+          "abbrev": "N/A"
+        },
+        "agencies": [],
+        "info_urls": [],
+        "vid_urls": []
+      },
+      "pad": {
+        "id": 66,
+        "url": "https://ll.thespacedevs.com/2.2.0/pad/66/",
+        "agency_id": 17,
+        "name": "Launch Complex 3 (LC-3/LA-1)",
+        "description": "",
+        "info_url": null,
+        "wiki_url": "https://en.wikipedia.org/wiki/Xichang_Satellite_Launch_Center",
+        "map_url": "https://www.google.com/maps?q=28.247059,102.029008",
+        "latitude": "28.247059",
+        "longitude": "102.029008",
+        "location": {
+          "id": 16,
+          "url": "https://ll.thespacedevs.com/2.2.0/location/16/",
+          "name": "Xichang Satellite Launch Center, People's Republic of China",
+          "country_code": "CHN",
+          "description": "The Xichang Satellite Launch Center is a spaceport in China. It is located in Zeyuan Town, northwest of Xichang, Liangshan Yi Autonomous Prefecture in Sichuan.",
+          "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_16_20200803142513.jpg",
+          "timezone_name": "Asia/Shanghai",
+          "total_launch_count": 244,
+          "total_landing_count": 0
+        },
+        "country_code": "CHN",
+        "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_66_20200803143611.jpg",
+        "total_launch_count": 110,
+        "orbital_launch_attempt_count": 110
+      },
+      "infoURLs": [],
+      "vidURLs": [],
+      "webcast_live": false,
+      "timeline": [],
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_2_image_20230803100234.jpeg",
+      "infographic": null,
+      "program": [],
+      "orbital_launch_attempt_count": 7478,
+      "location_launch_attempt_count": 245,
+      "pad_launch_attempt_count": 111,
+      "agency_launch_attempt_count": 636,
+      "orbital_launch_attempt_count_year": 305,
+      "location_launch_attempt_count_year": 9,
+      "pad_launch_attempt_count_year": 6,
+      "agency_launch_attempt_count_year": 66,
+      "pad_turnaround": "P28DT4H47M",
+      "mission_patches": [],
+      "type": "detailed"
+    },
+    {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
       "url": "https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
       "slug": "falcon-9-block-5-starlink-group-15-21",
@@ -536,8 +735,32 @@
         "abbrev": "Go",
         "description": "Current T-0 confirmed by official or reliable sources."
       },
-      "last_updated": "2026-12-23T21:08:21Z",
+      "last_updated": "2026-12-24T00:17:43Z",
       "updates": [
+        {
+          "id": 17172,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Now targeting Dec 24 at 19:47 UTC",
+          "info_url": "https://www.spacex.com/launches/sl-15-21",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-24T00:15:00Z"
+        },
+        {
+          "id": 17171,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Hold due to aircraft in range.",
+          "info_url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-23T23:09:00Z"
+        },
+        {
+          "id": 17170,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Now targeting Dec 23 at 23:08 UTC",
+          "info_url": "https://www.spacex.com/launches/sl-15-21",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-23T22:02:00Z"
+        },
         {
           "id": 17168,
           "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
@@ -643,15 +866,15 @@
           "created_on": "2026-10-19T17:19:00Z"
         }
       ],
-      "net": "2026-12-23T22:49:25Z",
+      "net": "2026-12-24T19:47:00Z",
       "net_precision": {
-        "id": 0,
-        "name": "Second",
-        "abbrev": "SEC",
-        "description": "The T-0 is accurate to the second."
+        "id": 1,
+        "name": "Minute",
+        "abbrev": "MIN",
+        "description": "The T-0 is accurate to the minute."
       },
-      "window_end": "2026-12-24T00:02:00Z",
-      "window_start": "2026-12-23T20:02:00Z",
+      "window_end": "2026-12-24T23:47:00Z",
+      "window_start": "2026-12-24T19:47:00Z",
       "probability": null,
       "weather_concerns": null,
       "holdreason": "",
@@ -875,7 +1098,7 @@
               }
             },
             "previous_flight_date": "2026-12-07T15:50:00Z",
-            "turn_around_time_days": 16,
+            "turn_around_time_days": 17,
             "previous_flight": {
               "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
               "name": "Falcon 9 Block 5 | OneWeb 21"
@@ -975,88 +1198,7 @@
           }
         }
       ],
-      "vidURLs": [
-        {
-          "priority": 8,
-          "source": "youtube.com",
-          "publisher": "SPACE AFFAIRS",
-          "title": "GO! - SpaceX - Falcon 9 - Starlink 15-21 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
-          "description": "Launch Date: December 23, 2026\nLaunch Time:  2:49 p.m. PST, 2249 UTC, 23:49 CET\nLaunch Window: Open until 4:02 p.m. PST\nLaunch Site: SLC-4E - Vandenberg Space Force Base, California\nTargeted Orbit: Low Earth Orbit (LEO)\nLaunch Inclination: Southeast\nLaunch Status: Scheduled and announced\n\nMission: Starlink Group 15-21\nLaunch Provider: SpaceX\nLauncher System: Falcon 9 (Booster 1081 - Turnaround time 24 days)\nFlight for the Booster: 30\nPrevious Flights of the Booster: 29 - Crew 7, CRS-29, PACE, Transporter 10, EarthCARE, NROL-186, Transporter 13, TRACERS, NROL-48, CSG-3, USSF-153, USF-481, USSF-266, and 16 Starlink launches\nDroneship: Of Course I Still Love You (OCISLY)\n\nPrice: $74 million (without payload)\nDiameter: 3,7 m\nHeight: 70 meters\nPayload to Orbit: 22,800 LEO / 8,300 GTO\nLift-...",
-          "feature_image": "https://i.ytimg.com/vi/z9uME3O2xHk/maxresdefault.jpg?v=6adb1be1",
-          "url": "https://www.youtube.com/watch?v=z9uME3O2xHk",
-          "type": {
-            "id": 4,
-            "name": "Unofficial Re-stream"
-          },
-          "language": {
-            "id": 1,
-            "name": "English",
-            "code": "en"
-          },
-          "start_time": "2026-12-23T22:36:00Z",
-          "end_time": null
-        },
-        {
-          "priority": 9,
-          "source": "youtube.com",
-          "publisher": "Spaceflight Now",
-          "title": "SpaceX Falcon 9 rocket launches from California with 27 Starlink satellites",
-          "description": "Watch live coverage as SpaceX launches a Falcon 9 rocket from California with 27 satellites for the company's Starlink space-based internet service. Liftoff from Space Launch Complex 4E (SLC-4E) at Vandenberg Space Force Base is scheduled for Wednesday, December 23, 2026, at 2:49 p.m. PST (5:49 p.m. EST / 2249 UTC).\n\nThe first-stage booster, serial number B1095, launching for a 10th time, will land on the drone ship 'Of Course I Still Love You' nearly 8.5 minutes into the flight.\n\nThe Starlink 15-21 mission will take a southeasterly trajectory upon departure from Vandenberg. \n\nLive coverage with commentary will start about 30 minutes prior to launch.\n\nVideos like this are made possible by the support of our members. Join this channel to get access to perks:\nhttps://www.youtube.com/cha...",
-          "feature_image": "https://i.ytimg.com/vi/tPTZZkW_K4Y/maxresdefault.jpg?v=6b2b0fa3",
-          "url": "https://www.youtube.com/watch?v=tPTZZkW_K4Y",
-          "type": {
-            "id": 3,
-            "name": "Unofficial Webcast"
-          },
-          "language": {
-            "id": 1,
-            "name": "English",
-            "code": "en"
-          },
-          "start_time": "2026-12-23T22:19:00Z",
-          "end_time": null
-        },
-        {
-          "priority": 10,
-          "source": "x.com",
-          "publisher": "SpaceX",
-          "title": "Starlink Mission",
-          "description": "Livestream on X",
-          "feature_image": "https://pbs.twimg.com/media/HY9kMdcWMAAhmbs.jpg",
-          "url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP",
-          "type": {
-            "id": 1,
-            "name": "Official Webcast"
-          },
-          "language": {
-            "id": 1,
-            "name": "English",
-            "code": "en"
-          },
-          "start_time": "2026-12-23T22:39:00Z",
-          "end_time": null
-        },
-        {
-          "priority": 11,
-          "source": "youtube.com",
-          "publisher": "The Space Devs",
-          "title": "SpaceX Starlink Group 15-21",
-          "description": "On Wednesday December 23, 2026 at 22:49 UTC, SpaceX plans to launch the Starlink Group 15-21 mission with a Falcon 9 Block 5 from Space Launch Complex 4E at Vandenberg SFB, CA, USA.\n\nDescription generated from the Launch Library 2 API.\n——————————————————————\nObject in the Launch Library 2 API: https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/\nRelated news in the Spaceflight News API: https://api.spaceflightnewsapi.net/v4/articles/?launch=3cdb9dee-b5cb-406c-bbd1-06a219930fb7\n——————————————————————\n\nRehosted on YouTube by The Space Devs.\nSupport our work on https://www.patreon.com/TheSpaceDevs\n——————————————————————\nWebsite: https://thespacedevs.com\nX: https://x.com/thespacedevs\nDiscord: https://discord.com/invite/p7ntkNA\n——————————————————————\n\nOriginal v...",
-          "feature_image": "https://i.ytimg.com/vi/Rz3I3dsrDwM/hqdefault.jpg?v=6b2bdaec",
-          "url": "https://www.youtube.com/watch?v=Rz3I3dsrDwM",
-          "type": {
-            "id": 4,
-            "name": "Unofficial Re-stream"
-          },
-          "language": {
-            "id": 1,
-            "name": "English",
-            "code": "en"
-          },
-          "start_time": "2026-12-23T22:39:00Z",
-          "end_time": null
-        }
-      ],
+      "vidURLs": [],
       "webcast_live": false,
       "timeline": [
         {
@@ -1285,15 +1427,15 @@
           }
         }
       ],
-      "orbital_launch_attempt_count": 7476,
+      "orbital_launch_attempt_count": 7477,
       "location_launch_attempt_count": 934,
       "pad_launch_attempt_count": 318,
       "agency_launch_attempt_count": 760,
-      "orbital_launch_attempt_count_year": 303,
+      "orbital_launch_attempt_count_year": 304,
       "location_launch_attempt_count_year": 82,
       "pad_launch_attempt_count_year": 80,
       "agency_launch_attempt_count_year": 141,
-      "pad_turnaround": "P6DT16H30M9S",
+      "pad_turnaround": "P7DT13H27M44S",
       "mission_patches": [
         {
           "id": 7,
@@ -1308,205 +1450,6 @@
           }
         }
       ],
-      "type": "detailed"
-    },
-    {
-      "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/113d7d42-1e9d-4431-87a7-ccdf61580f4e/",
-      "slug": "long-march-2c-unknown-payload",
-      "flightclub_url": null,
-      "r_spacex_api_id": null,
-      "name": "Long March 2C | Unknown Payload",
-      "status": {
-        "id": 1,
-        "name": "Go for Launch",
-        "abbrev": "Go",
-        "description": "Current T-0 confirmed by official or reliable sources."
-      },
-      "last_updated": "2026-12-17T19:06:47Z",
-      "updates": [
-        {
-          "id": 17081,
-          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
-          "comment": "Added launch per NOTAMs; Payload and launch vehicle identities uncertain, probably with Yaogan 51 series of reconnaissance satellites.",
-          "info_url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2849502#msg2849502",
-          "created_by": "Cosmic_Penguin",
-          "created_on": "2026-12-17T19:06:00Z"
-        }
-      ],
-      "net": "2026-12-24T14:25:00Z",
-      "net_precision": {
-        "id": 2,
-        "name": "Hour",
-        "abbrev": "HR",
-        "description": "The T-0 is accurate to the hour."
-      },
-      "window_end": "2026-12-24T14:46:00Z",
-      "window_start": "2026-12-24T14:21:00Z",
-      "probability": null,
-      "weather_concerns": null,
-      "holdreason": "",
-      "failreason": "",
-      "hashtag": null,
-      "launch_service_provider": {
-        "id": 88,
-        "url": "https://ll.thespacedevs.com/2.2.0/agencies/88/",
-        "name": "China Aerospace Science and Technology Corporation",
-        "featured": true,
-        "type": "Government",
-        "country_code": "CHN",
-        "abbrev": "CASC",
-        "description": "The China Aerospace Science and Technology Corporation (CASC) is the main contractor for the Chinese space program. It is state-owned and has a number of subordinate entities which design, develop and manufacture a range of spacecraft, launch vehicles, strategic and tactical missile systems, and ground equipment. It was officially established in July 1999 as part of a Chinese government reform drive, having previously been one part of the former China Aerospace Corporation. Various incarnations of the program date back to 1956.",
-        "administrator": "Chairman & President: Lei Fanpei",
-        "founding_year": "1999",
-        "launchers": "Long March",
-        "spacecraft": "",
-        "launch_library_url": null,
-        "total_launch_count": 635,
-        "consecutive_successful_launches": 26,
-        "successful_launches": 619,
-        "failed_launches": 16,
-        "pending_launches": 8,
-        "consecutive_successful_landings": 1,
-        "successful_landings": 1,
-        "failed_landings": 1,
-        "attempted_landings": 2,
-        "info_url": "https://english.spacechina.com/",
-        "wiki_url": "https://en.wikipedia.org/wiki/China_Aerospace_Science_and_Technology_Corporation",
-        "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_logo_20220826093937.png",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_image_20191228094408.jpeg",
-        "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_nation_20230604193716.png"
-      },
-      "rocket": {
-        "id": 9329,
-        "configuration": {
-          "id": 61,
-          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/61/",
-          "name": "Long March 2C",
-          "active": true,
-          "reusable": false,
-          "description": "The Long March 2C is a family of expendable launch vehicles made and operated by China. It is a two stage launch vehicle with storable propellants, consisting of Nitrogen Tetroxide and Unsymmetrical Dimethylhydrazine.",
-          "family": "Long March",
-          "full_name": "Long March 2C",
-          "manufacturer": {
-            "id": 88,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/88/",
-            "name": "China Aerospace Science and Technology Corporation",
-            "featured": true,
-            "type": "Government",
-            "country_code": "CHN",
-            "abbrev": "CASC",
-            "description": "The China Aerospace Science and Technology Corporation (CASC) is the main contractor for the Chinese space program. It is state-owned and has a number of subordinate entities which design, develop and manufacture a range of spacecraft, launch vehicles, strategic and tactical missile systems, and ground equipment. It was officially established in July 1999 as part of a Chinese government reform drive, having previously been one part of the former China Aerospace Corporation. Various incarnations of the program date back to 1956.",
-            "administrator": "Chairman & President: Lei Fanpei",
-            "founding_year": "1999",
-            "launchers": "Long March",
-            "spacecraft": "",
-            "launch_library_url": null,
-            "total_launch_count": 635,
-            "consecutive_successful_launches": 26,
-            "successful_launches": 619,
-            "failed_launches": 16,
-            "pending_launches": 8,
-            "consecutive_successful_landings": 1,
-            "successful_landings": 1,
-            "failed_landings": 1,
-            "attempted_landings": 2,
-            "info_url": "https://english.spacechina.com/",
-            "wiki_url": "https://en.wikipedia.org/wiki/China_Aerospace_Science_and_Technology_Corporation",
-            "logo_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_logo_20220826093937.png",
-            "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_image_20191228094408.jpeg",
-            "nation_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/china2520aerospace2520science2520and2520technology2520corporation_nation_20230604193716.png"
-          },
-          "program": [],
-          "variant": "C",
-          "alias": "",
-          "min_stage": 2,
-          "max_stage": 2,
-          "length": 42,
-          "diameter": 3.35,
-          "maiden_flight": "1982-09-09",
-          "launch_cost": null,
-          "launch_mass": 233,
-          "leo_capacity": 3850,
-          "gto_capacity": null,
-          "to_thrust": null,
-          "apogee": null,
-          "vehicle_range": null,
-          "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_2_image_20230803100234.jpeg",
-          "info_url": null,
-          "wiki_url": "https://en.wikipedia.org/wiki/Long_March_2C",
-          "total_launch_count": 67,
-          "consecutive_successful_launches": 45,
-          "successful_launches": 66,
-          "failed_launches": 1,
-          "pending_launches": 1,
-          "attempted_landings": 0,
-          "successful_landings": 0,
-          "failed_landings": 0,
-          "consecutive_successful_landings": 0
-        },
-        "launcher_stage": [],
-        "spacecraft_stage": null
-      },
-      "mission": {
-        "id": 7929,
-        "name": "Unknown Payload",
-        "description": "Details TBD.",
-        "launch_designator": null,
-        "type": "Unknown",
-        "orbit": {
-          "id": 25,
-          "name": "Unknown",
-          "abbrev": "N/A"
-        },
-        "agencies": [],
-        "info_urls": [],
-        "vid_urls": []
-      },
-      "pad": {
-        "id": 66,
-        "url": "https://ll.thespacedevs.com/2.2.0/pad/66/",
-        "agency_id": 17,
-        "name": "Launch Complex 3 (LC-3/LA-1)",
-        "description": "",
-        "info_url": null,
-        "wiki_url": "https://en.wikipedia.org/wiki/Xichang_Satellite_Launch_Center",
-        "map_url": "https://www.google.com/maps?q=28.247059,102.029008",
-        "latitude": "28.247059",
-        "longitude": "102.029008",
-        "location": {
-          "id": 16,
-          "url": "https://ll.thespacedevs.com/2.2.0/location/16/",
-          "name": "Xichang Satellite Launch Center, People's Republic of China",
-          "country_code": "CHN",
-          "description": "The Xichang Satellite Launch Center is a spaceport in China. It is located in Zeyuan Town, northwest of Xichang, Liangshan Yi Autonomous Prefecture in Sichuan.",
-          "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/location_16_20200803142513.jpg",
-          "timezone_name": "Asia/Shanghai",
-          "total_launch_count": 244,
-          "total_landing_count": 0
-        },
-        "country_code": "CHN",
-        "map_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/map_images/pad_66_20200803143611.jpg",
-        "total_launch_count": 110,
-        "orbital_launch_attempt_count": 110
-      },
-      "infoURLs": [],
-      "vidURLs": [],
-      "webcast_live": false,
-      "timeline": [],
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_2_image_20230803100234.jpeg",
-      "infographic": null,
-      "program": [],
-      "orbital_launch_attempt_count": 7478,
-      "location_launch_attempt_count": 245,
-      "pad_launch_attempt_count": 111,
-      "agency_launch_attempt_count": 636,
-      "orbital_launch_attempt_count_year": 305,
-      "location_launch_attempt_count_year": 9,
-      "pad_launch_attempt_count_year": 6,
-      "agency_launch_attempt_count_year": 66,
-      "pad_turnaround": "P28DT4H47M",
-      "mission_patches": [],
       "type": "detailed"
     },
     {
