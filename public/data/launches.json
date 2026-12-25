@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T17:03:55.735Z",
+  "updatedAt": "2026-12-25T22:02:34.383Z",
   "launches": [
     {
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
@@ -221,8 +221,16 @@
         "abbrev": "Go",
         "description": "Current T-0 confirmed by official or reliable sources."
       },
-      "last_updated": "2026-12-25T06:50:18Z",
+      "last_updated": "2026-12-25T20:56:31Z",
       "updates": [
+        {
+          "id": 17185,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/lucas2520stauder_profile_20230526163835.jpg",
+          "comment": "Now targeting Dec 26 at 20:00 UTC",
+          "info_url": "https://www.spacex.com/launches/sl-15-21",
+          "created_by": "hitura-nobad",
+          "created_on": "2026-12-25T20:46:00Z"
+        },
         {
           "id": 17173,
           "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
@@ -360,12 +368,12 @@
           "created_on": "2026-10-19T17:19:00Z"
         }
       ],
-      "net": "2026-12-26T19:18:00Z",
+      "net": "2026-12-26T20:00:00Z",
       "net_precision": {
-        "id": 1,
-        "name": "Minute",
-        "abbrev": "MIN",
-        "description": "The T-0 is accurate to the minute."
+        "id": 0,
+        "name": "Second",
+        "abbrev": "SEC",
+        "description": "The T-0 is accurate to the second."
       },
       "window_end": "2026-12-26T23:18:00Z",
       "window_start": "2026-12-26T19:18:00Z",
@@ -698,8 +706,8 @@
           "source": "youtube.com",
           "publisher": "The Space Devs",
           "title": "SpaceX Starlink Group 15-21",
-          "description": "On Saturday December 26, 2026 at 19:18 UTC, SpaceX will launch the Starlink Group 15-21 mission with a Falcon 9 Block 5 from Space Launch Complex 4E at Vandenberg SFB, CA, USA.\n\nDescription generated from the Launch Library 2 API.\n——————————————————————\nObject in the Launch Library 2 API: https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/\nRelated news in the Spaceflight News API: https://api.spaceflightnewsapi.net/v4/articles/?launch=3cdb9dee-b5cb-406c-bbd1-06a219930fb7\n——————————————————————\n\nRehosted on YouTube by The Space Devs.\nSupport our work on https://www.patreon.com/TheSpaceDevs\n——————————————————————\nWebsite: https://thespacedevs.com\nX: https://x.com/thespacedevs\nDiscord: https://discord.com/invite/p7ntkNA\n——————————————————————\n\nOriginal video:...",
-          "feature_image": "https://i.ytimg.com/vi/usLQWdGPMII/hqdefault.jpg?v=6b2e1201",
+          "description": "On Saturday December 26, 2026 at 20:00 UTC, SpaceX will launch the Starlink Group 15-21 mission with a Falcon 9 Block 5 from Space Launch Complex 4E at Vandenberg SFB, CA, USA.\n\nDescription generated from the Launch Library 2 API.\n——————————————————————\nObject in the Launch Library 2 API: https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/\nRelated news in the Spaceflight News API: https://api.spaceflightnewsapi.net/v4/articles/?launch=3cdb9dee-b5cb-406c-bbd1-06a219930fb7\n——————————————————————\n\nRehosted on YouTube by The Space Devs.\nSupport our work on https://www.patreon.com/TheSpaceDevs\n——————————————————————\nWebsite: https://thespacedevs.com\nX: https://x.com/thespacedevs\nDiscord: https://discord.com/invite/p7ntkNA\n——————————————————————\n\nOriginal video:...",
+          "feature_image": "https://i.ytimg.com/vi/usLQWdGPMII/hqdefault.jpg?v=6b2ed826",
           "url": "https://www.youtube.com/watch?v=usLQWdGPMII",
           "type": {
             "id": 1,
@@ -970,7 +978,7 @@
       "location_launch_attempt_count_year": 82,
       "pad_launch_attempt_count_year": 80,
       "agency_launch_attempt_count_year": 141,
-      "pad_turnaround": "P9DT12H58M44S",
+      "pad_turnaround": "P9DT13H40M44S",
       "mission_patches": [
         {
           "id": 7,
