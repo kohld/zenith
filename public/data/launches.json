@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T02:42:11.009Z",
+  "updatedAt": "2026-12-25T09:54:32.712Z",
   "launches": [
     {
       "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
@@ -436,7 +436,7 @@
         "abbrev": "Go",
         "description": "Current T-0 confirmed by official or reliable sources."
       },
-      "last_updated": "2026-12-24T03:42:30Z",
+      "last_updated": "2026-12-25T06:50:18Z",
       "updates": [
         {
           "id": 17173,
@@ -907,7 +907,48 @@
           }
         }
       ],
-      "vidURLs": [],
+      "vidURLs": [
+        {
+          "priority": 1,
+          "source": "youtube.com",
+          "publisher": "The Space Devs",
+          "title": "SpaceX Starlink Group 15-21",
+          "description": "On Saturday December 26, 2026 at 19:18 UTC, SpaceX will launch the Starlink Group 15-21 mission with a Falcon 9 Block 5 from Space Launch Complex 4E at Vandenberg SFB, CA, USA.\n\nDescription generated from the Launch Library 2 API.\n——————————————————————\nObject in the Launch Library 2 API: https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/\nRelated news in the Spaceflight News API: https://api.spaceflightnewsapi.net/v4/articles/?launch=3cdb9dee-b5cb-406c-bbd1-06a219930fb7\n——————————————————————\n\nRehosted on YouTube by The Space Devs.\nSupport our work on https://www.patreon.com/TheSpaceDevs\n——————————————————————\nWebsite: https://thespacedevs.com\nX: https://x.com/thespacedevs\nDiscord: https://discord.com/invite/p7ntkNA\n——————————————————————\n\nOriginal video:...",
+          "feature_image": "https://i.ytimg.com/vi/usLQWdGPMII/hqdefault.jpg?v=6b2e1201",
+          "url": "https://www.youtube.com/watch?v=usLQWdGPMII",
+          "type": {
+            "id": 1,
+            "name": "Official Webcast"
+          },
+          "language": {
+            "id": 1,
+            "name": "English",
+            "code": "en"
+          },
+          "start_time": "2026-12-26T19:08:00Z",
+          "end_time": null
+        },
+        {
+          "priority": 10,
+          "source": "x.com",
+          "publisher": "SpaceX",
+          "title": "Starlink Mission",
+          "description": "Livestream on X",
+          "feature_image": "https://pbs.twimg.com/media/HaXUmkEWoAAYvfv.jpg",
+          "url": "https://x.com/i/broadcasts/2LPEklXbaRzaPX",
+          "type": {
+            "id": 1,
+            "name": "Official Webcast"
+          },
+          "language": {
+            "id": 1,
+            "name": "English",
+            "code": "en"
+          },
+          "start_time": "2026-12-26T19:08:00Z",
+          "end_time": null
+        }
+      ],
       "webcast_live": false,
       "timeline": [
         {
@@ -1136,11 +1177,11 @@
           }
         }
       ],
-      "orbital_launch_attempt_count": 7479,
+      "orbital_launch_attempt_count": 7478,
       "location_launch_attempt_count": 934,
       "pad_launch_attempt_count": 318,
       "agency_launch_attempt_count": 760,
-      "orbital_launch_attempt_count_year": 306,
+      "orbital_launch_attempt_count_year": 305,
       "location_launch_attempt_count_year": 82,
       "pad_launch_attempt_count_year": 80,
       "agency_launch_attempt_count_year": 141,
@@ -1968,7 +2009,7 @@
         "abbrev": "Go",
         "description": "Current T-0 confirmed by official or reliable sources."
       },
-      "last_updated": "2026-12-24T18:00:10Z",
+      "last_updated": "2026-12-25T06:57:23Z",
       "updates": [
         {
           "id": 17178,
@@ -2190,26 +2231,26 @@
             "id": 1060,
             "type": "Core",
             "reused": true,
-            "launcher_flight_number": 28,
+            "launcher_flight_number": 16,
             "launcher": {
-              "id": 125,
-              "url": "https://ll.thespacedevs.com/2.2.0/launcher/125/",
-              "details": "Falcon 9 Block 5 booster.",
+              "id": 199,
+              "url": "https://ll.thespacedevs.com/2.2.0/launcher/199/",
+              "details": "Falcon 9 booster.",
               "flight_proven": true,
-              "serial_number": "B1082",
+              "serial_number": "B1097",
               "status": "active",
-              "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/b1082_landing_a_image_20251219191159.jpg",
-              "successful_landings": 27,
-              "attempted_landings": 27,
-              "flights": 27,
-              "last_launch_date": "2026-11-30T04:22:05Z",
-              "first_launch_date": "2024-01-03T03:44:20Z"
+              "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/b1097_landing_a_image_20251219190818.jpg",
+              "successful_landings": 15,
+              "attempted_landings": 15,
+              "flights": 15,
+              "last_launch_date": "2026-12-11T14:00:00Z",
+              "first_launch_date": "2025-09-03T03:51:26Z"
             },
             "landing": {
               "id": 1997,
               "attempt": true,
               "success": null,
-              "description": "The Falcon 9 first stage B1082 will land on ASDS OCISLY after its 28th flight.",
+              "description": "The Falcon 9 first stage B1097 will land on ASDS OCISLY after its 16th flight.",
               "downrange_distance": 574,
               "location": {
                 "id": 1,
@@ -2226,11 +2267,11 @@
                 "description": "An autonomous spaceport drone ship (ASDS) is an ocean-going vessel derived from a deck barge, outfitted with station-keeping engines and a large landing platform. Construction of such ships was commissioned by aerospace company SpaceX to allow for recovery of rocket first-stages at sea for high-velocity missions which do not carry enough fuel to return to the launch site after lofting spacecraft onto an orbital trajectory."
               }
             },
-            "previous_flight_date": "2026-11-30T04:22:05Z",
-            "turn_around_time_days": 29,
+            "previous_flight_date": "2026-12-11T14:00:00Z",
+            "turn_around_time_days": 18,
             "previous_flight": {
-              "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
-              "name": "Falcon 9 Block 5 | USSF-380"
+              "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
+              "name": "Falcon 9 Block 5 | NROL-53"
             }
           }
         ],
@@ -2385,7 +2426,7 @@
             "name": "English",
             "code": "en"
           },
-          "start_time": "2026-12-28T01:36:00Z",
+          "start_time": "2026-12-30T01:08:00Z",
           "end_time": null
         }
       ],
@@ -2779,7 +2820,7 @@
         "abbrev": "Go",
         "description": "Current T-0 confirmed by official or reliable sources."
       },
-      "last_updated": "2026-12-24T18:02:26Z",
+      "last_updated": "2026-12-25T06:57:23Z",
       "updates": [
         {
           "id": 17177,
@@ -3033,26 +3074,26 @@
             "id": 1057,
             "type": "Core",
             "reused": true,
-            "launcher_flight_number": 16,
+            "launcher_flight_number": 28,
             "launcher": {
-              "id": 199,
-              "url": "https://ll.thespacedevs.com/2.2.0/launcher/199/",
-              "details": "Falcon 9 booster.",
+              "id": 125,
+              "url": "https://ll.thespacedevs.com/2.2.0/launcher/125/",
+              "details": "Falcon 9 Block 5 booster.",
               "flight_proven": true,
-              "serial_number": "B1097",
+              "serial_number": "B1082",
               "status": "active",
-              "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/b1097_landing_a_image_20251219190818.jpg",
-              "successful_landings": 15,
-              "attempted_landings": 15,
-              "flights": 15,
-              "last_launch_date": "2026-12-11T14:00:00Z",
-              "first_launch_date": "2025-09-03T03:51:26Z"
+              "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/b1082_landing_a_image_20251219191159.jpg",
+              "successful_landings": 27,
+              "attempted_landings": 27,
+              "flights": 27,
+              "last_launch_date": "2026-11-30T04:22:05Z",
+              "first_launch_date": "2024-01-03T03:44:20Z"
             },
             "landing": {
               "id": 1993,
               "attempt": true,
               "success": null,
-              "description": "The Falcon 9 first stage B1097 will land on ASDS OCISLY after its 16th flight.",
+              "description": "The Falcon 9 first stage B1082 will land on ASDS OCISLY after its 28th flight.",
               "downrange_distance": 574,
               "location": {
                 "id": 1,
@@ -3069,11 +3110,11 @@
                 "description": "An autonomous spaceport drone ship (ASDS) is an ocean-going vessel derived from a deck barge, outfitted with station-keeping engines and a large landing platform. Construction of such ships was commissioned by aerospace company SpaceX to allow for recovery of rocket first-stages at sea for high-velocity missions which do not carry enough fuel to return to the launch site after lofting spacecraft onto an orbital trajectory."
               }
             },
-            "previous_flight_date": "2026-12-11T14:00:00Z",
-            "turn_around_time_days": 22,
+            "previous_flight_date": "2026-11-30T04:22:05Z",
+            "turn_around_time_days": 33,
             "previous_flight": {
-              "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
-              "name": "Falcon 9 Block 5 | NROL-53"
+              "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
+              "name": "Falcon 9 Block 5 | USSF-380"
             }
           }
         ],
@@ -3228,7 +3269,7 @@
             "name": "English",
             "code": "en"
           },
-          "start_time": "2026-12-30T18:11:00Z",
+          "start_time": "2027-01-02T17:28:00Z",
           "end_time": null
         }
       ],
