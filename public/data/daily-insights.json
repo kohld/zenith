@@ -1,133 +1,71 @@
 {
-  "generated_at": "2026-12-24T06:03:23.922Z",
+  "generated_at": "2026-12-28T22:25:13.464Z",
   "daily_summary": {
-    "headline": "SpaceX and Long March Launches Highlight December 24th",
+    "headline": "Upcoming Space Events: Crewed Missions and Satellite Deployments",
     "top_events": [
       {
         "rank": 1,
-        "title": "SpaceX Falcon 9 Block 5 Launch",
-        "description": "SpaceX is launching a batch of 27 Starlink satellites into Low Earth Orbit using the Falcon 9 Block 5 rocket. This mission supports the expansion of the Starlink internet constellation.",
-        "importance": 5,
-        "date": "2026-12-24T19:47:00Z",
+        "title": "Atlas V N22 | Starliner-1",
+        "description": "First operational flight of a Starliner spacecraft to the ISS, part of NASA's Commercial Crew Program.",
+        "importance": 8,
+        "date": "2027-01-19T19:35:00Z",
         "type": "launch",
-        "action": "Watch live stream for real-time coverage."
+        "action": "Watch live for a significant human exploration mission."
       },
       {
         "rank": 2,
-        "title": "Long March 2C Launch",
-        "description": "China's Long March 2C rocket is set to launch an unknown payload, likely reconnaissance satellites, from the Xichang Satellite Launch Center.",
+        "title": "Falcon 9 Block 5 | USSF-494",
+        "description": "Launch of a classified mission for the United States Space Force.",
         "importance": 5,
-        "date": "2026-12-24T14:25:00Z",
+        "date": "2026-12-30T01:20:00Z",
         "type": "launch",
-        "action": "Watch live stream for real-time coverage."
+        "action": "Tune in for a government/Top Secret mission."
       },
       {
         "rank": 3,
-        "title": "Aurora Viewing Opportunity",
-        "description": "A minor geomagnetic storm (G1) may produce auroras visible at high latitudes. Best viewing at 65°+ latitude.",
-        "importance": 4,
-        "date": "2026-12-24T06:00:00Z",
-        "type": "aurora",
-        "action": "Check local conditions and head to dark areas for best viewing."
+        "title": "Falcon 9 Block 5 | Starlink Group 15-19",
+        "description": "Deployment of 27 satellites for the Starlink mega-constellation.",
+        "importance": 5,
+        "date": "2027-01-02T17:38:00Z",
+        "type": "launch",
+        "action": "Watch the expansion of the Starlink constellation."
       }
     ],
     "statistics": {
       "total_launches_this_week": 5,
-      "crewed_missions": 0,
+      "crewed_missions": 1,
       "historic_events": 0,
-      "aurora_opportunities": 1
+      "aurora_opportunities": 0
     }
   },
-  "alerts": [],
+  "alerts": [
+    {
+      "type": "launch",
+      "priority": "high",
+      "title": "Atlas V N22 | Starliner-1",
+      "message": "The Atlas V N22 rocket will launch the first operational flight of a Starliner spacecraft to the ISS as part of NASA's Commercial Crew Program. This is a significant human exploration mission.",
+      "action_required": "Watch live for a significant human exploration mission.",
+      "expires_at": "2027-01-19T19:35:00Z",
+      "tags": [
+        "Crewed",
+        "NASA",
+        "Starliner",
+        "ISS"
+      ],
+      "id": "alert_1798496701388_xbm0yc6yn"
+    }
+  ],
   "aurora_insights": {
-    "opportunities": [
-      {
-        "date": "2026-12-24T06:00:00",
-        "max_kp": 4.67,
-        "storm_level": "G1",
-        "probability": "Low (30-50%)",
-        "time_window": {
-          "start": "2026-12-24T06:00:00",
-          "end": "2026-12-24T06:00:00"
-        },
-        "duration_hours": 0,
-        "recommendation": "Possible aurora at high latitudes. Best for northern locations (65°+). Worth checking if conditions are optimal."
-      },
-      {
-        "date": "2026-12-24T09:00:00",
-        "max_kp": 4.33,
-        "storm_level": "G0 (Quiet)",
-        "probability": "Low (30-50%)",
-        "time_window": {
-          "start": "2026-12-24T09:00:00",
-          "end": "2026-12-24T09:00:00"
-        },
-        "duration_hours": 0,
-        "recommendation": "Possible aurora at high latitudes. Best for northern locations (65°+). Worth checking if conditions are optimal."
-      },
-      {
-        "date": "2026-12-24T18:00:00",
-        "max_kp": 4.33,
-        "storm_level": "G0 (Quiet)",
-        "probability": "Low (30-50%)",
-        "time_window": {
-          "start": "2026-12-24T18:00:00",
-          "end": "2026-12-24T18:00:00"
-        },
-        "duration_hours": 0,
-        "recommendation": "Possible aurora at high latitudes. Best for northern locations (65°+). Worth checking if conditions are optimal."
-      },
-      {
-        "date": "2026-12-24T21:00:00",
-        "max_kp": 4.33,
-        "storm_level": "G0 (Quiet)",
-        "probability": "Low (30-50%)",
-        "time_window": {
-          "start": "2026-12-24T21:00:00",
-          "end": "2026-12-24T21:00:00"
-        },
-        "duration_hours": 0,
-        "recommendation": "Possible aurora at high latitudes. Best for northern locations (65°+). Worth checking if conditions are optimal."
-      },
-      {
-        "date": "2026-12-24T12:00:00",
-        "max_kp": 4,
-        "storm_level": "G0 (Quiet)",
-        "probability": "Low (30-50%)",
-        "time_window": {
-          "start": "2026-12-24T12:00:00",
-          "end": "2026-12-24T12:00:00"
-        },
-        "duration_hours": 0,
-        "recommendation": "Possible aurora at high latitudes. Best for northern locations (65°+). Worth checking if conditions are optimal."
-      },
-      {
-        "date": "2026-12-24T15:00:00",
-        "max_kp": 4,
-        "storm_level": "G0 (Quiet)",
-        "probability": "Low (30-50%)",
-        "time_window": {
-          "start": "2026-12-24T15:00:00",
-          "end": "2026-12-24T15:00:00"
-        },
-        "duration_hours": 0,
-        "recommendation": "Possible aurora at high latitudes. Best for northern locations (65°+). Worth checking if conditions are optimal."
-      }
-    ],
-    "best_window": {
-      "date": "2026-12-24T06:00:00",
-      "time": "06:00-06:00 UTC",
-      "kp": 4.67,
-      "visibility_range": "Above 65° latitude"
-    },
+    "opportunities": [],
+    "best_window": null,
     "total_viewing_hours": 0
   },
   "special_events": [],
   "agent_metadata": {
     "model": "gpt-4o",
     "total_launches_analyzed": 5,
-    "total_aurora_entries_analyzed": 23,
+    "total_aurora_entries_analyzed": 17,
     "processing_time_seconds": 0,
-    "iterations": 4
+    "iterations": 5
   }
 }
