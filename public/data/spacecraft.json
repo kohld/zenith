@@ -7,7 +7,7 @@
     "missionType": "Interstellar Probe",
     "ra": 259.085875,
     "dec": 12.039972222222222,
-    "date": "2026-12-30T06:57:38.818Z",
+    "date": "2026-12-30T19:48:21.915Z",
     "status": "AWAITING SIGNAL"
   },
   {
@@ -18,7 +18,7 @@
     "missionType": "Interstellar Probe",
     "ra": 302.90916666666664,
     "dec": -59.424638888888886,
-    "date": "2026-12-30T06:57:39.411Z",
+    "date": "2026-12-30T19:48:22.550Z",
     "status": "AWAITING SIGNAL"
   },
   {
@@ -29,7 +29,7 @@
     "missionType": "Pluto/Kuiper Belt",
     "ra": 289.64625,
     "dec": -20.22322222222222,
-    "date": "2026-12-30T06:57:40.012Z",
+    "date": "2026-12-30T19:48:23.187Z",
     "status": "AWAITING SIGNAL"
   },
   {
@@ -40,8 +40,17 @@
     "missionType": "Space Telescope",
     "ra": 83.05633333333333,
     "dec": 12.58075,
-    "date": "2026-12-30T06:57:40.615Z",
-    "status": "AWAITING SIGNAL"
+    "date": "2026-12-30T19:48:23.823Z",
+    "dsnSignal": {
+      "id": "-170",
+      "name": "JWST",
+      "upSignal": false,
+      "downSignal": true,
+      "dataRate": 40000,
+      "power": -120,
+      "frequency": 0
+    },
+    "status": "DOWNLINK ACTIVE"
   },
   {
     "name": "Parker Solar Probe",
@@ -51,7 +60,7 @@
     "missionType": "Heliophysics",
     "ra": 295.05762500000003,
     "dec": -22.69763888888889,
-    "date": "2026-12-30T06:57:41.217Z",
+    "date": "2026-12-30T19:48:24.463Z",
     "status": "AWAITING SIGNAL"
   }
 ]
